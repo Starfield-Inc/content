@@ -1,0 +1,22 @@
+{
+  "name": "browser-game-coding-agent",
+  "version": "1.0.0",
+  "description": "Claude Code, run headless, writes the first scene of Lantern Run (a small Phaser 3 platformer) from a short spec. Playwright plays the game in Chrome, checks the win, and catches a rule the game does not have yet.",
+  "main": "playwright.config.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite --host 127.0.0.1 --port 5141 --strictPort"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@playwright/test": "1.65.2",
+    "phaser": "3.90.0",
+    "vite": "8.4.1"
+  }
+}

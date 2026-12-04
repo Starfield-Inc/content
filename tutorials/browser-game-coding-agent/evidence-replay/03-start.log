@@ -1,0 +1,8 @@
+
+Running 1 test using 1 worker
+
+game state: {"state":"playing","player":{"x":60,"y":420,"onGround":true},"hasLantern":false}
+saved shots/start.png
+  ✓  1 tests/start.spec.js:3:1 › the first scene loads with the courier on roof A (1.6s)
+
+  1 passed (3.4s)

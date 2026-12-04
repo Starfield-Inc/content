@@ -46,7 +46,7 @@ A few of the tutorials. Each links to its folder.
 | [RB-034 Git workflow for a hackathon team](tutorials/git-github-team-workflow/) | Local bare repo stands in for GitHub. Pull requests not run |
 | [RB-035 Build a personal assistant with LangChain and Claude in Python](tutorials/langchain-claude-assistant-python/) | In-memory memory only |
 
-**[Read more: all 97 tutorials →](tutorials/README.md)**
+**[Read more: all 101 tutorials →](tutorials/README.md)**
 
 The notes list limits of what was tested. Model replies differ between runs, so counts and scores you get will differ from the saved evidence.
 

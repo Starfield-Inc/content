@@ -1,0 +1,29 @@
+
+Running 1 test using 1 worker
+
+walked off roof A without jumping
+game state: {"state":"playing","player":{"x":327.6666666666667,"y":1634.1666666666667,"onGround":false},"hasLantern":false}
+saved shots/falls.png
+  ✘  1 tests/falls.spec.js:3:1 › falling into the first gap sends the courier back to the start (3.8s)
+
+
+  1) tests/falls.spec.js:3:1 › falling into the first gap sends the courier back to the start ──────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: undefined
+
+      16 |   console.log("saved shots/falls.png");
+      17 |
+    > 18 |   expect(game.falls).toBe(1);
+         |                      ^
+      19 |   expect(Math.abs(game.player.x - 60)).toBeLessThan(5);
+      20 |   await expect(page.locator("#status")).toHaveText("Falls: 1");
+      21 | });
+        at ./tests/falls.spec.js:18:22
+
+    Error Context: test-results/falls-falling-into-the-fir-12e91-e-courier-back-to-the-start/error-context.md
+
+  1 failed
+    tests/falls.spec.js:3:1 › falling into the first gap sends the courier back to the start ───────

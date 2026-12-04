@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lantern Run</title>
+  <style>
+    body { margin: 0; background: #0b0e17; color: #e8e2cf; font: 15px system-ui, sans-serif; }
+    #game { width: 960px; margin: 0 auto; }
+    #talk { width: 960px; margin: 0 auto; display: flex; gap: 8px; padding: 8px 0; }
+    #talk input { flex: 1; padding: 8px; font: inherit; background: #1a2030; color: inherit; border: 1px solid #3a4560; border-radius: 6px; }
+    #talk button { padding: 8px 14px; font: inherit; background: #f2b84b; color: #1a1208; border: 0; border-radius: 6px; }
+    #talk[hidden] { display: none; }
+  </style>
+</head>
+<body>
+  <div id="game"></div>
+  <form id="talk" hidden>
+    <input id="say" maxlength="120" autocomplete="off" placeholder="Say something to Wren">
+    <button>Say</button>
+  </form>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

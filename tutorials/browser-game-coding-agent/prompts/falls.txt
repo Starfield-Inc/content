@@ -1,0 +1,4 @@
+game-spec.md has a new section, "Falling". The game does not do it yet.
+Change the game so it does, and keep everything else in the spec working.
+When you are done, run: npx playwright test
+If a test fails, fix the game, not the test, and run the tests again.

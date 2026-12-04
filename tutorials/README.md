@@ -36,6 +36,10 @@ TT rows were built and run step by step. RB rows are either built and run (notes
 | [TT-034 Cache LLM answers to cut repeat costs](cache-llm-answers-python/) | Temperature step replayed on its own. Cache file holds prompts in plain text |
 | [TT-035 Write an evaluation script with 20 test cases for your LLM app](eval-llm-app-python/) | One case still fails by design. Replies differ word for word between runs |
 | [TT-036 Add rate limiting and a spending cap to an LLM endpoint](llm-endpoint-limits-python/) | Example prices are assumptions |
+| [TT-041 Build a browser game with a coding agent and test it with Playwright](browser-game-coding-agent/) | macOS and Chrome only. The agent writes different code on each run |
+| [TT-042 Add game mechanics and controls with a coding agent and check them with test bots](game-mechanics-controls/) | Gamepad faked in the page, no real controller. macOS and Chrome only |
+| [TT-043 Run AI inside your browser game: generated levels and talking NPCs](game-ai-levels-npcs/) | Needs WebGPU in Chrome. Models download on first use, several hundred MB |
+| [TT-044 Make game art, voices and music with open AI models](game-art-voice-music/) | Apple Silicon Mac with 16 GB only. About 11 GB of model downloads. Check each model's licence in `asset-log/` |
 | [RB-001 Gemini CLI vs Claude Code: which tool fits which task](gemini-cli-vs-claude-code/) | Text only, not re-run. Tool paths, flags and model names may be out of date |
 | [RB-002 KoboldAI Tutorial: Using Free and Open Source AI Models to Craft Fun and Quirky Stories](koboldai-story-writing-colab/) | Text only, not re-run. Details such as versions, prices and APIs may be out of date |
 | [RB-003 Building Real-Time Voice Agents for AI Hackathons: Gemini Live API Guide](gemini-live-voice-agent/) | Text only, not re-run. Details such as versions, prices and APIs may be out of date |

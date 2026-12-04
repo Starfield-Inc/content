@@ -1,0 +1,1 @@
+could not load Qwen/Qwen2.5-0.5B-Instruct: Could not locate file: "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/resolve/main/onnx/model_q4f16.onnx".

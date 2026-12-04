@@ -1,0 +1,8 @@
+
+> bots
+> node scripts/bots.mjs --sweep coyoteMs:0,50,100
+
+Sweep of coyoteMs, seeds 1-200, runner bot only counts here
+  coyoteMs 0      runner reached the goal on 1/200    seeds, rule checks 9/10 (failed: coyote time, inside)
+  coyoteMs 50     runner reached the goal on 40/200   seeds, rule checks 10/10
+  coyoteMs 100    runner reached the goal on 200/200  seeds, rule checks 10/10

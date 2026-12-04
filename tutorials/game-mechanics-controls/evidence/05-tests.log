@@ -1,0 +1,19 @@
+
+> test
+> playwright test
+
+
+Running 5 tests using 1 worker
+
+  ✓  1 tests/controls.spec.js:25:1 › the courier lands and stands on the roof (1.1s)
+  ✓  2 tests/controls.spec.js:30:1 › arrow keys and A/D run at top speed (2.9s)
+Space: rose 115.0 px (rule 120)
+w: rose 115.0 px (rule 120)
+ArrowUp: rose 115.0 px (rule 120)
+  ✓  3 tests/controls.spec.js:50:1 › Space, W and the up arrow jump about jumpHeight (3.6s)
+gamepad A: rose 115.0 px (rule 120)
+  ✓  4 tests/controls.spec.js:66:1 › gamepad stick and d-pad run, button A jumps (3.5s)
+courier x 598, camera scrollX 162, courier 436 px from the left edge
+  ✓  5 tests/controls.spec.js:90:1 › the camera starts at the left edge and follows the courier (3.4s)
+
+  5 passed (15.4s)

@@ -1,0 +1,20 @@
+game ready after 1.5 s
+model Qwen2.5-1.5B-Instruct-q4f16_1-MLC (webllm) loaded in 1293 ms
+player: Which way to the bell tower?
+model reply (824 ms, 18 tokens): The bell tower is past the chimney row. Go left, towards the east roofs.
+Wren says: The bell tower is past the chimney row. Go left, towards the east roofs.
+player: Anything I should watch out for?
+model reply (523 ms, 16 tokens): Watch out for the gulls. They steal shiny things from rooftops.
+Wren says: Watch out for the gulls. They steal shiny things from rooftops.
+level source: hand-made starter level
+level on screen:
+................................
+................................
+...........................E....
+......................#######...
+S.........#####.......#######...
+#######...#####...###.#######...
+#######...#####...###.#######..#
+#######...#####...###.#######..#
+requests to other sites: none
+saved shots/npc.png

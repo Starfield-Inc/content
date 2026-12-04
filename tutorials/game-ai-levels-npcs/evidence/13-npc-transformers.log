@@ -1,0 +1,20 @@
+game ready after 10.5 s
+model onnx-community/Qwen2.5-0.5B-Instruct (transformers.js, webgpu) loaded in 9570 ms
+player: Which way to the bell tower?
+model reply (1224 ms, 4 tokens): To the west.
+Wren says: To the west.
+player: Anything I should watch out for?
+model reply (3164 ms, 27 tokens): Be careful on the east side where the gulls might be stealing shiny things. Keep your eyes peeled for any unusual sounds or movements.
+Wren says: Be careful on the east side where the gulls might be stealing shiny things. Keep your eyes peeled for any unusual sounds or movements.
+level source: hand-made starter level
+level on screen:
+................................
+................................
+...........................E....
+......................#######...
+S.........#####.......#######...
+#######...#####...###.#######...
+#######...#####...###.#######..#
+#######...#####...###.#######..#
+requests to other sites: none
+saved shots/npc-transformers.png

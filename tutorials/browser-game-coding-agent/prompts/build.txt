@@ -1,0 +1,4 @@
+Build the game described in game-spec.md. Build only what the spec asks for.
+Write index.html and the files in src/.
+When you are done, run: npx playwright test tests/start.spec.js tests/win.spec.js
+If a test fails, fix the game, not the test, and run the tests again.

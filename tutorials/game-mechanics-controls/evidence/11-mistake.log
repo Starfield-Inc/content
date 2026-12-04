@@ -1,0 +1,41 @@
+
+> bots
+> node scripts/bots.mjs --seeds 1-200 --set jumpBufferMs:0
+
+Rules: runSpeed 220, runAccel 1800, runDecel 2400, airControl 0.6, gravity 1500, jumpHeight 120, maxFallSpeed 700, coyoteMs 100, jumpBufferMs 0, stickDeadzone 0.25
+
+Rule checks (fixed test levels)
+  PASS  top speed             top 220.0 px/s (rule 220), 95% after 7 frames (rule at most 9)
+  PASS  stops                 stopped 6 frames after release (rule at most 8)
+  FAIL  jump height           rose 0.0 px (rule 120 px, 6% allowed)
+  FAIL  coyote time, inside   jump pressed 4 frames after leaving the edge: no jump
+  PASS  coyote time, outside  jump pressed 9 frames after leaving the edge: no jump
+  FAIL  jump buffer, inside   jump tapped 1 frame before landing: no jump
+  PASS  jump buffer, outside  jump tapped 4 frames before landing: no jump
+  PASS  spark is a hit        ran into a spark: hit
+  PASS  goal ends the run     ran into the goal: goal
+  PASS  gap is a fall         ran off the edge: fell
+
+Seeded runs: seeds 1-200, 2 bots per seed, 400 runs in 2.2 s
+  runner bot   goal 0   fell 197   hit 3   timeout 0
+  masher bot   goal 0   fell 198   hit 2   timeout 0
+  frames that broke a rule: 0
+
+  seed  widest gap  runner                 masher
+  1     140 px      fell at frame 109      fell at frame 189
+  2     139 px      fell at frame 109      fell at frame 154
+  3     129 px      fell at frame 109      fell at frame 109
+  4     133 px      fell at frame 109      fell at frame 175
+  5     130 px      fell at frame 109      fell at frame 494
+
+  The runner bot did not reach the goal on 200 seeds. First ones:
+    seed 1: fell at x 406, widest gap 140 px
+    seed 2: fell at x 416, widest gap 139 px
+    seed 3: fell at x 414, widest gap 129 px
+    seed 4: fell at x 433, widest gap 133 px
+    seed 5: fell at x 411, widest gap 130 px
+
+Results hash d093e238090002d4, saved to results/seeds-1-200-jumpBufferMs_0.json
+No earlier run of these seeds was saved, so there is nothing to compare yet.
+
+RESULT: FAIL (203 problems)

@@ -1,0 +1,3 @@
+Read RULES.md, src/rules.js and src/scene.js. Write src/mechanics.js so the game follows every rule in RULES.md.
+Check your work with `npm test` (Playwright tests of the controls and camera) and `npm run bots -- --seeds 1-50` (rule checks and seeded bot runs). Both must pass.
+Change only src/mechanics.js. Keep it short and plain.

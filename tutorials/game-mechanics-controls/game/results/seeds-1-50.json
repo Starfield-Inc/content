@@ -1,0 +1,902 @@
+[
+ {
+  "seed": 1,
+  "widestGap": 140,
+  "runner": {
+   "outcome": "goal",
+   "frames": 966,
+   "jumps": 10,
+   "maxX": 3577,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 183,
+   "jumps": 2,
+   "maxX": 406,
+   "violations": []
+  }
+ },
+ {
+  "seed": 2,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1058,
+   "jumps": 11,
+   "maxX": 3914,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 166,
+   "jumps": 3,
+   "maxX": 414,
+   "violations": []
+  }
+ },
+ {
+  "seed": 3,
+  "widestGap": 129,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1039,
+   "jumps": 10,
+   "maxX": 3844,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 237,
+   "jumps": 4,
+   "maxX": 714,
+   "violations": []
+  }
+ },
+ {
+  "seed": 4,
+  "widestGap": 133,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1056,
+   "jumps": 11,
+   "maxX": 3907,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 185,
+   "jumps": 3,
+   "maxX": 433,
+   "violations": []
+  }
+ },
+ {
+  "seed": 5,
+  "widestGap": 130,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1066,
+   "jumps": 12,
+   "maxX": 3943,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 551,
+   "jumps": 10,
+   "maxX": 724,
+   "violations": []
+  }
+ },
+ {
+  "seed": 6,
+  "widestGap": 135,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1118,
+   "jumps": 13,
+   "maxX": 4134,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 174,
+   "jumps": 3,
+   "maxX": 396,
+   "violations": []
+  }
+ },
+ {
+  "seed": 7,
+  "widestGap": 138,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1067,
+   "jumps": 11,
+   "maxX": 3947,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 552,
+   "jumps": 8,
+   "maxX": 1153,
+   "violations": []
+  }
+ },
+ {
+  "seed": 8,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "goal",
+   "frames": 964,
+   "jumps": 10,
+   "maxX": 3569,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 313,
+   "jumps": 4,
+   "maxX": 1082,
+   "violations": []
+  }
+ },
+ {
+  "seed": 9,
+  "widestGap": 128,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1040,
+   "jumps": 12,
+   "maxX": 3848,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 226,
+   "jumps": 3,
+   "maxX": 339,
+   "violations": []
+  }
+ },
+ {
+  "seed": 10,
+  "widestGap": 140,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1045,
+   "jumps": 10,
+   "maxX": 3866,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 73,
+   "jumps": 1,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 11,
+  "widestGap": 126,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1027,
+   "jumps": 11,
+   "maxX": 3800,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 221,
+   "jumps": 3,
+   "maxX": 366,
+   "violations": []
+  }
+ },
+ {
+  "seed": 12,
+  "widestGap": 135,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1038,
+   "jumps": 12,
+   "maxX": 3841,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 290,
+   "jumps": 5,
+   "maxX": 375,
+   "violations": []
+  }
+ },
+ {
+  "seed": 13,
+  "widestGap": 128,
+  "runner": {
+   "outcome": "goal",
+   "frames": 931,
+   "jumps": 10,
+   "maxX": 3427,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 142,
+   "jumps": 2,
+   "maxX": 393,
+   "violations": []
+  }
+ },
+ {
+  "seed": 14,
+  "widestGap": 132,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1030,
+   "jumps": 10,
+   "maxX": 3811,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 192,
+   "jumps": 2,
+   "maxX": 389,
+   "violations": []
+  }
+ },
+ {
+  "seed": 15,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "goal",
+   "frames": 967,
+   "jumps": 10,
+   "maxX": 3580,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 315,
+   "jumps": 5,
+   "maxX": 419,
+   "violations": []
+  }
+ },
+ {
+  "seed": 16,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1044,
+   "jumps": 10,
+   "maxX": 3863,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 76,
+   "jumps": 1,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 17,
+  "widestGap": 116,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1067,
+   "jumps": 11,
+   "maxX": 3947,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 552,
+   "jumps": 10,
+   "maxX": 1135,
+   "violations": []
+  }
+ },
+ {
+  "seed": 18,
+  "widestGap": 129,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1031,
+   "jumps": 11,
+   "maxX": 3815,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 19,
+  "widestGap": 129,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1039,
+   "jumps": 10,
+   "maxX": 3844,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 66,
+   "jumps": 1,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 20,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "goal",
+   "frames": 954,
+   "jumps": 10,
+   "maxX": 3533,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 176,
+   "jumps": 2,
+   "maxX": 409,
+   "violations": []
+  }
+ },
+ {
+  "seed": 21,
+  "widestGap": 122,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1087,
+   "jumps": 11,
+   "maxX": 4020,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 157,
+   "jumps": 2,
+   "maxX": 388,
+   "violations": []
+  }
+ },
+ {
+  "seed": 22,
+  "widestGap": 110,
+  "runner": {
+   "outcome": "goal",
+   "frames": 968,
+   "jumps": 12,
+   "maxX": 3584,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 146,
+   "jumps": 2,
+   "maxX": 385,
+   "violations": []
+  }
+ },
+ {
+  "seed": 23,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1063,
+   "jumps": 11,
+   "maxX": 3932,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 164,
+   "jumps": 2,
+   "maxX": 125,
+   "violations": []
+  }
+ },
+ {
+  "seed": 24,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1012,
+   "jumps": 10,
+   "maxX": 3745,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 1,
+   "maxX": 94,
+   "violations": []
+  }
+ },
+ {
+  "seed": 25,
+  "widestGap": 122,
+  "runner": {
+   "outcome": "goal",
+   "frames": 999,
+   "jumps": 10,
+   "maxX": 3698,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 287,
+   "jumps": 4,
+   "maxX": 403,
+   "violations": []
+  }
+ },
+ {
+  "seed": 26,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1113,
+   "jumps": 10,
+   "maxX": 4116,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 112,
+   "jumps": 1,
+   "maxX": 395,
+   "violations": []
+  }
+ },
+ {
+  "seed": 27,
+  "widestGap": 127,
+  "runner": {
+   "outcome": "goal",
+   "frames": 917,
+   "jumps": 10,
+   "maxX": 3397,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 161,
+   "jumps": 2,
+   "maxX": 342,
+   "violations": []
+  }
+ },
+ {
+  "seed": 28,
+  "widestGap": 133,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1126,
+   "jumps": 14,
+   "maxX": 4163,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 200,
+   "jumps": 3,
+   "maxX": 387,
+   "violations": []
+  }
+ },
+ {
+  "seed": 29,
+  "widestGap": 117,
+  "runner": {
+   "outcome": "goal",
+   "frames": 955,
+   "jumps": 11,
+   "maxX": 3536,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 405,
+   "jumps": 5,
+   "maxX": 370,
+   "violations": []
+  }
+ },
+ {
+  "seed": 30,
+  "widestGap": 129,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1076,
+   "jumps": 11,
+   "maxX": 3980,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 169,
+   "jumps": 3,
+   "maxX": 426,
+   "violations": []
+  }
+ },
+ {
+  "seed": 31,
+  "widestGap": 126,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1126,
+   "jumps": 10,
+   "maxX": 4163,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 188,
+   "jumps": 3,
+   "maxX": 131,
+   "violations": []
+  }
+ },
+ {
+  "seed": 32,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1053,
+   "jumps": 11,
+   "maxX": 3896,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 130,
+   "jumps": 2,
+   "maxX": 342,
+   "violations": []
+  }
+ },
+ {
+  "seed": 33,
+  "widestGap": 122,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1176,
+   "jumps": 14,
+   "maxX": 4347,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 108,
+   "jumps": 1,
+   "maxX": 125,
+   "violations": []
+  }
+ },
+ {
+  "seed": 34,
+  "widestGap": 104,
+  "runner": {
+   "outcome": "goal",
+   "frames": 899,
+   "jumps": 10,
+   "maxX": 3331,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 197,
+   "jumps": 3,
+   "maxX": 116,
+   "violations": []
+  }
+ },
+ {
+  "seed": 35,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1151,
+   "jumps": 14,
+   "maxX": 4255,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 324,
+   "jumps": 5,
+   "maxX": 224,
+   "violations": []
+  }
+ },
+ {
+  "seed": 36,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "goal",
+   "frames": 985,
+   "jumps": 11,
+   "maxX": 3646,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 251,
+   "jumps": 4,
+   "maxX": 424,
+   "violations": []
+  }
+ },
+ {
+  "seed": 37,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1119,
+   "jumps": 11,
+   "maxX": 4138,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 348,
+   "jumps": 6,
+   "maxX": 667,
+   "violations": []
+  }
+ },
+ {
+  "seed": 38,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1157,
+   "jumps": 12,
+   "maxX": 4277,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 379,
+   "jumps": 6,
+   "maxX": 387,
+   "violations": []
+  }
+ },
+ {
+  "seed": 39,
+  "widestGap": 131,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1062,
+   "jumps": 12,
+   "maxX": 3929,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 285,
+   "jumps": 5,
+   "maxX": 504,
+   "violations": []
+  }
+ },
+ {
+  "seed": 40,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1023,
+   "jumps": 10,
+   "maxX": 3786,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 191,
+   "jumps": 3,
+   "maxX": 403,
+   "violations": []
+  }
+ },
+ {
+  "seed": 41,
+  "widestGap": 132,
+  "runner": {
+   "outcome": "goal",
+   "frames": 982,
+   "jumps": 10,
+   "maxX": 3635,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 244,
+   "jumps": 4,
+   "maxX": 376,
+   "violations": []
+  }
+ },
+ {
+  "seed": 42,
+  "widestGap": 111,
+  "runner": {
+   "outcome": "goal",
+   "frames": 983,
+   "jumps": 10,
+   "maxX": 3639,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 137,
+   "jumps": 2,
+   "maxX": 395,
+   "violations": []
+  }
+ },
+ {
+  "seed": 43,
+  "widestGap": 140,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1090,
+   "jumps": 13,
+   "maxX": 4031,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 544,
+   "jumps": 9,
+   "maxX": 385,
+   "violations": []
+  }
+ },
+ {
+  "seed": 44,
+  "widestGap": 140,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1077,
+   "jumps": 12,
+   "maxX": 3984,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 121,
+   "jumps": 2,
+   "maxX": 421,
+   "violations": []
+  }
+ },
+ {
+  "seed": 45,
+  "widestGap": 133,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1086,
+   "jumps": 13,
+   "maxX": 4017,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 469,
+   "jumps": 8,
+   "maxX": 766,
+   "violations": []
+  }
+ },
+ {
+  "seed": 46,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "goal",
+   "frames": 978,
+   "jumps": 10,
+   "maxX": 3621,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 281,
+   "jumps": 4,
+   "maxX": 704,
+   "violations": []
+  }
+ },
+ {
+  "seed": 47,
+  "widestGap": 122,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1003,
+   "jumps": 10,
+   "maxX": 3712,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 543,
+   "jumps": 7,
+   "maxX": 1182,
+   "violations": []
+  }
+ },
+ {
+  "seed": 48,
+  "widestGap": 126,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1040,
+   "jumps": 12,
+   "maxX": 3848,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 160,
+   "jumps": 2,
+   "maxX": 426,
+   "violations": []
+  }
+ },
+ {
+  "seed": 49,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1027,
+   "jumps": 10,
+   "maxX": 3800,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 413,
+   "jumps": 7,
+   "maxX": 1062,
+   "violations": []
+  }
+ },
+ {
+  "seed": 50,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "goal",
+   "frames": 1027,
+   "jumps": 11,
+   "maxX": 3800,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ }
+]

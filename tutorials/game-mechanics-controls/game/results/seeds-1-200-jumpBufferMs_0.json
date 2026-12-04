@@ -1,0 +1,3602 @@
+[
+ {
+  "seed": 1,
+  "widestGap": 140,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 406,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 189,
+   "jumps": 0,
+   "maxX": 406,
+   "violations": []
+  }
+ },
+ {
+  "seed": 2,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 416,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 154,
+   "jumps": 0,
+   "maxX": 382,
+   "violations": []
+  }
+ },
+ {
+  "seed": 3,
+  "widestGap": 129,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 414,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 414,
+   "violations": []
+  }
+ },
+ {
+  "seed": 4,
+  "widestGap": 133,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 433,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 175,
+   "jumps": 0,
+   "maxX": 433,
+   "violations": []
+  }
+ },
+ {
+  "seed": 5,
+  "widestGap": 130,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 411,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 494,
+   "jumps": 0,
+   "maxX": 411,
+   "violations": []
+  }
+ },
+ {
+  "seed": 6,
+  "widestGap": 135,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 396,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 183,
+   "jumps": 0,
+   "maxX": 396,
+   "violations": []
+  }
+ },
+ {
+  "seed": 7,
+  "widestGap": 138,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 349,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 253,
+   "jumps": 0,
+   "maxX": 349,
+   "violations": []
+  }
+ },
+ {
+  "seed": 8,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 362,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 362,
+   "violations": []
+  }
+ },
+ {
+  "seed": 9,
+  "widestGap": 128,
+  "runner": {
+   "outcome": "fell",
+   "frames": 175,
+   "jumps": 0,
+   "maxX": 676,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 187,
+   "jumps": 0,
+   "maxX": 351,
+   "violations": []
+  }
+ },
+ {
+  "seed": 10,
+  "widestGap": 140,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 394,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 11,
+  "widestGap": 126,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 395,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 238,
+   "jumps": 0,
+   "maxX": 386,
+   "violations": []
+  }
+ },
+ {
+  "seed": 12,
+  "widestGap": 135,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 375,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 245,
+   "jumps": 0,
+   "maxX": 336,
+   "violations": []
+  }
+ },
+ {
+  "seed": 13,
+  "widestGap": 128,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 400,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 126,
+   "jumps": 0,
+   "maxX": 369,
+   "violations": []
+  }
+ },
+ {
+  "seed": 14,
+  "widestGap": 132,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 389,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 191,
+   "jumps": 0,
+   "maxX": 389,
+   "violations": []
+  }
+ },
+ {
+  "seed": 15,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 370,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 250,
+   "jumps": 0,
+   "maxX": 370,
+   "violations": []
+  }
+ },
+ {
+  "seed": 16,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 406,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 17,
+  "widestGap": 116,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 410,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 204,
+   "jumps": 0,
+   "maxX": 410,
+   "violations": []
+  }
+ },
+ {
+  "seed": 18,
+  "widestGap": 129,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 385,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 19,
+  "widestGap": 129,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 353,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 20,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 417,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 21,
+  "widestGap": 122,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 388,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 154,
+   "jumps": 0,
+   "maxX": 388,
+   "violations": []
+  }
+ },
+ {
+  "seed": 22,
+  "widestGap": 110,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 405,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 148,
+   "jumps": 0,
+   "maxX": 378,
+   "violations": []
+  }
+ },
+ {
+  "seed": 23,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 357,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 124,
+   "jumps": 0,
+   "maxX": 116,
+   "violations": []
+  }
+ },
+ {
+  "seed": 24,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 187,
+   "jumps": 0,
+   "maxX": 660,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 103,
+   "jumps": 0,
+   "maxX": 94,
+   "violations": []
+  }
+ },
+ {
+  "seed": 25,
+  "widestGap": 122,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 403,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 296,
+   "jumps": 0,
+   "maxX": 403,
+   "violations": []
+  }
+ },
+ {
+  "seed": 26,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 395,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 395,
+   "violations": []
+  }
+ },
+ {
+  "seed": 27,
+  "widestGap": 127,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 385,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 163,
+   "jumps": 0,
+   "maxX": 324,
+   "violations": []
+  }
+ },
+ {
+  "seed": 28,
+  "widestGap": 133,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 387,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 198,
+   "jumps": 0,
+   "maxX": 387,
+   "violations": []
+  }
+ },
+ {
+  "seed": 29,
+  "widestGap": 117,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 367,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 153,
+   "jumps": 0,
+   "maxX": 347,
+   "violations": []
+  }
+ },
+ {
+  "seed": 30,
+  "widestGap": 129,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 427,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 168,
+   "jumps": 0,
+   "maxX": 427,
+   "violations": []
+  }
+ },
+ {
+  "seed": 31,
+  "widestGap": 126,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 410,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 146,
+   "jumps": 0,
+   "maxX": 131,
+   "violations": []
+  }
+ },
+ {
+  "seed": 32,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 384,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 137,
+   "jumps": 0,
+   "maxX": 345,
+   "violations": []
+  }
+ },
+ {
+  "seed": 33,
+  "widestGap": 122,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 399,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 98,
+   "jumps": 0,
+   "maxX": 116,
+   "violations": []
+  }
+ },
+ {
+  "seed": 34,
+  "widestGap": 104,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 404,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 199,
+   "jumps": 0,
+   "maxX": 133,
+   "violations": []
+  }
+ },
+ {
+  "seed": 35,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 349,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 295,
+   "jumps": 0,
+   "maxX": 215,
+   "violations": []
+  }
+ },
+ {
+  "seed": 36,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 220,
+   "jumps": 0,
+   "maxX": 331,
+   "violations": []
+  }
+ },
+ {
+  "seed": 37,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 396,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 225,
+   "jumps": 0,
+   "maxX": 396,
+   "violations": []
+  }
+ },
+ {
+  "seed": 38,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 414,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 194,
+   "jumps": 0,
+   "maxX": 361,
+   "violations": []
+  }
+ },
+ {
+  "seed": 39,
+  "widestGap": 131,
+  "runner": {
+   "outcome": "fell",
+   "frames": 289,
+   "jumps": 0,
+   "maxX": 1026,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 240,
+   "jumps": 0,
+   "maxX": 512,
+   "violations": []
+  }
+ },
+ {
+  "seed": 40,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 407,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 196,
+   "jumps": 0,
+   "maxX": 407,
+   "violations": []
+  }
+ },
+ {
+  "seed": 41,
+  "widestGap": 132,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 426,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 228,
+   "jumps": 0,
+   "maxX": 382,
+   "violations": []
+  }
+ },
+ {
+  "seed": 42,
+  "widestGap": 111,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 403,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 145,
+   "jumps": 0,
+   "maxX": 403,
+   "violations": []
+  }
+ },
+ {
+  "seed": 43,
+  "widestGap": 140,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 252,
+   "jumps": 0,
+   "maxX": 335,
+   "violations": []
+  }
+ },
+ {
+  "seed": 44,
+  "widestGap": 140,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 425,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 124,
+   "jumps": 0,
+   "maxX": 425,
+   "violations": []
+  }
+ },
+ {
+  "seed": 45,
+  "widestGap": 133,
+  "runner": {
+   "outcome": "fell",
+   "frames": 209,
+   "jumps": 0,
+   "maxX": 766,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 467,
+   "jumps": 0,
+   "maxX": 766,
+   "violations": []
+  }
+ },
+ {
+  "seed": 46,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 189,
+   "jumps": 0,
+   "maxX": 728,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 267,
+   "jumps": 0,
+   "maxX": 713,
+   "violations": []
+  }
+ },
+ {
+  "seed": 47,
+  "widestGap": 122,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 406,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 144,
+   "jumps": 0,
+   "maxX": 406,
+   "violations": []
+  }
+ },
+ {
+  "seed": 48,
+  "widestGap": 126,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 426,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 345,
+   "violations": []
+  }
+ },
+ {
+  "seed": 49,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 382,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 382,
+   "violations": []
+  }
+ },
+ {
+  "seed": 50,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 398,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 51,
+  "widestGap": 128,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 362,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 147,
+   "jumps": 0,
+   "maxX": 362,
+   "violations": []
+  }
+ },
+ {
+  "seed": 52,
+  "widestGap": 131,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 368,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 368,
+   "violations": []
+  }
+ },
+ {
+  "seed": 53,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 167,
+   "jumps": 0,
+   "maxX": 647,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 254,
+   "jumps": 0,
+   "maxX": 361,
+   "violations": []
+  }
+ },
+ {
+  "seed": 54,
+  "widestGap": 130,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 372,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 158,
+   "jumps": 0,
+   "maxX": 347,
+   "violations": []
+  }
+ },
+ {
+  "seed": 55,
+  "widestGap": 126,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 389,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 56,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 362,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 362,
+   "violations": []
+  }
+ },
+ {
+  "seed": 57,
+  "widestGap": 129,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 416,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 183,
+   "jumps": 0,
+   "maxX": 416,
+   "violations": []
+  }
+ },
+ {
+  "seed": 58,
+  "widestGap": 94,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 394,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 165,
+   "jumps": 0,
+   "maxX": 394,
+   "violations": []
+  }
+ },
+ {
+  "seed": 59,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 384,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 296,
+   "jumps": 0,
+   "maxX": 384,
+   "violations": []
+  }
+ },
+ {
+  "seed": 60,
+  "widestGap": 127,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 377,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 61,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 398,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 72,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 62,
+  "widestGap": 123,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 417,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 340,
+   "jumps": 0,
+   "maxX": 232,
+   "violations": []
+  }
+ },
+ {
+  "seed": 63,
+  "widestGap": 138,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 370,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 370,
+   "violations": []
+  }
+ },
+ {
+  "seed": 64,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 426,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 406,
+   "violations": []
+  }
+ },
+ {
+  "seed": 65,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 358,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 358,
+   "violations": []
+  }
+ },
+ {
+  "seed": 66,
+  "widestGap": 115,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 361,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 67,
+  "widestGap": 138,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 181,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  }
+ },
+ {
+  "seed": 68,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 381,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 381,
+   "violations": []
+  }
+ },
+ {
+  "seed": 69,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 421,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 421,
+   "violations": []
+  }
+ },
+ {
+  "seed": 70,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 419,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 71,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 418,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 132,
+   "jumps": 0,
+   "maxX": 418,
+   "violations": []
+  }
+ },
+ {
+  "seed": 72,
+  "widestGap": 128,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 367,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 272,
+   "jumps": 0,
+   "maxX": 367,
+   "violations": []
+  }
+ },
+ {
+  "seed": 73,
+  "widestGap": 129,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 417,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 125,
+   "jumps": 0,
+   "maxX": 417,
+   "violations": []
+  }
+ },
+ {
+  "seed": 74,
+  "widestGap": 132,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 362,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 154,
+   "jumps": 0,
+   "maxX": 72,
+   "violations": []
+  }
+ },
+ {
+  "seed": 75,
+  "widestGap": 135,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 370,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 101,
+   "jumps": 0,
+   "maxX": 98,
+   "violations": []
+  }
+ },
+ {
+  "seed": 76,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 389,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 389,
+   "violations": []
+  }
+ },
+ {
+  "seed": 77,
+  "widestGap": 132,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 387,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 387,
+   "violations": []
+  }
+ },
+ {
+  "seed": 78,
+  "widestGap": 113,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 397,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 397,
+   "violations": []
+  }
+ },
+ {
+  "seed": 79,
+  "widestGap": 138,
+  "runner": {
+   "outcome": "fell",
+   "frames": 207,
+   "jumps": 0,
+   "maxX": 760,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 107,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 80,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 420,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 356,
+   "jumps": 0,
+   "maxX": 358,
+   "violations": []
+  }
+ },
+ {
+  "seed": 81,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 425,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 425,
+   "violations": []
+  }
+ },
+ {
+  "seed": 82,
+  "widestGap": 133,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 418,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 145,
+   "jumps": 0,
+   "maxX": 418,
+   "violations": []
+  }
+ },
+ {
+  "seed": 83,
+  "widestGap": 132,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 413,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 357,
+   "violations": []
+  }
+ },
+ {
+  "seed": 84,
+  "widestGap": 131,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 390,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 252,
+   "jumps": 0,
+   "maxX": 390,
+   "violations": []
+  }
+ },
+ {
+  "seed": 85,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 389,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 273,
+   "jumps": 0,
+   "maxX": 348,
+   "violations": []
+  }
+ },
+ {
+  "seed": 86,
+  "widestGap": 123,
+  "runner": {
+   "outcome": "fell",
+   "frames": 208,
+   "jumps": 0,
+   "maxX": 797,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 87,
+  "widestGap": 132,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 352,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 352,
+   "violations": []
+  }
+ },
+ {
+  "seed": 88,
+  "widestGap": 140,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 425,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 250,
+   "jumps": 0,
+   "maxX": 425,
+   "violations": []
+  }
+ },
+ {
+  "seed": 89,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 433,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 168,
+   "jumps": 0,
+   "maxX": 433,
+   "violations": []
+  }
+ },
+ {
+  "seed": 90,
+  "widestGap": 140,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 352,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 119,
+   "jumps": 0,
+   "maxX": 352,
+   "violations": []
+  }
+ },
+ {
+  "seed": 91,
+  "widestGap": 140,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 409,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 173,
+   "jumps": 0,
+   "maxX": 409,
+   "violations": []
+  }
+ },
+ {
+  "seed": 92,
+  "widestGap": 129,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 388,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 93,
+  "widestGap": 128,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 371,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 94,
+  "widestGap": 132,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 368,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 295,
+   "jumps": 0,
+   "maxX": 368,
+   "violations": []
+  }
+ },
+ {
+  "seed": 95,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 404,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 241,
+   "jumps": 0,
+   "maxX": 361,
+   "violations": []
+  }
+ },
+ {
+  "seed": 96,
+  "widestGap": 128,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 354,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 252,
+   "jumps": 0,
+   "maxX": 354,
+   "violations": []
+  }
+ },
+ {
+  "seed": 97,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 400,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 98,
+  "widestGap": 131,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 394,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 196,
+   "jumps": 0,
+   "maxX": 394,
+   "violations": []
+  }
+ },
+ {
+  "seed": 99,
+  "widestGap": 115,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 372,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 209,
+   "jumps": 0,
+   "maxX": 372,
+   "violations": []
+  }
+ },
+ {
+  "seed": 100,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 367,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 168,
+   "jumps": 0,
+   "maxX": 367,
+   "violations": []
+  }
+ },
+ {
+  "seed": 101,
+  "widestGap": 107,
+  "runner": {
+   "outcome": "fell",
+   "frames": 199,
+   "jumps": 0,
+   "maxX": 746,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 356,
+   "jumps": 0,
+   "maxX": 712,
+   "violations": []
+  }
+ },
+ {
+  "seed": 102,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 411,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 103,
+  "widestGap": 129,
+  "runner": {
+   "outcome": "fell",
+   "frames": 176,
+   "jumps": 0,
+   "maxX": 680,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 282,
+   "jumps": 0,
+   "maxX": 362,
+   "violations": []
+  }
+ },
+ {
+  "seed": 104,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 203,
+   "jumps": 0,
+   "maxX": 435,
+   "violations": []
+  }
+ },
+ {
+  "seed": 105,
+  "widestGap": 131,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 360,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 360,
+   "violations": []
+  }
+ },
+ {
+  "seed": 106,
+  "widestGap": 121,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 367,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 145,
+   "jumps": 0,
+   "maxX": 367,
+   "violations": []
+  }
+ },
+ {
+  "seed": 107,
+  "widestGap": 135,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 394,
+   "violations": []
+  }
+ },
+ {
+  "seed": 108,
+  "widestGap": 124,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 387,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 225,
+   "jumps": 0,
+   "maxX": 340,
+   "violations": []
+  }
+ },
+ {
+  "seed": 109,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 122,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  }
+ },
+ {
+  "seed": 110,
+  "widestGap": 127,
+  "runner": {
+   "outcome": "fell",
+   "frames": 216,
+   "jumps": 0,
+   "maxX": 772,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 328,
+   "jumps": 0,
+   "maxX": 772,
+   "violations": []
+  }
+ },
+ {
+  "seed": 111,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 139,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  }
+ },
+ {
+  "seed": 112,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 405,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 113,
+  "widestGap": 122,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 414,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 248,
+   "jumps": 0,
+   "maxX": 414,
+   "violations": []
+  }
+ },
+ {
+  "seed": 114,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 389,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 165,
+   "jumps": 0,
+   "maxX": 358,
+   "violations": []
+  }
+ },
+ {
+  "seed": 115,
+  "widestGap": 116,
+  "runner": {
+   "outcome": "hit",
+   "frames": 146,
+   "jumps": 0,
+   "maxX": 570,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "hit",
+   "frames": 397,
+   "jumps": 0,
+   "maxX": 569,
+   "violations": []
+  }
+ },
+ {
+  "seed": 116,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  }
+ },
+ {
+  "seed": 117,
+  "widestGap": 130,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 374,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 176,
+   "jumps": 0,
+   "maxX": 374,
+   "violations": []
+  }
+ },
+ {
+  "seed": 118,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 354,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 183,
+   "jumps": 0,
+   "maxX": 354,
+   "violations": []
+  }
+ },
+ {
+  "seed": 119,
+  "widestGap": 138,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 426,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 142,
+   "jumps": 0,
+   "maxX": 426,
+   "violations": []
+  }
+ },
+ {
+  "seed": 120,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 254,
+   "jumps": 0,
+   "maxX": 219,
+   "violations": []
+  }
+ },
+ {
+  "seed": 121,
+  "widestGap": 93,
+  "runner": {
+   "outcome": "fell",
+   "frames": 209,
+   "jumps": 0,
+   "maxX": 760,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 234,
+   "jumps": 0,
+   "maxX": 363,
+   "violations": []
+  }
+ },
+ {
+  "seed": 122,
+  "widestGap": 132,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 413,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 123,
+  "widestGap": 133,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 420,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 165,
+   "jumps": 0,
+   "maxX": 420,
+   "violations": []
+  }
+ },
+ {
+  "seed": 124,
+  "widestGap": 126,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 418,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 185,
+   "jumps": 0,
+   "maxX": 418,
+   "violations": []
+  }
+ },
+ {
+  "seed": 125,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 426,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 126,
+  "widestGap": 127,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 394,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 310,
+   "jumps": 0,
+   "maxX": 394,
+   "violations": []
+  }
+ },
+ {
+  "seed": 127,
+  "widestGap": 121,
+  "runner": {
+   "outcome": "hit",
+   "frames": 145,
+   "jumps": 0,
+   "maxX": 566,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 202,
+   "jumps": 0,
+   "maxX": 370,
+   "violations": []
+  }
+ },
+ {
+  "seed": 128,
+  "widestGap": 138,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 389,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 268,
+   "jumps": 0,
+   "maxX": 389,
+   "violations": []
+  }
+ },
+ {
+  "seed": 129,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 364,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 218,
+   "jumps": 0,
+   "maxX": 364,
+   "violations": []
+  }
+ },
+ {
+  "seed": 130,
+  "widestGap": 133,
+  "runner": {
+   "outcome": "fell",
+   "frames": 207,
+   "jumps": 0,
+   "maxX": 731,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 366,
+   "violations": []
+  }
+ },
+ {
+  "seed": 131,
+  "widestGap": 116,
+  "runner": {
+   "outcome": "fell",
+   "frames": 172,
+   "jumps": 0,
+   "maxX": 602,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 132,
+  "widestGap": 128,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 380,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 147,
+   "jumps": 0,
+   "maxX": 380,
+   "violations": []
+  }
+ },
+ {
+  "seed": 133,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 401,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 250,
+   "jumps": 0,
+   "maxX": 377,
+   "violations": []
+  }
+ },
+ {
+  "seed": 134,
+  "widestGap": 124,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 406,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 272,
+   "jumps": 0,
+   "maxX": 380,
+   "violations": []
+  }
+ },
+ {
+  "seed": 135,
+  "widestGap": 128,
+  "runner": {
+   "outcome": "fell",
+   "frames": 215,
+   "jumps": 0,
+   "maxX": 784,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 278,
+   "jumps": 0,
+   "maxX": 784,
+   "violations": []
+  }
+ },
+ {
+  "seed": 136,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 382,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 643,
+   "jumps": 0,
+   "maxX": 382,
+   "violations": []
+  }
+ },
+ {
+  "seed": 137,
+  "widestGap": 140,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 416,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 138,
+  "widestGap": 140,
+  "runner": {
+   "outcome": "fell",
+   "frames": 215,
+   "jumps": 0,
+   "maxX": 800,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 241,
+   "jumps": 0,
+   "maxX": 435,
+   "violations": []
+  }
+ },
+ {
+  "seed": 139,
+  "widestGap": 110,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 390,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 187,
+   "jumps": 0,
+   "maxX": 390,
+   "violations": []
+  }
+ },
+ {
+  "seed": 140,
+  "widestGap": 128,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 369,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 156,
+   "jumps": 0,
+   "maxX": 368,
+   "violations": []
+  }
+ },
+ {
+  "seed": 141,
+  "widestGap": 140,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 421,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 335,
+   "jumps": 0,
+   "maxX": 337,
+   "violations": []
+  }
+ },
+ {
+  "seed": 142,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 408,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 135,
+   "jumps": 0,
+   "maxX": 408,
+   "violations": []
+  }
+ },
+ {
+  "seed": 143,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 429,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 144,
+  "widestGap": 104,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 354,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 354,
+   "violations": []
+  }
+ },
+ {
+  "seed": 145,
+  "widestGap": 114,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 404,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 348,
+   "jumps": 0,
+   "maxX": 404,
+   "violations": []
+  }
+ },
+ {
+  "seed": 146,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 352,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 120,
+   "jumps": 0,
+   "maxX": 352,
+   "violations": []
+  }
+ },
+ {
+  "seed": 147,
+  "widestGap": 121,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 383,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 148,
+   "jumps": 0,
+   "maxX": 365,
+   "violations": []
+  }
+ },
+ {
+  "seed": 148,
+  "widestGap": 131,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 396,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 172,
+   "jumps": 0,
+   "maxX": 395,
+   "violations": []
+  }
+ },
+ {
+  "seed": 149,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 391,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 130,
+   "jumps": 0,
+   "maxX": 349,
+   "violations": []
+  }
+ },
+ {
+  "seed": 150,
+  "widestGap": 132,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 413,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 214,
+   "jumps": 0,
+   "maxX": 391,
+   "violations": []
+  }
+ },
+ {
+  "seed": 151,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 374,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 160,
+   "jumps": 0,
+   "maxX": 374,
+   "violations": []
+  }
+ },
+ {
+  "seed": 152,
+  "widestGap": 127,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 393,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 191,
+   "jumps": 0,
+   "maxX": 393,
+   "violations": []
+  }
+ },
+ {
+  "seed": 153,
+  "widestGap": 138,
+  "runner": {
+   "outcome": "fell",
+   "frames": 184,
+   "jumps": 0,
+   "maxX": 644,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 251,
+   "jumps": 0,
+   "maxX": 644,
+   "violations": []
+  }
+ },
+ {
+  "seed": 154,
+  "widestGap": 135,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 396,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 282,
+   "jumps": 0,
+   "maxX": 382,
+   "violations": []
+  }
+ },
+ {
+  "seed": 155,
+  "widestGap": 133,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 382,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 129,
+   "jumps": 0,
+   "maxX": 382,
+   "violations": []
+  }
+ },
+ {
+  "seed": 156,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 395,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 229,
+   "jumps": 0,
+   "maxX": 395,
+   "violations": []
+  }
+ },
+ {
+  "seed": 157,
+  "widestGap": 133,
+  "runner": {
+   "outcome": "fell",
+   "frames": 215,
+   "jumps": 0,
+   "maxX": 823,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 396,
+   "jumps": 0,
+   "maxX": 801,
+   "violations": []
+  }
+ },
+ {
+  "seed": 158,
+  "widestGap": 140,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 356,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 200,
+   "jumps": 0,
+   "maxX": 356,
+   "violations": []
+  }
+ },
+ {
+  "seed": 159,
+  "widestGap": 118,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 376,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 376,
+   "violations": []
+  }
+ },
+ {
+  "seed": 160,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 338,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  }
+ },
+ {
+  "seed": 161,
+  "widestGap": 130,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 375,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 375,
+   "violations": []
+  }
+ },
+ {
+  "seed": 162,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 424,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 368,
+   "jumps": 0,
+   "maxX": 424,
+   "violations": []
+  }
+ },
+ {
+  "seed": 163,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 393,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 171,
+   "jumps": 0,
+   "maxX": 393,
+   "violations": []
+  }
+ },
+ {
+  "seed": 164,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 186,
+   "jumps": 0,
+   "maxX": 702,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 186,
+   "jumps": 0,
+   "maxX": 695,
+   "violations": []
+  }
+ },
+ {
+  "seed": 165,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 400,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 166,
+  "widestGap": 132,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 416,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 205,
+   "jumps": 0,
+   "maxX": 368,
+   "violations": []
+  }
+ },
+ {
+  "seed": 167,
+  "widestGap": 140,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 138,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  }
+ },
+ {
+  "seed": 168,
+  "widestGap": 110,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 366,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 152,
+   "jumps": 0,
+   "maxX": 366,
+   "violations": []
+  }
+ },
+ {
+  "seed": 169,
+  "widestGap": 124,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 377,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 142,
+   "jumps": 0,
+   "maxX": 353,
+   "violations": []
+  }
+ },
+ {
+  "seed": 170,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 171,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 406,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 171,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 172,
+  "widestGap": 131,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 352,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 136,
+   "jumps": 0,
+   "maxX": 352,
+   "violations": []
+  }
+ },
+ {
+  "seed": 173,
+  "widestGap": 135,
+  "runner": {
+   "outcome": "fell",
+   "frames": 176,
+   "jumps": 0,
+   "maxX": 670,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 322,
+   "jumps": 0,
+   "maxX": 425,
+   "violations": []
+  }
+ },
+ {
+  "seed": 174,
+  "widestGap": 109,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 406,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 230,
+   "jumps": 0,
+   "maxX": 406,
+   "violations": []
+  }
+ },
+ {
+  "seed": 175,
+  "widestGap": 127,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 405,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 165,
+   "jumps": 0,
+   "maxX": 405,
+   "violations": []
+  }
+ },
+ {
+  "seed": 176,
+  "widestGap": 132,
+  "runner": {
+   "outcome": "fell",
+   "frames": 265,
+   "jumps": 0,
+   "maxX": 982,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 100,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 177,
+  "widestGap": 127,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 404,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 135,
+   "jumps": 0,
+   "maxX": 404,
+   "violations": []
+  }
+ },
+ {
+  "seed": 178,
+  "widestGap": 138,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 170,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  }
+ },
+ {
+  "seed": 179,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 403,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 164,
+   "jumps": 0,
+   "maxX": 403,
+   "violations": []
+  }
+ },
+ {
+  "seed": 180,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 222,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  }
+ },
+ {
+  "seed": 181,
+  "widestGap": 138,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 385,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 212,
+   "jumps": 0,
+   "maxX": 385,
+   "violations": []
+  }
+ },
+ {
+  "seed": 182,
+  "widestGap": 138,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 137,
+   "jumps": 0,
+   "maxX": 413,
+   "violations": []
+  }
+ },
+ {
+  "seed": 183,
+  "widestGap": 138,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 351,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 169,
+   "jumps": 0,
+   "maxX": 351,
+   "violations": []
+  }
+ },
+ {
+  "seed": 184,
+  "widestGap": 129,
+  "runner": {
+   "outcome": "hit",
+   "frames": 143,
+   "jumps": 0,
+   "maxX": 559,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "hit",
+   "frames": 349,
+   "jumps": 0,
+   "maxX": 561,
+   "violations": []
+  }
+ },
+ {
+  "seed": 185,
+  "widestGap": 133,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 421,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 231,
+   "jumps": 0,
+   "maxX": 402,
+   "violations": []
+  }
+ },
+ {
+  "seed": 186,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 404,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 122,
+   "jumps": 0,
+   "maxX": 404,
+   "violations": []
+  }
+ },
+ {
+  "seed": 187,
+  "widestGap": 127,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 427,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 212,
+   "jumps": 0,
+   "maxX": 427,
+   "violations": []
+  }
+ },
+ {
+  "seed": 188,
+  "widestGap": 130,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 403,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 300,
+   "jumps": 0,
+   "maxX": 403,
+   "violations": []
+  }
+ },
+ {
+  "seed": 189,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 355,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 213,
+   "jumps": 0,
+   "maxX": 355,
+   "violations": []
+  }
+ },
+ {
+  "seed": 190,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 394,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 304,
+   "jumps": 0,
+   "maxX": 394,
+   "violations": []
+  }
+ },
+ {
+  "seed": 191,
+  "widestGap": 119,
+  "runner": {
+   "outcome": "fell",
+   "frames": 199,
+   "jumps": 0,
+   "maxX": 743,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 263,
+   "jumps": 0,
+   "maxX": 738,
+   "violations": []
+  }
+ },
+ {
+  "seed": 192,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 355,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 247,
+   "jumps": 0,
+   "maxX": 355,
+   "violations": []
+  }
+ },
+ {
+  "seed": 193,
+  "widestGap": 139,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 416,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 190,
+   "jumps": 0,
+   "maxX": 416,
+   "violations": []
+  }
+ },
+ {
+  "seed": 194,
+  "widestGap": 134,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 422,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 183,
+   "jumps": 0,
+   "maxX": 422,
+   "violations": []
+  }
+ },
+ {
+  "seed": 195,
+  "widestGap": 136,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 426,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 155,
+   "jumps": 0,
+   "maxX": 426,
+   "violations": []
+  }
+ },
+ {
+  "seed": 196,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 411,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 125,
+   "jumps": 0,
+   "maxX": 391,
+   "violations": []
+  }
+ },
+ {
+  "seed": 197,
+  "widestGap": 138,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 369,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 226,
+   "jumps": 0,
+   "maxX": 369,
+   "violations": []
+  }
+ },
+ {
+  "seed": 198,
+  "widestGap": 135,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 170,
+   "jumps": 0,
+   "maxX": 434,
+   "violations": []
+  }
+ },
+ {
+  "seed": 199,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 433,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 55,
+   "jumps": 0,
+   "maxX": 50,
+   "violations": []
+  }
+ },
+ {
+  "seed": 200,
+  "widestGap": 137,
+  "runner": {
+   "outcome": "fell",
+   "frames": 109,
+   "jumps": 0,
+   "maxX": 376,
+   "violations": []
+  },
+  "masher": {
+   "outcome": "fell",
+   "frames": 182,
+   "jumps": 0,
+   "maxX": 359,
+   "violations": []
+  }
+ }
+]

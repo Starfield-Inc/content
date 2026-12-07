@@ -1,0 +1,17 @@
+
+Running 3 tests using 1 worker
+
+walked off roof A without jumping
+game state: {"state":"playing","player":{"x":60,"y":420,"onGround":true},"hasLantern":false,"falls":1}
+saved shots/falls.png
+  ✓  1 tests/falls.spec.js:3:1 › falling into the first gap sends the courier back to the start (3.6s)
+game state: {"state":"playing","player":{"x":60,"y":420,"onGround":true},"hasLantern":false,"falls":0}
+saved shots/start.png
+  ✓  2 tests/start.spec.js:3:1 › the first scene loads with the courier on roof A (1.1s)
+jump at x 251
+jump at x 573
+after 3.7 s: {"state":"won","player":{"x":873.9999999999975,"y":420,"onGround":true},"hasLantern":true,"falls":0}
+saved shots/win.png
+  ✓  3 tests/win.spec.js:5:1 › a player who runs and jumps delivers the lantern (4.3s)
+
+  3 passed (10.1s)

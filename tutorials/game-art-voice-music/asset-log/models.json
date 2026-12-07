@@ -1,0 +1,55 @@
+{
+  "flux2-klein-4b": {
+    "name": "FLUX.2 [klein] 4B (4-bit MLX)",
+    "repo": "mlx-community/flux2-klein-4b-4bit",
+    "base": "black-forest-labs/FLUX.2-klein-4B",
+    "licence": "apache-2.0",
+    "revision": "860e87183ceb29e39627c0612ebd66d8ea66e68c",
+    "updated": "2026-05-23",
+    "page": "https://huggingface.co/mlx-community/flux2-klein-4b-4bit",
+    "commercial_lines": [],
+    "checked": "2026-12-03",
+    "base_model": {
+      "licence": "apache-2.0",
+      "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+      "updated": "2026-02-24",
+      "page": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B",
+      "commercial_lines": [
+        "5. Open weights available for commercial use under the [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0).",
+        "4. Release decision. After safety fine-tuning and prior to release, we conducted a final third-party evaluation of the proposed release checkpoints, focused on T2I and ...",
+        "5. Inference filters. The repository for the FLUX.2 [klein] models includes filters for NSFW and protected content in inputs and outputs. Filters or manual review must ...",
+        "7. Policies. Acceptable use of our models and access to our API are governed by policies set out in applicable documentation, including FLUX Non-Commercial License (for ..."
+      ]
+    }
+  },
+  "kokoro": {
+    "name": "Kokoro-82M v1.0",
+    "repo": "hexgrad/Kokoro-82M",
+    "licence": "apache-2.0",
+    "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+    "updated": "2025-04-10",
+    "page": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "commercial_lines": [
+      "This is an Apache-licensed model, and Kokoro has been deployed in numerous projects and commercial APIs. We welcome the deployment of the model in real use cases."
+    ],
+    "checked": "2026-12-03"
+  },
+  "ace-step": {
+    "name": "ACE-Step 1.5 turbo",
+    "repo": "ACE-Music/Ace-Step1.5",
+    "parts": [
+      "acestep-v15-turbo/",
+      "vae/",
+      "Qwen3-Embedding-0.6B/"
+    ],
+    "licence": "mit",
+    "revision": "19671f406d603126926c1b7e2adc169acbcade22",
+    "updated": "2026-02-03",
+    "page": "https://huggingface.co/ACE-Music/Ace-Step1.5",
+    "commercial_lines": [
+      "ACE-Step v1.5 is a highly efficient open-source music foundation model designed to bring commercial-grade music generation to consumer hardware.",
+      "Commercial-Ready: Unlike many models trained on ambiguous datasets, ACE-Step v1.5 is designed for creators. You can strictly use the generated music for commercial ..."
+    ],
+    "checked": "2026-12-03"
+  }
+}

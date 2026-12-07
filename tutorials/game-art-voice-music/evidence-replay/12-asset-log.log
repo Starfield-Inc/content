@@ -1,0 +1,12 @@
+music/night-loop.wav           music loop    ACE-Step 1.5 turbo             19671f406d mit           2026-12-03
+sprites/courier.png            sprite        FLUX.2 [klein] 4B (4-bit MLX)  860e87183c apache-2.0    2026-12-03
+sprites/lantern.png            sprite        FLUX.2 [klein] 4B (4-bit MLX)  860e87183c apache-2.0    2026-12-03
+sprites/rooftop.png            texture       FLUX.2 [klein] 4B (4-bit MLX)  860e87183c apache-2.0    2026-12-03
+sprites/skyline.png            texture       FLUX.2 [klein] 4B (4-bit MLX)  860e87183c apache-2.0    2026-12-03
+voice/courier.wav              voice line    Kokoro-82M v1.0                f3ff357179 apache-2.0    2026-12-03
+voice/dispatcher.wav           voice line    Kokoro-82M v1.0                f3ff357179 apache-2.0    2026-12-03
+voice/lamplighter.wav          voice line    Kokoro-82M v1.0                f3ff357179 apache-2.0    2026-12-03
+sfx: jump, pickup, land, fall  sound effect  none (Web Audio API code)      -          your own code -
+
+shipped files: 8, logged files: 8, problems: 0
+wrote asset-log/ASSET_LOG.md

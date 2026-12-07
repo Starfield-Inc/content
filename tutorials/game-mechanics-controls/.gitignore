@@ -1,0 +1,8 @@
+node_modules/
+.env
+agent/.claude-empty/
+game/test-results/
+game/playwright-report/
+game/results/
+game/shots/
+_replay/

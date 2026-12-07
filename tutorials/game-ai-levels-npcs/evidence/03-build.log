@@ -1,0 +1,20 @@
+
+> build
+> vite build
+
+vite v8.4.1 building client environment for production...
+transforming...
+✓ 12 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/bench.html                                                 0.42 kB │ gzip:     0.29 kB
+dist/index.html                                                 0.97 kB │ gzip:     0.56 kB
+dist/assets/ai-worker-CbNpdOkL.js                               1.42 kB
+dist/assets/transformers.web-BD0myqzJ.js                      546.41 kB
+dist/assets/lib-BEnhSSBN.js                                 6,118.66 kB
+dist/assets/ort-wasm-simd-threaded.asyncify-CxOG5pUO.wasm  26,861.77 kB │ gzip: 6,762.79 kB
+dist/assets/bench-nmoWcIWy.js                                   0.50 kB │ gzip:     0.37 kB
+dist/assets/ai-client-B_7H1RZT.js                               1.32 kB │ gzip:     0.71 kB
+dist/assets/game-DksxgAj3.js                                1,204.87 kB │ gzip:   323.05 kB
+
+✓ built in 2.03s

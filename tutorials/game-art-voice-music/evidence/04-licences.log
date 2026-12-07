@@ -1,0 +1,29 @@
+FLUX.2 [klein] 4B (4-bit MLX)
+  page:     https://huggingface.co/mlx-community/flux2-klein-4b-4bit
+  licence:  apache-2.0
+  revision: 860e87183c (updated 2026-05-23)
+  download: 4.6 GB
+  based on: https://huggingface.co/black-forest-labs/FLUX.2-klein-4B
+  base licence: apache-2.0, full-size download 23.7 GB
+  base card says: 5. Open weights available for commercial use under the [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0).
+  base card says: 4. Release decision. After safety fine-tuning and prior to release, we conducted a final third-party evaluation of the proposed release checkpoints, focused on T2I and ...
+  base card says: 5. Inference filters. The repository for the FLUX.2 [klein] models includes filters for NSFW and protected content in inputs and outputs. Filters or manual review must ...
+
+Kokoro-82M v1.0
+  page:     https://huggingface.co/hexgrad/Kokoro-82M
+  licence:  apache-2.0
+  revision: f3ff357179 (updated 2025-04-10)
+  download: 0.4 GB
+  card says: This is an Apache-licensed model, and Kokoro has been deployed in numerous projects and commercial APIs. We welcome the deployment of the model in real use cases.
+
+ACE-Step 1.5 turbo
+  page:     https://huggingface.co/ACE-Music/Ace-Step1.5
+  licence:  mit
+  revision: 19671f406d (updated 2026-02-03)
+  download: 6.3 GB of 10.1 GB (acestep-v15-turbo, vae, Qwen3-Embedding-0.6B)
+  card says: ACE-Step v1.5 is a highly efficient open-source music foundation model designed to bring commercial-grade music generation to consumer hardware.
+  card says: Commercial-Ready: Unlike many models trained on ambiguous datasets, ACE-Step v1.5 is designed for creators. You can strictly use the generated music for commercial ...
+
+Not used: Tongyi-MAI/Z-Image-Turbo, licence apache-2.0, full-size download 32.9 GB
+
+saved 3 models to asset-log/models.json

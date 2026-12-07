@@ -1,0 +1,29 @@
+[
+  {
+    "id": "line-lamplighter",
+    "who": "lamplighter",
+    "name": "Lamplighter",
+    "voice": "bm_george",
+    "lang": "b",
+    "text": "Keep that lantern lit, courier. The rooftops get dark after midnight.",
+    "file": "lamplighter.wav"
+  },
+  {
+    "id": "line-courier",
+    "who": "courier",
+    "name": "Courier",
+    "voice": "af_heart",
+    "lang": "a",
+    "text": "Got it. One more roof and I'm home.",
+    "file": "courier.wav"
+  },
+  {
+    "id": "line-dispatcher",
+    "who": "dispatcher",
+    "name": "Dispatcher",
+    "voice": "am_michael",
+    "lang": "a",
+    "text": "Lantern delivered. Nice running tonight.",
+    "file": "dispatcher.wav"
+  }
+]

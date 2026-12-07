@@ -1,0 +1,28 @@
+Chrome 158.0.8127.89
+loaded skyline 768x432
+loaded rooftop 512x512
+loaded courier 146x192
+loaded lantern 72x112
+loaded music 21.33 s at 44100 Hz
+loaded line-lamplighter 5.07 s at 44100 Hz
+loaded line-dispatcher 3.42 s at 44100 Hz
+loaded audio context 44100 Hz
+
+played-event log from the page:
+  t=0.00 s  suspended music night-loop.wav   21.33 s, loop level after 300 ms 0.0203
+  t=0.00 s  suspended voice lamplighter.wav  5.07 s       level after 300 ms 0.0203
+  t=0.31 s  running   sfx   land                          level after 300 ms 0.0855
+  t=1.50 s  running   sfx   jump                          level after 300 ms 0.0627
+  t=2.25 s  running   sfx   land                          level after 300 ms 0.0924
+  t=3.34 s  running   sfx   jump                          level after 300 ms 0.0316
+  t=4.29 s  running   sfx   land                          level after 300 ms 0.0182
+  t=5.42 s  running   sfx   jump                          level after 300 ms 0.015
+  t=6.19 s  running   sfx   land                          level after 300 ms 0.0296
+  t=7.37 s  running   sfx   pickup                        level after 300 ms 0.0093
+  t=7.37 s  running   voice dispatcher.wav   3.42 s       level after 300 ms 0.0093
+
+at the end: audio context running, clock 7.8 s, output level 0.0275
+music playing: true, position 7.8 s, loop: true
+
+kinds played: music, sfx, voice; events with sound at the output: 11 of 11
+lantern picked up: true; screenshot taken: true

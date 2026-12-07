@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.env
+evidence/*.html
+_replay/
+tools/ACE-Step-1.5/
+tools/ace-checkpoints/
+tools/ace-out/
+game/node_modules/
+game/dist/
+game/shots/
+assets/raw/
+.cache/

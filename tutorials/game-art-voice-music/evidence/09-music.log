@@ -1,0 +1,20 @@
+loaded ACE-Step turbo on mps in 119.1 s
+generated 30.00 s of audio at 48000 Hz, 2 channels, in 128.8 s
+loop: 8 bars at 90 BPM = 21.33 s, 48000 Hz, 2 channels
+seam jump (end to start): 0.047 before the blend, 0.007 after
+peak process memory: 5.2 GB
+peak MLX memory: 11.1 GB
+wrote game/public/assets/music/night-loop.wav
+2026-12-03 22:51:37.575 | WARNING  | acestep.training.trainer:<module>:40 - bitsandbytes not installed. Using standard AdamW.
+WARNING: [initialize_service] Model code mismatch detected for 'acestep-v15-turbo': ['modeling_acestep_v15_turbo.py', 'configuration_acestep_v15.py']. Auto-syncing from acestep/models/...
+
+MLX DiT diffusion:   0%|          | 0/8 [00:00<?, ?it/s]
+MLX DiT diffusion:  12%|█▎        | 1/8 [00:40<04:41, 40.18s/it]
+MLX DiT diffusion:  25%|██▌       | 2/8 [00:46<02:02, 20.48s/it]
+MLX DiT diffusion:  38%|███▊      | 3/8 [00:54<01:14, 14.80s/it]
+MLX DiT diffusion:  50%|█████     | 4/8 [00:57<00:40, 10.16s/it]
+MLX DiT diffusion:  62%|██████▎   | 5/8 [01:00<00:22,  7.35s/it]
+MLX DiT diffusion:  75%|███████▌  | 6/8 [01:02<00:11,  5.73s/it]
+MLX DiT diffusion:  88%|████████▊ | 7/8 [01:04<00:04,  4.45s/it]
+MLX DiT diffusion: 100%|██████████| 8/8 [01:05<00:00,  3.22s/it]
+MLX DiT diffusion: 100%|██████████| 8/8 [01:05<00:00,  8.16s/it]

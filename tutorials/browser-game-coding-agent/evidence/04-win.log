@@ -1,0 +1,10 @@
+
+Running 1 test using 1 worker
+
+jump at x 251
+jump at x 573
+after 3.8 s: {"state":"won","player":{"x":873.9999999999975,"y":420,"onGround":true},"hasLantern":true}
+saved shots/win.png
+  ✓  1 tests/win.spec.js:5:1 › a player who runs and jumps delivers the lantern (4.9s)
+
+  1 passed (6.7s)

@@ -1,0 +1,8 @@
+
+added 20 packages in 3s
+browser-game-coding-agent@1.0.0 .
+├── @playwright/test@1.65.2
+├── phaser@3.90.0
+└── vite@8.4.1
+
+"vite --host 127.0.0.1 --port 5141 --strictPort"

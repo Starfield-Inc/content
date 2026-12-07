@@ -1,0 +1,9 @@
+
+> bots
+> node scripts/bots.mjs --sweep jumpHeight:90,100,110,120
+
+Sweep of jumpHeight, seeds 1-200, runner bot only counts here
+  jumpHeight 90     runner reached the goal on 199/200  seeds, rule checks 10/10
+  jumpHeight 100    runner reached the goal on 200/200  seeds, rule checks 10/10
+  jumpHeight 110    runner reached the goal on 200/200  seeds, rule checks 10/10
+  jumpHeight 120    runner reached the goal on 200/200  seeds, rule checks 10/10

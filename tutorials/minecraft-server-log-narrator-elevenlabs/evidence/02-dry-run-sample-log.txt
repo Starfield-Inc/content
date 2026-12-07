@@ -1,0 +1,2 @@
+[dry run] 001-join: Alex has entered the world.
+exit 0

@@ -1,0 +1,1 @@
+frames 59521 rate 24000 channels 1 peak 27304 rms 5307.6

@@ -1,0 +1,14 @@
+{
+  "name": "openclaw-moltbook-check",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Small check script that reads Moltbook config and calls the Moltbook API",
+  "type": "module",
+  "scripts": {
+    "openclaw": "openclaw",
+    "check": "node check-moltbook.mjs"
+  },
+  "dependencies": {
+    "openclaw": "2026.12.1"
+  }
+}

@@ -1,0 +1,27 @@
+Returns events on the given calendar matching all specified constraints. Time constraints should not be specified unless requested by the user. For open-ended keyword or topic-based searches on the primary calendar, the search_events tool must be used instead.
+
+Usage:
+  gwscli calendar list_events [flags]
+
+Flags:
+      --endTime string                Optional. The upper bound of a time range. Must only be set when a specific timeframe or a time in the past is requested by the user. Must be an ISO 8601 timestamp greater than 'startTime'. Default: 'startTime' + 7 days. Follows the same rules as 'startTime', including when passing 'startTime' + 7 days: no UTC offset and no trailing 'Z'.
+      --eventTypeFilter stringArray   Optional. Deprecated: use 'eventType' instead.
+      --fullText string               Optional. Free-form case-insensitive search matching title, description, location, or attendees. Matches events containing all query terms verbatim (AND search).
+      --orderBy string                Optional. The order in which events should be returned. Possible values are: - 'default' - Unspecified, but deterministic ordering (default). - 'startTime' - Order by start time ascending. - 'startTimeDesc' - Order by start time descending. - 'lastModified' - Order by last modification time ascending. 
+      --timeZone string               Optional. The time zone (IANA ID, for example 'Europe/Zurich') used to resolve timezone-less dates. Only use this parameter if the user explicitly states a time zone, but always set it when they do, even if that time zone looks like the user's own. Otherwise leave it unset: the server resolves the user's time zone automatically.
+      --calendarId string             Optional. ID of the calendar containing the events. Email address - can be resolved using 'list_calendars'. Default: primary calendar.
+      --eventType stringArray         Optional. The event types to return. If empty, only the following event types are returned: 'DEFAULT', 'OUT_OF_OFFICE', 'FOCUS_TIME', 'FROM_GMAIL'
+      --pageSize int                  Optional. Max events per page (default '100', max '250'). Recommended: '10'.
+      --pageToken string              Optional. Next page token. Use the value from the previous page's 'nextPageToken'.
+      --startTime string              Optional. The lower bound of a time range. Must only be set when a specific timeframe is requested by the user. Must be an ISO 8601 timestamp less than 'endTime'. Default: now. Pass the local time with no UTC offset and no trailing 'Z' (for example '2026-04-30T10:00:00'), including when passing now; only include an offset if the user themselves stated one. If the user named a time zone, leave this without offset and put its IANA name in this request's top-level 'timeZone' field.
+      --schema                        Print the output schema and structure, then exit.
+      --show-scopes                   Show the OAuth scopes required for this command in the help output.
+
+Global Flags:
+  -h, --help                 Print help message
+      --oauth_token string   OAuth token to authenticate requests directly
+
+Output Format:
+  Format: JSON
+  Run with --schema to view full response structure and field definitions.
+exit=0

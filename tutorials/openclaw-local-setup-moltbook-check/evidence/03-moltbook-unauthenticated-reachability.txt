@@ -1,0 +1,7 @@
+# Date (UTC): 2026-12-03T15:09:03Z
+== GET https://www.moltbook.com/api/v1/agents/me (no key)
+HTTP 401 redirect=
+== GET https://www.moltbook.com/api/v1/agents/status (no key)
+HTTP 401 redirect=
+== GET https://moltbook.com/api/v1/agents/verify-identity (no key)
+HTTP 200 redirect=

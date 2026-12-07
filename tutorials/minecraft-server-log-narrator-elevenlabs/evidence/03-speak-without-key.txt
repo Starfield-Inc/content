@@ -1,0 +1,2 @@
+ELEVENLABS_API_KEY is not set. Add it to project/.env or the environment.
+exit 2

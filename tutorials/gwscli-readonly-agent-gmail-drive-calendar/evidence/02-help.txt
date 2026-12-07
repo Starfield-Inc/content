@@ -1,0 +1,33 @@
+Google Workspace CLI - manage Google Workspace services.
+
+Usage:
+  gwscli [command]
+
+Available Services:
+  calendar    Schedule meetings, check availability, and manage events
+  chat        Send messages, read conversations, and manage Chat spaces
+  docs        Read and edit Google Docs documents
+  drive       Search, upload, download, and organize Drive files
+  gmail       Search emails, read threads, manage labels, and create drafts
+  people      Search directory profiles and view personal contacts
+  sheets      Read, write, format, and analyze Sheets data
+  slides      Read and edit Slides presentations
+  tasks       Create, read, and manage Google Tasks and task lists
+
+Utility Commands:
+  auth        Sign in, sign out, and manage authentication
+  logging     Manage telemetry and usage logging
+  privacy     Print the Privacy Policy URL
+  skills      Discover and manage agent skills
+  terms       Print the Terms of Service URL
+  version     Print the version
+
+Additional Commands:
+  help        Help about any command
+
+Flags:
+  -h, --help                 Print help message
+      --oauth_token string   OAuth token to authenticate requests directly
+
+Use "gwscli [command] --help" for more information about a command.
+exit=0

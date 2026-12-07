@@ -1,0 +1,10 @@
+Official docs read on 2026-12-03 (fetched with curl, text extracted, HTTP status shown)
+200 https://ai.google.dev/gemini-api/docs/live-api/get-started-websocket  (overview, endpoint, audio mimeType rate=16000, receive shapes)
+200 https://ai.google.dev/gemini-api/docs/live                            (technical specs: input 16-bit PCM 16 kHz LE; output 16-bit PCM 24 kHz LE)
+200 https://ai.google.dev/gemini-api/docs/live-api/get-started-sdk         (google-genai client.aio.live.connect, send_realtime_input, receive)
+200 https://ai.google.dev/gemini-api/docs/live-api/capabilities            (input/output audio transcription config, prebuilt voice config)
+200 https://ai.google.dev/gemini-api/docs/models                           (Live model list: gemini-4-live)
+200 https://ai.google.dev/gemini-api/docs/models/gemini-4-live             (status "Stable: gemini-4-live")
+404 https://ai.google.dev/gemini-api/docs/live-api/audio-formats           (not found; audio numbers taken from the Live overview table instead)
+200 https://fastapi.tiangolo.com/advanced/websockets/                      (WebSocket endpoint, receive, WebSocketDisconnect)
+Not opened: any lablab.ai or lablab.build page, lablab-ai/community-content, and any old tutorial or seed material.

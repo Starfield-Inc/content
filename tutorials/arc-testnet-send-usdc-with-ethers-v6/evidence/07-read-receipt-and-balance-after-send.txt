@@ -1,0 +1,13 @@
+$ npm run read-receipt -- 0xd77de3d4865a97dce2d87d1e0100040608b4cabc90fb32e54bed0bde14fe90fe
+Status: success
+Block: 75407380
+Gas used: 73938
+Transfer: 0x23b19d64aD57F63451A3476579E73B6AC80885F3 -> 0x6A62Be8e9b75430050CF02E62940AF956c547546: 0.5 USDC
+exit=0
+
+$ npm run check-balance (after send)
+Address: 0x23b19d64aD57F63451A3476579E73B6AC80885F3
+Native balance (18 decimals): 19.49852124 USDC
+ERC-20 decimals(): 6
+ERC-20 balance: 19.498521 USDC
+exit=0

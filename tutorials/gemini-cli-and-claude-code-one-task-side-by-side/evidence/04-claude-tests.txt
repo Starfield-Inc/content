@@ -1,0 +1,20 @@
+TAP version 13
+# Subtest: default output lists every idea, highest votes first
+ok 1 - default output lists every idea, highest votes first
+  ---
+  duration_ms: 43.82725
+  ...
+# Subtest: --top 2 prints only the two most-voted ideas
+ok 2 - --top 2 prints only the two most-voted ideas
+  ---
+  duration_ms: 38.7685
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 135.122833

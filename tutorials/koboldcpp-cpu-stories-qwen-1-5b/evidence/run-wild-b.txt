@@ -1,0 +1,26 @@
+A taut line that bore secrets woven into blue thread,
+The mail piece it hid from cruel years and harsh hide.
+Leah held tight to shining sea upon its brow,
+When whispered words she sought nestled deep within.
+
+Inside lines untold that had be caught by breeze,
+Reflecting memories of water dreams while sailing skies.
+She often re-sprouted images like a seed's vow,
+From hands so salty at pebbles begotten days.
+
+Within wrapped scrolls for gossips craved with leaps through eaves, 
+Above casual chirps emerged for ears hardwired.
+Threads woven loyal in dank old town thick streets,
+
+"One night came years past when an eve did part," sprang 
+
+from dusty tome where tales yearned many blessed green yoke;
+"caught an 'o sude chokes nuffe, sheh baek way eittwe."
+Turned stone without much flare flashed unfilled arrows gay,
+and laughed into silence many eave-dwellers grey.
+
+settings file:     story_settings_wild.json
+prompt tokens:     66
+new tokens:        201
+wall time (s):     8.56
+tokens per second: 23.47

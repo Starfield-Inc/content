@@ -1,0 +1,11 @@
+Python 3.14.6
+~/starfield/labs-tutorials-v2/python-vscode-first-program/project/.venv/bin/python
+File: data/notes.txt
+Lines: 6
+Words: 39
+Characters: 221
+Most common words:
+  the: 8
+  plan: 1
+  for: 1
+exit=0

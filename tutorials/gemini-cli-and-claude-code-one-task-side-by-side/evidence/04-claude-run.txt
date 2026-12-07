@@ -1,0 +1,6 @@
+`top-ideas.js` now takes `--top N` and prints only the N most-voted ideas, highest first. `node --test` passes both tests (2 of 2).
+
+- **Option:** `--top` is read from anywhere in the arguments. The `ideas.json` path stays as the first argument, and without `--top` the output is unchanged.
+- **Invalid values:** a missing, negative or non-integer N prints an error and exits with status 1. You didn't ask for this, and the tests don't cover it.
+- **Tests:** `top-ideas.test.js` runs the script as a subprocess against `ideas.json`. One test checks the default output (all 5 ideas in vote order) and one checks `--top 2`, which gives Pair-match bot (31) then Bug bounty tracker (22).
+exit=0 seconds=20

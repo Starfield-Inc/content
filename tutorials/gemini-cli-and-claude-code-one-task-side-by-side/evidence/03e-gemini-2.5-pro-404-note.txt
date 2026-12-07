@@ -1,0 +1,5 @@
+NOTE: The raw log for this run was overwritten by the next run, so this file holds the error line copied from the terminal.
+Command: gemini -m gemini-2.5-pro -p "<task>" --approval-mode yolo --skip-trust -o text
+Exit: 1 after 2 seconds
+Error line: "An unexpected critical error occurred: This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements."
+Error code: 404 (ModelNotFoundError)

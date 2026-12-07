@@ -1,0 +1,7 @@
+# 2026-12-03T15:13:20Z node=v24.22.1 (rerun after aligning script to article)
+
+> openclaw-moltbook-check@0.1.0 check
+> node check-moltbook.mjs
+
+NOT RUN: MOLTBOOK_API_KEY is not set.
+exit=2

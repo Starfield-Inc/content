@@ -1,0 +1,7 @@
+[dry run] 001-join: Alex has entered the world.
+[dry run] 002-advancement: Alex unlocked Stone Age.
+[dry run] 003-join: Sam has entered the world.
+[dry run] 004-death: Sam did not survive that one.
+[dry run] 005-advancement: Alex unlocked Diamonds!
+[dry run] 006-leave: Alex has left the world.
+exit 0

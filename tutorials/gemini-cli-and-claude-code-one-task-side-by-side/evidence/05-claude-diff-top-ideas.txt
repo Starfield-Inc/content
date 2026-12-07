@@ -1,0 +1,20 @@
+--- ../fixture/top-ideas.js	2026-12-03 18:05:49
++++ claude/top-ideas.js	2026-12-03 18:16:06
+@@ -8,7 +8,16 @@
+ 
+ function main(argv) {
+   const path = argv[0] || "ideas.json";
+-  for (const { idea, votes } of sortedIdeas(path)) {
++  const i = argv.indexOf("--top");
++  let top = Infinity;
++  if (i !== -1) {
++    top = Number(argv[i + 1]);
++    if (!Number.isInteger(top) || top < 0) {
++      console.error("--top requires a non-negative integer");
++      process.exit(1);
++    }
++  }
++  for (const { idea, votes } of sortedIdeas(path).slice(0, top)) {
+     console.log(`${votes}\t${idea}`);
+   }
+ }

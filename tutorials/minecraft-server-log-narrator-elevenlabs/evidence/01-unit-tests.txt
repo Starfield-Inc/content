@@ -1,0 +1,16 @@
+test_gap_and_cap (test_narrator.CooldownTests.test_gap_and_cap) ... ok
+test_reads_only_complete_lines (test_narrator.FollowTests.test_reads_only_complete_lines) ... ok
+test_rotation_restarts_from_zero (test_narrator.FollowTests.test_rotation_restarts_from_zero) ... ok
+test_sample_log_gives_expected_clips (test_narrator.FollowTests.test_sample_log_gives_expected_clips) ... ok
+test_advancement_title_is_copied (test_narrator.ParseTests.test_advancement_title_is_copied) ... ok
+test_chat_is_never_narrated (test_narrator.ParseTests.test_chat_is_never_narrated) ... ok
+test_join_is_narrated (test_narrator.ParseTests.test_join_is_narrated) ... ok
+test_text_is_capped (test_narrator.ParseTests.test_text_is_capped) ... ok
+test_unknown_line_is_ignored (test_narrator.ParseTests.test_unknown_line_is_ignored) ... ok
+test_convert_sends_key_and_writes_audio (test_narrator.StubElevenLabsTests.test_convert_sends_key_and_writes_audio) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.535s
+
+OK
+exit 0

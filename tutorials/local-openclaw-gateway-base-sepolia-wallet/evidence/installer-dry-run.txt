@@ -1,0 +1,13 @@
+[38;2;255;77;77m[1m
+  🦞 OpenClaw Installer
+[0m[38;2;136;146;176m  Shell yeah—I'm here to pinch the toil and leave you the glory.[0m
+
+[38;2;0;229;204m✓[0m Detected: macos
+
+[38;2;255;77;77m[1mInstall plan[0m
+[38;2;90;100;128mOS:[0m macos
+[38;2;90;100;128mInstall method:[0m npm
+[38;2;90;100;128mRequested version:[0m latest
+[38;2;90;100;128mDry run:[0m yes
+[38;2;90;100;128mOnboarding:[0m skipped
+[38;2;0;229;204m✓[0m Dry run complete (no changes made)

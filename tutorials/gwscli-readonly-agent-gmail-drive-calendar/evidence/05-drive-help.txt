@@ -1,0 +1,31 @@
+Search, upload, download, and organize Drive files
+
+Usage:
+  gwscli drive [command]
+
+Available Commands:
+  add_comment_reply         Call this tool to reply to a comment thread in a Google Drive file.
+  copy_file                 Call this tool to copy an existing File in Google Drive.
+  create_file               Call this tool to create or upload a File to Google Drive.
+  download_file_content     Call this tool to download the content of a Drive file as a base64 encoded string.
+  get_file_metadata         Call this tool to find general metadata about a user's Drive file.
+  get_file_permissions      Call this tool to list the permissions of a Drive File.
+  get_shared_drive_metadata Call this tool to find general metadata about a user's shared drive.
+  list_file_revisions       Call this tool to list the revisions of a Google Drive file.
+  list_recent_files         Call this tool to find recent files for a user specified a sort order. Default sort order is `recency` if orderBy is not set or set to an unsupported value.
+  list_shared_drives        Search for shared drives using a structured query (syntax: `query_term operator values`).
+  read_file_content         Call this tool to fetch a natural language representation of a known Drive file, and if specified, its comments.
+  request_access            Call this tool to request access to a Google Drive file.
+  resolve_comment_thread    Call this tool to resolve or re-open a comment thread in a Google Drive file.
+  search_files              Search for Drive files using a structured query (syntax: `query_term operator values`). Only terms in this list are supported.
+  share_file                Call this tool to share a Google Drive file with a user, group, Google Chat space, or anyone with the link.
+  trash_file                Moves a Google Drive file to the user's trash.
+  update_file               Call this tool to update the metadata of, or lock/unlock, a Google Drive file.
+  upload_file_revision      Call this tool to upload a new content revision for an existing blob file in Google Drive.
+
+Global Flags:
+  -h, --help                 Print help message
+      --oauth_token string   OAuth token to authenticate requests directly
+
+Use "gwscli drive [command] --help" for more information about a command.
+exit=0

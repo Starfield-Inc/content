@@ -1,0 +1,51 @@
+# Review note: Your First Python Script in VS Code
+
+Slug: first-python-script-vscode-file-summary
+Output folder: /Users/steve/starfield/labs-tutorials-v2/python-vscode-first-program/
+
+## (a) Doc URLs used (read 2026-12-03, UTC)
+
+- https://code.visualstudio.com/docs/python/python-tutorial (read 2026-12-03). The page says it was last updated 02/04/2026. Used for: the extension ID `ms-python.python`, the Run Python File button, the F9, F5, Shift+F5 debugger keys, and the Debug Console. It also lists the debugger extension as `ms-python.debugpy`.
+- https://www.python.org/downloads/ (read 2026-12-03). Used for: the current stable release. The page shows Python 3.15.2, dated October 25, 2026.
+
+Not fetched, but linked from the article: https://code.visualstudio.com/ and https://www.python.org/downloads/ (the same page as above).
+
+## (b) Versions I ran
+
+- OS: macOS Darwin 25.6.0, arm64.
+- Python: 3.14.6, from Homebrew at /opt/homebrew/bin/python3.
+- VS Code: 1.139.1 (commit 04c0d99f4fb0d8afe6ce4f0c58e31e183ac3e4b1). Saved in evidence/vscode-version.txt.
+- VS Code extensions installed on this machine (evidence/vscode-extensions.txt):
+  - ms-python.python@2026.10.0
+  - ms-python.debugpy@2026.6.0
+  - ms-python.vscode-pylance@2026.4.1
+  - ms-python.vscode-python-envs@1.44.0
+- Packages: none. The script uses only the standard library. project/requirements.txt contains a comment and no packages.
+
+Version disagreement: python.org lists 3.15.2 as the current stable release. The machine has 3.14.6. The article says to install the current stable release and reports the 3.14.6 run. I did not install or run 3.15.2, so that is NOT RUN. The script uses only stable standard-library features, so I expect it to run on 3.15, but I did not check.
+
+Other choice: the VS Code tutorial page creates the environment through the `Python: Create Environment` command. The article uses `python3 -m venv .venv` in the terminal and then `Python: Select Interpreter`. Both paths are in the docs. I chose the terminal path because it is easier to show in text.
+
+## (c) What ran, and what did not
+
+Ran and passed:
+- Script run from the project folder with the system Python (evidence/run-terminal.txt). Output: 6 lines, 39 words, 221 characters, top words the 8, plan 1, for 1.
+- Cross-check of the counts with `wc -l -w -c` and `grep` (evidence/independent-wc.txt). The counts match.
+- Virtual environment created with `python3 -m venv .venv`. The script ran with .venv/bin/python (evidence/venv-run.txt). Interpreter path is inside project/.venv.
+- Debugger logic run with the CLI debugger, pdb. Breakpoint on line 23, inspected `path`, `text`, and `result`, then continued to the end (evidence/pdb-cli-debugger-run.txt). Note: this is pdb, not the VS Code debugger. It shows the breakpoint values the article describes, not the VS Code steps.
+- Error path from a folder other than the project: FileNotFoundError, exit 1 (evidence/run-wrong-cwd.txt). The article's troubleshooting entry matches this.
+
+Did not run (NOT RUN):
+- Screenshots of VS Code. Reason: `screencapture` returned "could not create image from display." This session has no screen-recording permission. No PNG files exist in images/, so the article has no screenshots.
+- VS Code GUI steps: opening the Extensions view, installing the extension, the Select Interpreter picker, the Run Python File button, and every F9, F5, F10, and Shift+F5 step in the debugger. Reason: System Events returned "osascript is not allowed assistive access." The article's debugger section carries an HTML comment that marks it NOT RUN. The steps are written from the official docs (see (a)).
+- Windows commands (`py -3 --version`, `.venv\Scripts\python.exe`). No Windows machine here.
+- Run with Python 3.15.2. See (b).
+- Troubleshooting claim that the editor run starts in the project folder. Not run.
+
+No keys, paid APIs, or model calls. There is no .env file, so no .env.example.
+
+## (d) Statement
+
+I wrote the article text and the code fresh from the two official pages in (a) and from the Python standard library. I did not open any lablab.ai or lablab.build page. I did not open the lablab-ai/community-content repo, the old pieces in /Users/steve/starfield/labs-tutorials/, or any starfield-labs-seed folder. I did not copy text from an old piece. I did not commit anything to git, and I did not touch /Users/steve/starfield/starfield-labs.
+
+Title and slug are new. The old slug python-vscode-beginner-tutorial was not used.

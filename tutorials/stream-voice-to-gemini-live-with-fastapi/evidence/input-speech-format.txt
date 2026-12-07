@@ -1,0 +1,3 @@
+File type ID:   WAVE
+Data format:     1 ch,  16000 Hz, Int16
+estimated duration: 3.802688 sec

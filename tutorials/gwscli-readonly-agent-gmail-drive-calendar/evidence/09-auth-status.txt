@@ -1,0 +1,2 @@
+No logged in user found.
+exit=0

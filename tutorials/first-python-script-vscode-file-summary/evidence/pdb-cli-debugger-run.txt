@@ -1,0 +1,23 @@
+> ~/starfield/labs-tutorials-v2/python-vscode-first-program/project/summarize.py(1)<module>()
+-> from collections import Counter
+(Pdb) Breakpoint 1 at ~/starfield/labs-tutorials-v2/python-vscode-first-program/project/summarize.py:23
+(Pdb) > ~/starfield/labs-tutorials-v2/python-vscode-first-program/project/summarize.py(23)main()
+-> result = summarize(text)
+(Pdb) PosixPath('data/notes.txt')
+(Pdb) 'Plan for the week\nSh'
+(Pdb) > ~/starfield/labs-tutorials-v2/python-vscode-first-program/project/summarize.py(25)main()
+-> print(f"File: {path}")
+(Pdb) 39
+(Pdb) [('the', 8), ('plan', 1), ('for', 1)]
+(Pdb) File: data/notes.txt
+Lines: 6
+Words: 39
+Characters: 221
+Most common words:
+  the: 8
+  plan: 1
+  for: 1
+The program finished and will be restarted
+> ~/starfield/labs-tutorials-v2/python-vscode-first-program/project/summarize.py(1)<module>()
+-> from collections import Counter
+(Pdb) 

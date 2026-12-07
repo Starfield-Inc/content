@@ -1,0 +1,16 @@
+## openclaw docs wallet
+# Docs search: wallet
+
+- [CI capacity and shard weights](https://docs.openclaw.ai/ci/capacity) - ap\. Explicit qualification and release workflows retain their own admission\. No wallet top\-up or paid overflow is enabled\. \`CI Boat Recovery\` handles a completed first attempt whose only failed workload jobs stopped in B
+- [Linux app](https://docs.openclaw.ai/platforms/linux) - xt launch\. Linux requires an unlocked Secret Service\, such as GNOME Keyring or KWallet\'s Secret Service support\. An unavailable credential store shows a dismissible notice without blocking the dashboard\. Saved connection
+- [OpenClaw lore](https://docs.openclaw.ai/start/lore) - name\, automated bots sniped \@openclaw\. The squatter immediately posted a crypto wallet address\. Peter\'s contacts at X were called in\. \*\*The GitHub Disaster\:\*\* Peter accidentally renamed his personal GitHub account in the
+exit=0
+## openclaw docs gateway
+# Docs search: gateway
+
+- [Gateway](https://docs.openclaw.ai/cli/gateway) - OpenClaw Gateway CLI \(\`openclaw gateway\`\) — run\, query\, and discover gateways
+- [Building a Gateway client](https://docs.openclaw.ai/gateway/clients) - Build a third\-party operator or WebChat client for the Gateway WebSocket protocol
+- [Cloudflare AI gateway](https://docs.openclaw.ai/providers/cloudflare-ai-gateway) - Cloudflare AI Gateway setup \(auth \+ model selection\)
+- [Cloudflare AI Gateway plugin reference](https://docs.openclaw.ai/plugins/reference/cloudflare-ai-gateway) - Adds Cloudflare AI Gateway model provider support to OpenClaw\.
+- [Configuration — gateway](https://docs.openclaw.ai/gateway/config-gateway) - Gateway config\: bind\, auth\, roles\, Control UI\, terminal\, remote\, nodes\, TLS\, and reload
+exit=0

@@ -1,0 +1,12 @@
+Browser run on http://127.0.0.1:8000/ (preview tab, Chromium-based preview).
+The real microphone was NOT used. A WAV file (evidence/input-speech.wav, copied
+temporarily into static/ for this run and removed afterwards) was sent over the
+page's own WebSocket with the page's own onMessage handler.
+Result returned by the page:
+  replyBytes: 151200 (about 3.15 s of 24 kHz 16-bit PCM received)
+  transcript (page text):
+    You
+    What is the capital of France? Please answer in one sentence.
+    Gemini
+    The capital of France is the beautiful city of Paris.
+Screenshots: images/page-idle.png (idle page), images/page-transcript.png (after run).

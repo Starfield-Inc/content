@@ -1,0 +1,1 @@
+Add a --top N option to top-ideas.js. When N is given, print only the N ideas with the most votes, highest first. Without --top, keep the current output. Keep the ideas.json path as the first argument. Add a test file named top-ideas.test.js that uses node:test and covers the default output and --top 2. Run the test with: node --test

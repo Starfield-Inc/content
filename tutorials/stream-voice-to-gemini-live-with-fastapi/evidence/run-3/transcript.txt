@@ -1,0 +1,2 @@
+user: What is the capital of France? Please answer in one sentence.
+model: The capital of France is Paris.

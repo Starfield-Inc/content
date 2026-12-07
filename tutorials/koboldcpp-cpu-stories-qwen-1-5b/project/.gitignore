@@ -1,0 +1,4 @@
+.env
+*.gguf
+stories/
+__pycache__/

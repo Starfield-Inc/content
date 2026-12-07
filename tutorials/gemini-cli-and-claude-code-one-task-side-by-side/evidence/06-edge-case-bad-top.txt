@@ -1,0 +1,17 @@
+== claude: --top abc
+--top requires a non-negative integer
+exit=1
+== claude: --top 2abc
+--top requires a non-negative integer
+exit=1
+== gemini: --top abc
+31	Pair-match bot
+22	Bug bounty tracker
+14	Hackathon scoreboard
+9	Demo recorder
+3	Lunch picker
+exit=0
+== gemini: --top 2abc
+31	Pair-match bot
+22	Bug bounty tracker
+exit=0

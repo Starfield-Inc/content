@@ -1,0 +1,13 @@
+{
+  "name": "gemini-vs-claude-code-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Same small task run in Gemini CLI and Claude Code",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@google/gemini-cli": "0.72.0"
+  }
+}

@@ -12,7 +12,7 @@ You write a one-page spec for a small platformer, let Claude Code build it with 
 
 **Project files:** the spec, the prompts, the scripts, the tests and the saved agent logs are in [tutorials/browser-game-coding-agent](https://github.com/Starfield-Inc/content/tree/main/tutorials/browser-game-coding-agent) in the Starfield Labs content repository on GitHub. `scripts/reset.sh` takes the folder back to its starting point.
 
-In an AI hackathon the judges have to play your game, so it has to run in their browser. A coding agent gets you a first version fast, and a browser test tells you whether it really works. This is part 1 of a series built around one small game, Lantern Run, for the Starfield Labs AI game hackathon ([event page](https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon)). For other events, see the [upcoming AI hackathons](/ai-hackathons/).
+In an AI hackathon the judges have to play your game, so it has to run in their browser. A coding agent gets you a first version fast, and a browser test tells you whether it really works. This is part 1 of a series built around one small game, Lantern Run, for the Starfield Labs AI game hackathon ([event page](https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon)). For other events, see the [upcoming AI hackathons](https://starfieldlabs.ai/ai-hackathons/).
 
 Your agent will write different code from the code in this article. That is expected. The spec and the tests are the same for everyone, and the tests decide.
 

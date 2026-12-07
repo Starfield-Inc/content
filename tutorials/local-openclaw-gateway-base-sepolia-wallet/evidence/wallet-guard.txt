@@ -1,0 +1,3 @@
+## guard: second wallet:create must refuse
+A wallet already exists in .env. Refusing to overwrite it.
+exit=1

@@ -1,0 +1,12 @@
+$ npm run send-usdc -- 0x6A62Be8e9b75430050CF02E62940AF956c547546 0.5
+From: 0x23b19d64aD57F63451A3476579E73B6AC80885F3
+To: 0x6A62Be8e9b75430050CF02E62940AF956c547546
+Amount: 0.5 USDC (500000 base units, 6 decimals)
+Transaction hash: 0xd77de3d4865a97dce2d87d1e0100040608b4cabc90fb32e54bed0bde14fe90fe
+Explorer: https://explorer.testnet.arc.io/tx/0xd77de3d4865a97dce2d87d1e0100040608b4cabc90fb32e54bed0bde14fe90fe
+Waiting for the receipt...
+Status: success
+Block: 75407380
+Gas used: 73938
+Sent: 0.5 USDC
+exit=0

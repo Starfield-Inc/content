@@ -1,0 +1,17 @@
+{
+  "name": "openclaw-base-sepolia-wallet",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Create a throwaway Base Sepolia wallet and check its balance",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "wallet:create": "node --env-file-if-exists=.env src/create-wallet.mjs",
+    "wallet:check": "node --env-file-if-exists=.env src/check-wallet.mjs"
+  },
+  "dependencies": {
+    "viem": "2.58.0"
+  }
+}

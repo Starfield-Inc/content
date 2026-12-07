@@ -1,0 +1,1127 @@
+DEBUG Searching for user configuration in: `~/.config/uv/uv.toml`
+DEBUG uv 0.12.5 (Homebrew 2026-08-14 aarch64-apple-darwin)
+DEBUG Checking for Python interpreter at path `.venv/bin/python`
+DEBUG Using Python 3.14.6 environment at: .venv
+DEBUG At least one requirement is not satisfied: papermill
+DEBUG Using request connect timeout of 10s and read timeout of 60s
+DEBUG Solving with installed Python version: 3.14.6
+DEBUG Solving with target Python version: >=3.14.6
+DEBUG Adding direct dependency: jupyterlab*
+DEBUG Adding direct dependency: nbconvert*
+DEBUG Adding direct dependency: ipykernel*
+DEBUG Adding direct dependency: pandas*
+DEBUG Adding direct dependency: matplotlib*
+DEBUG Adding direct dependency: papermill*
+DEBUG Found stale response for: https://pypi.org/simple/nbconvert/
+DEBUG Sending revalidation request for: https://pypi.org/simple/nbconvert/
+DEBUG Found stale response for: https://pypi.org/simple/jupyterlab/
+DEBUG Sending revalidation request for: https://pypi.org/simple/jupyterlab/
+DEBUG Found stale response for: https://pypi.org/simple/ipykernel/
+DEBUG Sending revalidation request for: https://pypi.org/simple/ipykernel/
+DEBUG Found stale response for: https://pypi.org/simple/pandas/
+DEBUG Sending revalidation request for: https://pypi.org/simple/pandas/
+DEBUG Found not-modified response for: https://pypi.org/simple/pandas/
+DEBUG Found stale response for: https://pypi.org/simple/matplotlib/
+DEBUG Sending revalidation request for: https://pypi.org/simple/matplotlib/
+DEBUG Found not-modified response for: https://pypi.org/simple/nbconvert/
+DEBUG Found not-modified response for: https://pypi.org/simple/ipykernel/
+DEBUG Found not-modified response for: https://pypi.org/simple/jupyterlab/
+DEBUG Searching for a compatible version of jupyterlab (*)
+DEBUG Selecting: jupyterlab==4.6.6 [compatible] (jupyterlab-4.6.6-py3-none-any.whl)
+DEBUG Found stale response for: https://pypi.org/simple/papermill/
+DEBUG Sending revalidation request for: https://pypi.org/simple/papermill/
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/a1/9d/5da2e9fb93503f113cf9cf9bb9475144b671c1e356701d5daba1a41ed102/pandas-3.1.2-cp314-cp314-macosx_11_0_arm64.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/81/fd/a8d457af68848a8e5c12dd1d84ff35c415db471af78280e0703db4efbb12/nbconvert-7.17.2-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/a5/f8/8b5c10c7f36ab5a3b5c4703669e5b14e44e98782b58e535dd30670e8799a/ipykernel-7.4.0-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/69/f0/842ff0c6ed2e9a4d027d32576813ef92c014f72743a3e745e0a9ce9df24b/jupyterlab-4.6.6-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for jupyterlab==4.6.6: async-lru>=1.0.0
+DEBUG Adding transitive dependency for jupyterlab==4.6.6: httpx>=0.25.0, <1
+DEBUG Adding transitive dependency for jupyterlab==4.6.6: ipykernel>=6.5.0, <6.30.0 | >=6.30.0+
+DEBUG Adding transitive dependency for jupyterlab==4.6.6: jinja2>=3.0.3
+DEBUG Adding transitive dependency for jupyterlab==4.6.6: jupyter-builder>=1.0.2
+DEBUG Adding transitive dependency for jupyterlab==4.6.6: jupyter-core*
+DEBUG Adding transitive dependency for jupyterlab==4.6.6: jupyter-lsp>=2.0.0
+DEBUG Adding transitive dependency for jupyterlab==4.6.6: jupyter-server>=2.19.0, <3
+DEBUG Adding transitive dependency for jupyterlab==4.6.6: jupyterlab-server>=2.28.0, <3
+DEBUG Adding transitive dependency for jupyterlab==4.6.6: notebook-shim>=0.2
+DEBUG Adding transitive dependency for jupyterlab==4.6.6: packaging>=23.2
+DEBUG Adding transitive dependency for jupyterlab==4.6.6: tornado>=6.2.0
+DEBUG Adding transitive dependency for jupyterlab==4.6.6: traitlets*
+DEBUG Searching for a compatible version of nbconvert (*)
+DEBUG Selecting: nbconvert==7.17.2 [compatible] (nbconvert-7.17.2-py3-none-any.whl)
+DEBUG Adding transitive dependency for nbconvert==7.17.2: beautifulsoup4*
+DEBUG Adding transitive dependency for nbconvert==7.17.2: bleach[css]<5.0.0 | >=5.0.0+
+DEBUG Adding transitive dependency for nbconvert==7.17.2: defusedxml*
+DEBUG Adding transitive dependency for nbconvert==7.17.2: jinja2>=3.0
+DEBUG Adding transitive dependency for nbconvert==7.17.2: jupyter-core>=4.7
+DEBUG Adding transitive dependency for nbconvert==7.17.2: jupyterlab-pygments*
+DEBUG Adding transitive dependency for nbconvert==7.17.2: markupsafe>=2.0
+DEBUG Adding transitive dependency for nbconvert==7.17.2: mistune>=2.0.3, <4
+DEBUG Adding transitive dependency for nbconvert==7.17.2: nbclient>=0.5.0
+DEBUG Adding transitive dependency for nbconvert==7.17.2: nbformat>=5.7
+DEBUG Adding transitive dependency for nbconvert==7.17.2: packaging*
+DEBUG Adding transitive dependency for nbconvert==7.17.2: pandocfilters>=1.4.1
+DEBUG Adding transitive dependency for nbconvert==7.17.2: pygments>=2.4.1
+DEBUG Adding transitive dependency for nbconvert==7.17.2: traitlets>=5.1
+DEBUG Found stale response for: https://pypi.org/simple/async-lru/
+DEBUG Sending revalidation request for: https://pypi.org/simple/async-lru/
+DEBUG Found stale response for: https://pypi.org/simple/httpx/
+DEBUG Sending revalidation request for: https://pypi.org/simple/httpx/
+DEBUG Searching for a compatible version of ipykernel (>=6.5.0, <6.30.0 | >=6.30.0+)
+DEBUG Selecting: ipykernel==7.4.0 [compatible] (ipykernel-7.4.0-py3-none-any.whl)
+DEBUG Adding transitive dependency for ipykernel==7.4.0: appnope{sys_platform == 'darwin'}>=0.1.2
+DEBUG Adding transitive dependency for ipykernel==7.4.0: comm>=0.1.1
+DEBUG Adding transitive dependency for ipykernel==7.4.0: debugpy>=1.6.5
+DEBUG Adding transitive dependency for ipykernel==7.4.0: ipython>=7.23.1
+DEBUG Adding transitive dependency for ipykernel==7.4.0: jupyter-client>=8.9.0
+DEBUG Adding transitive dependency for ipykernel==7.4.0: jupyter-core>=5.1, <6.0.dev0 | >=6.1.dev0
+DEBUG Adding transitive dependency for ipykernel==7.4.0: matplotlib-inline>=0.1
+DEBUG Adding transitive dependency for ipykernel==7.4.0: nest-asyncio2>=1.7.0
+DEBUG Adding transitive dependency for ipykernel==7.4.0: packaging>=22
+DEBUG Adding transitive dependency for ipykernel==7.4.0: pyzmq>=25
+DEBUG Adding transitive dependency for ipykernel==7.4.0: tornado>=6.5.7
+DEBUG Adding transitive dependency for ipykernel==7.4.0: traitlets>=5.4.0
+DEBUG Searching for a compatible version of pandas (*)
+DEBUG Selecting: pandas==3.1.2 [compatible] (pandas-3.1.2-cp314-cp314-macosx_11_0_arm64.whl)
+DEBUG Adding transitive dependency for pandas==3.1.2: numpy{python_full_version >= '3.14'}>=2.3.3
+DEBUG Adding transitive dependency for pandas==3.1.2: python-dateutil>=2.9.0
+DEBUG Found not-modified response for: https://pypi.org/simple/matplotlib/
+DEBUG Searching for a compatible version of matplotlib (*)
+DEBUG Selecting: matplotlib==3.11.2 [compatible] (matplotlib-3.11.2-cp314-cp314-macosx_11_0_arm64.whl)
+DEBUG Found stale response for: https://pypi.org/simple/jinja2/
+DEBUG Sending revalidation request for: https://pypi.org/simple/jinja2/
+DEBUG Found not-modified response for: https://pypi.org/simple/httpx/
+DEBUG Found not-modified response for: https://pypi.org/simple/async-lru/
+DEBUG Found stale response for: https://pypi.org/simple/jupyter-core/
+DEBUG Sending revalidation request for: https://pypi.org/simple/jupyter-core/
+DEBUG Found stale response for: https://pypi.org/simple/jupyter-builder/
+DEBUG Sending revalidation request for: https://pypi.org/simple/jupyter-builder/
+DEBUG Found not-modified response for: https://pypi.org/simple/papermill/
+DEBUG Found stale response for: https://pypi.org/simple/jupyter-lsp/
+DEBUG Sending revalidation request for: https://pypi.org/simple/jupyter-lsp/
+DEBUG Found not-modified response for: https://pypi.org/simple/jinja2/
+DEBUG Found stale response for: https://pypi.org/simple/jupyter-server/
+DEBUG Sending revalidation request for: https://pypi.org/simple/jupyter-server/
+DEBUG Found not-modified response for: https://pypi.org/simple/jupyter-lsp/
+DEBUG Found not-modified response for: https://pypi.org/simple/jupyter-builder/
+DEBUG Found not-modified response for: https://pypi.org/simple/jupyter-core/
+DEBUG Found stale response for: https://pypi.org/simple/jupyterlab-server/
+DEBUG Sending revalidation request for: https://pypi.org/simple/jupyterlab-server/
+DEBUG Found stale response for: https://pypi.org/simple/packaging/
+DEBUG Sending revalidation request for: https://pypi.org/simple/packaging/
+DEBUG Found stale response for: https://pypi.org/simple/notebook-shim/
+DEBUG Sending revalidation request for: https://pypi.org/simple/notebook-shim/
+DEBUG Found not-modified response for: https://pypi.org/simple/jupyter-server/
+DEBUG Found stale response for: https://pypi.org/simple/tornado/
+DEBUG Sending revalidation request for: https://pypi.org/simple/tornado/
+DEBUG Found not-modified response for: https://pypi.org/simple/packaging/
+DEBUG Found stale response for: https://pypi.org/simple/traitlets/
+DEBUG Sending revalidation request for: https://pypi.org/simple/traitlets/
+DEBUG Found not-modified response for: https://pypi.org/simple/jupyterlab-server/
+DEBUG Found not-modified response for: https://pypi.org/simple/notebook-shim/
+DEBUG Found stale response for: https://pypi.org/simple/beautifulsoup4/
+DEBUG Sending revalidation request for: https://pypi.org/simple/beautifulsoup4/
+DEBUG Found stale response for: https://pypi.org/simple/bleach/
+DEBUG Sending revalidation request for: https://pypi.org/simple/bleach/
+DEBUG Found not-modified response for: https://pypi.org/simple/tornado/
+DEBUG Found stale response for: https://pypi.org/simple/defusedxml/
+DEBUG Sending revalidation request for: https://pypi.org/simple/defusedxml/
+DEBUG Found not-modified response for: https://pypi.org/simple/traitlets/
+DEBUG Found stale response for: https://pypi.org/simple/jupyterlab-pygments/
+DEBUG Sending revalidation request for: https://pypi.org/simple/jupyterlab-pygments/
+DEBUG Found not-modified response for: https://pypi.org/simple/beautifulsoup4/
+DEBUG Found stale response for: https://pypi.org/simple/markupsafe/
+DEBUG Sending revalidation request for: https://pypi.org/simple/markupsafe/
+DEBUG Found not-modified response for: https://pypi.org/simple/bleach/
+DEBUG Found stale response for: https://pypi.org/simple/mistune/
+DEBUG Sending revalidation request for: https://pypi.org/simple/mistune/
+DEBUG Found not-modified response for: https://pypi.org/simple/defusedxml/
+DEBUG Found not-modified response for: https://pypi.org/simple/jupyterlab-pygments/
+DEBUG Found stale response for: https://pypi.org/simple/nbformat/
+DEBUG Sending revalidation request for: https://pypi.org/simple/nbformat/
+DEBUG Found stale response for: https://pypi.org/simple/nbclient/
+DEBUG Sending revalidation request for: https://pypi.org/simple/nbclient/
+DEBUG Found not-modified response for: https://pypi.org/simple/markupsafe/
+DEBUG Found stale response for: https://pypi.org/simple/pandocfilters/
+DEBUG Sending revalidation request for: https://pypi.org/simple/pandocfilters/
+DEBUG Found not-modified response for: https://pypi.org/simple/mistune/
+DEBUG Found stale response for: https://pypi.org/simple/pygments/
+DEBUG Sending revalidation request for: https://pypi.org/simple/pygments/
+DEBUG Found not-modified response for: https://pypi.org/simple/nbclient/
+DEBUG Found not-modified response for: https://pypi.org/simple/nbformat/
+DEBUG Found stale response for: https://pypi.org/simple/appnope/
+DEBUG Sending revalidation request for: https://pypi.org/simple/appnope/
+DEBUG Found stale response for: https://pypi.org/simple/comm/
+DEBUG Sending revalidation request for: https://pypi.org/simple/comm/
+DEBUG Found not-modified response for: https://pypi.org/simple/pygments/
+DEBUG Found not-modified response for: https://pypi.org/simple/pandocfilters/
+DEBUG Found stale response for: https://pypi.org/simple/ipython/
+DEBUG Sending revalidation request for: https://pypi.org/simple/ipython/
+DEBUG Found stale response for: https://pypi.org/simple/debugpy/
+DEBUG Sending revalidation request for: https://pypi.org/simple/debugpy/
+DEBUG Found not-modified response for: https://pypi.org/simple/appnope/
+DEBUG Found not-modified response for: https://pypi.org/simple/comm/
+DEBUG Found stale response for: https://pypi.org/simple/matplotlib-inline/
+DEBUG Sending revalidation request for: https://pypi.org/simple/matplotlib-inline/
+DEBUG Found stale response for: https://pypi.org/simple/jupyter-client/
+DEBUG Sending revalidation request for: https://pypi.org/simple/jupyter-client/
+DEBUG Found not-modified response for: https://pypi.org/simple/debugpy/
+DEBUG Found not-modified response for: https://pypi.org/simple/ipython/
+DEBUG Found stale response for: https://pypi.org/simple/nest-asyncio2/
+DEBUG Sending revalidation request for: https://pypi.org/simple/nest-asyncio2/
+DEBUG Found stale response for: https://pypi.org/simple/pyzmq/
+DEBUG Sending revalidation request for: https://pypi.org/simple/pyzmq/
+DEBUG Found not-modified response for: https://pypi.org/simple/jupyter-client/
+DEBUG Found not-modified response for: https://pypi.org/simple/matplotlib-inline/
+DEBUG Found stale response for: https://pypi.org/simple/python-dateutil/
+DEBUG Sending revalidation request for: https://pypi.org/simple/python-dateutil/
+DEBUG Found stale response for: https://pypi.org/simple/numpy/
+DEBUG Sending revalidation request for: https://pypi.org/simple/numpy/
+DEBUG Found not-modified response for: https://pypi.org/simple/pyzmq/
+DEBUG Found not-modified response for: https://pypi.org/simple/nest-asyncio2/
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/4c/a0/bba05f0a25bfeb0475c2f2a87958b31103aa6b7a5386017afb1a96212825/matplotlib-3.11.2-cp314-cp314-macosx_11_0_arm64.whl.metadata
+DEBUG Adding transitive dependency for matplotlib==3.11.2: contourpy>=1.0.1
+DEBUG Adding transitive dependency for matplotlib==3.11.2: cycler>=0.10
+DEBUG Adding transitive dependency for matplotlib==3.11.2: fonttools>=4.28.2
+DEBUG Adding transitive dependency for matplotlib==3.11.2: kiwisolver>=1.3.1
+DEBUG Adding transitive dependency for matplotlib==3.11.2: numpy>=1.25
+DEBUG Adding transitive dependency for matplotlib==3.11.2: packaging>=20.0
+DEBUG Adding transitive dependency for matplotlib==3.11.2: pillow>=9
+DEBUG Adding transitive dependency for matplotlib==3.11.2: pyparsing>=3
+DEBUG Adding transitive dependency for matplotlib==3.11.2: python-dateutil>=2.7
+DEBUG Searching for a compatible version of papermill (*)
+DEBUG Selecting: papermill==2.7.0 [compatible] (papermill-2.7.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/ec/0b/6a817103fb78faca4970c686a61065047da7226aba0d7cae6d4299b20c59/async_lru-2.4.0-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/82/c6/dddba524648da23345e446e6413530474e19e44122dba752d34ae7c4ae57/httpx-0.29.0-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/95/9f/f9fd57a727dcc89c54e84455d8317bff7db05ef21bb6d05b03705111f7c0/papermill-2.7.0-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for papermill==2.7.0: click*
+DEBUG Adding transitive dependency for papermill==2.7.0: entrypoints*
+DEBUG Adding transitive dependency for papermill==2.7.0: nbclient>=0.2
+DEBUG Adding transitive dependency for papermill==2.7.0: nbformat>=5.2
+DEBUG Adding transitive dependency for papermill==2.7.0: pyyaml*
+DEBUG Adding transitive dependency for papermill==2.7.0: requests*
+DEBUG Adding transitive dependency for papermill==2.7.0: tenacity>=5.0.2
+DEBUG Adding transitive dependency for papermill==2.7.0: tqdm>=4.32.2
+DEBUG Searching for a compatible version of async-lru (>=1.0.0)
+DEBUG Selecting: async-lru==2.4.0 [compatible] (async_lru-2.4.0-py3-none-any.whl)
+DEBUG Searching for a compatible version of httpx (>=0.25.0, <1)
+DEBUG Selecting: httpx==0.29.0 [compatible] (httpx-0.29.0-py3-none-any.whl)
+DEBUG Adding transitive dependency for httpx==0.29.0: anyio*
+DEBUG Adding transitive dependency for httpx==0.29.0: certifi*
+DEBUG Adding transitive dependency for httpx==0.29.0: httpcore>=1.dev0, <2.dev0
+DEBUG Adding transitive dependency for httpx==0.29.0: idna*
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/23/e8/9d61dcbd1dce8ef418f06befd4ac084b4720429c26b0b1222bc218685eff/jupyter_lsp-2.3.1-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/01/ad/15231771ae8631f4ce56830fba6f9a4c36428e5818121e14f1587dc5b88a/jupyter_builder-1.3.1-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of jinja2 (>=3.0.3)
+DEBUG Selecting: jinja2==3.1.6 [compatible] (jinja2-3.1.6-py3-none-any.whl)
+DEBUG Adding transitive dependency for jinja2==3.1.6: markupsafe>=2.0
+DEBUG Searching for a compatible version of jupyter-builder (>=1.0.2)
+DEBUG Selecting: jupyter-builder==1.3.1 [compatible] (jupyter_builder-1.3.1-py3-none-any.whl)
+DEBUG Adding transitive dependency for jupyter-builder==1.3.1: jupyter-core*
+DEBUG Adding transitive dependency for jupyter-builder==1.3.1: traitlets*
+DEBUG Searching for a compatible version of jupyter-core (>=5.1, <6.0.dev0 | >=6.1.dev0)
+DEBUG Selecting: jupyter-core==5.9.1 [compatible] (jupyter_core-5.9.1-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/e7/e7/80988e32bf6f73919a113473a604f5a8f09094de312b9d52b79c2df7612b/jupyter_core-5.9.1-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for jupyter-core==5.9.1: platformdirs>=2.5
+DEBUG Adding transitive dependency for jupyter-core==5.9.1: traitlets>=5.3
+DEBUG Searching for a compatible version of jupyter-lsp (>=2.0.0)
+DEBUG Selecting: jupyter-lsp==2.3.1 [compatible] (jupyter_lsp-2.3.1-py3-none-any.whl)
+DEBUG Adding transitive dependency for jupyter-lsp==2.3.1: jupyter-server>=1.1.2
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/1d/39/91bc08650cc8e3efeb7a83c25e20ebddcc9b70d28b4eb6f51a4fb55da7a4/jupyter_server-2.21.1-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of jupyter-server (>=2.19.0, <3)
+DEBUG Selecting: jupyter-server==2.21.1 [compatible] (jupyter_server-2.21.1-py3-none-any.whl)
+DEBUG Adding transitive dependency for jupyter-server==2.21.1: anyio>=3.1.0
+DEBUG Adding transitive dependency for jupyter-server==2.21.1: argon2-cffi>=21.1
+DEBUG Adding transitive dependency for jupyter-server==2.21.1: jinja2>=3.0.3
+DEBUG Adding transitive dependency for jupyter-server==2.21.1: jupyter-client>=7.4.4
+DEBUG Adding transitive dependency for jupyter-server==2.21.1: jupyter-core>=4.12, <5.0.dev0 | >=5.1.dev0
+DEBUG Adding transitive dependency for jupyter-server==2.21.1: jupyter-events>=0.11.0
+DEBUG Adding transitive dependency for jupyter-server==2.21.1: jupyter-server-terminals>=0.4.4
+DEBUG Adding transitive dependency for jupyter-server==2.21.1: nbconvert>=6.4.4
+DEBUG Adding transitive dependency for jupyter-server==2.21.1: nbformat>=5.3.0
+DEBUG Adding transitive dependency for jupyter-server==2.21.1: packaging>=22.0
+DEBUG Adding transitive dependency for jupyter-server==2.21.1: prometheus-client>=0.9
+DEBUG Adding transitive dependency for jupyter-server==2.21.1: pyzmq>=24
+DEBUG Adding transitive dependency for jupyter-server==2.21.1: send2trash>=1.8.2
+DEBUG Adding transitive dependency for jupyter-server==2.21.1: terminado>=0.8.3
+DEBUG Adding transitive dependency for jupyter-server==2.21.1: tornado>=6.2.0
+DEBUG Adding transitive dependency for jupyter-server==2.21.1: traitlets>=5.6.0
+DEBUG Adding transitive dependency for jupyter-server==2.21.1: websocket-client>=1.7
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/23/d3/996332fe24f3c2458b9c353b998570dfa2631763e9a8674ba3f94c0877d0/jupyterlab_server-2.28.1-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of jupyterlab-server (>=2.28.0, <3)
+DEBUG Selecting: jupyterlab-server==2.28.1 [compatible] (jupyterlab_server-2.28.1-py3-none-any.whl)
+DEBUG Adding transitive dependency for jupyterlab-server==2.28.1: babel>=2.10
+DEBUG Adding transitive dependency for jupyterlab-server==2.28.1: jinja2>=3.0.3
+DEBUG Adding transitive dependency for jupyterlab-server==2.28.1: json5>=0.9.0
+DEBUG Adding transitive dependency for jupyterlab-server==2.28.1: jsonschema>=4.18.0
+DEBUG Adding transitive dependency for jupyterlab-server==2.28.1: jupyter-server>=1.21, <3
+DEBUG Adding transitive dependency for jupyterlab-server==2.28.1: packaging>=21.3
+DEBUG Adding transitive dependency for jupyterlab-server==2.28.1: requests>=2.31
+DEBUG Searching for a compatible version of notebook-shim (>=0.2)
+DEBUG Selecting: notebook-shim==0.2.4 [compatible] (notebook_shim-0.2.4-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/f9/33/bd5b9137445ea4b680023eb0469b2bb969d61303dedb2aac6560ff3d14a1/notebook_shim-0.2.4-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for notebook-shim==0.2.4: jupyter-server>=1.8, <3
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/6f/c2/0f5e29b1e9c0f99d60d1f1aa8f2451023dd116cd05f33f304074c4a79c58/tornado-6.6.2-cp311-abi3-macosx_10_9_universal2.whl.metadata
+DEBUG Searching for a compatible version of packaging (>=23.2)
+DEBUG Selecting: packaging==26.4 [compatible] (packaging-26.4-py3-none-any.whl)
+DEBUG Searching for a compatible version of tornado (>=6.5.7)
+DEBUG Selecting: tornado==6.6.2 [compatible] (tornado-6.6.2-cp311-abi3-macosx_10_9_universal2.whl)
+DEBUG Searching for a compatible version of traitlets (>=5.6.0)
+DEBUG Selecting: traitlets==5.16.1 [compatible] (traitlets-5.16.1-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/ad/66/0d785f0bc5e4315a96c989bb476d0fc07ea4f85132550c7b156ca2035d52/traitlets-5.16.1-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/88/c6/92fcd42f1ba33e1184263f25bfabf3d27c383410470f169e4b8163bf9c17/beautifulsoup4-4.15.0-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of beautifulsoup4 (*)
+DEBUG Selecting: beautifulsoup4==4.15.0 [compatible] (beautifulsoup4-4.15.0-py3-none-any.whl)
+DEBUG Adding transitive dependency for beautifulsoup4==4.15.0: soupsieve>=1.6.1
+DEBUG Adding transitive dependency for beautifulsoup4==4.15.0: typing-extensions>=4.0.0
+DEBUG Searching for a compatible version of bleach[css] (<5.0.0 | >=5.0.0+)
+DEBUG Selecting: bleach==6.4.0 [compatible] (bleach-6.4.0-py3-none-any.whl)
+DEBUG Adding transitive dependency for bleach==6.4.0: bleach==6.4.0
+DEBUG Adding transitive dependency for bleach==6.4.0: bleach[css]==6.4.0
+DEBUG Searching for a compatible version of bleach (==6.4.0)
+DEBUG Selecting: bleach==6.4.0 [compatible] (bleach-6.4.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/58/9d/40b6267367182187139a4000b82a3b287d84d745bccd808e75d916920e9d/bleach-6.4.0-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for bleach==6.4.0: webencodings*
+DEBUG Searching for a compatible version of bleach[css] (==6.4.0)
+DEBUG Selecting: bleach==6.4.0 [compatible] (bleach-6.4.0-py3-none-any.whl)
+DEBUG Adding transitive dependency for bleach==6.4.0: tinycss2>=1.1.0
+DEBUG Searching for a compatible version of defusedxml (*)
+DEBUG Selecting: defusedxml==0.7.1 [compatible] (defusedxml-0.7.1-py2.py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/b1/dd/ead9d8ea85bf202d90cc513b533f9c363121c7792674f78e0d8a854b63b4/jupyterlab_pygments-0.3.0-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of jupyterlab-pygments (*)
+DEBUG Selecting: jupyterlab-pygments==0.3.0 [compatible] (jupyterlab_pygments-0.3.0-py3-none-any.whl)
+DEBUG Searching for a compatible version of markupsafe (>=2.0)
+DEBUG Selecting: markupsafe==3.0.4 [compatible] (markupsafe-3.0.4-cp314-cp314-macosx_11_0_arm64.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/ad/40/e2d117b048d47282ade906fbfd92814cbee5647afc13fda88a3406039372/markupsafe-3.0.4-cp314-cp314-macosx_11_0_arm64.whl.metadata
+DEBUG Searching for a compatible version of mistune (>=2.0.3, <4)
+DEBUG Selecting: mistune==3.4.0 [compatible] (mistune-3.4.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/2c/f7/021d590d52c1ac28e3290311776854c6a1c927fa3fb4b25ce74caf937a3d/mistune-3.4.0-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of nbclient (>=0.5.0)
+DEBUG Selecting: nbclient==0.11.0 [compatible] (nbclient-0.11.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/36/c9/94d73e5a01c5b926c3fa2496e97d7a8dc28ed5a77c0b2ed712f1a62e6694/nbclient-0.11.0-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for nbclient==0.11.0: jupyter-client>=7.0.0
+DEBUG Adding transitive dependency for nbclient==0.11.0: jupyter-core>=5.4.0
+DEBUG Adding transitive dependency for nbclient==0.11.0: nbformat>=5.2.0
+DEBUG Adding transitive dependency for nbclient==0.11.0: traitlets>=5.13
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/1a/69/ee613f74085ca7103f79cd08d579c4f3177d1d26e5d3d9528d2d6536a707/nbformat-5.11.1-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of nbformat (>=5.7)
+DEBUG Selecting: nbformat==5.11.1 [compatible] (nbformat-5.11.1-py3-none-any.whl)
+DEBUG Adding transitive dependency for nbformat==5.11.1: fastjsonschema>=2.15
+DEBUG Adding transitive dependency for nbformat==5.11.1: jsonschema>=2.6
+DEBUG Adding transitive dependency for nbformat==5.11.1: jupyter-core>=4.12, <5.0.dev0 | >=5.1.dev0
+DEBUG Adding transitive dependency for nbformat==5.11.1: traitlets>=5.1
+DEBUG Searching for a compatible version of pandocfilters (>=1.4.1)
+DEBUG Selecting: pandocfilters==1.5.1 [compatible] (pandocfilters-1.5.1-py2.py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/ef/af/4fbc8cab944db5d21b7e2a5b8e9211a03a79852b1157e2c102fcc61ac440/pandocfilters-1.5.1-py2.py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of pygments (>=2.4.1)
+DEBUG Selecting: pygments==2.21.0 [compatible] (pygments-2.21.0-py3-none-any.whl)
+DEBUG Searching for a compatible version of appnope{sys_platform == 'darwin'} (>=0.1.2)
+DEBUG Selecting: appnope==1.0.0 [compatible] (appnope-1.0.0-py3-none-any.whl)
+DEBUG Adding transitive dependency for appnope==1.0.0: appnope==1.0.0
+DEBUG Adding transitive dependency for appnope==1.0.0: appnope{sys_platform == 'darwin'}==1.0.0
+DEBUG Searching for a compatible version of appnope (==1.0.0)
+DEBUG Selecting: appnope==1.0.0 [compatible] (appnope-1.0.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/46/c7/6b687cb0f83d2a51017d47953f2ee430ffad6fec2a8ebc964e0718a33eb1/appnope-1.0.0-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/60/97/891a0971e1e4a8c5d2b20bbe0e524dc04548d2307fee33cdeba148fd4fc7/comm-0.2.3-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of appnope{sys_platform == 'darwin'} (==1.0.0)
+DEBUG Selecting: appnope==1.0.0 [compatible] (appnope-1.0.0-py3-none-any.whl)
+DEBUG Searching for a compatible version of comm (>=0.1.1)
+DEBUG Selecting: comm==0.2.3 [compatible] (comm-0.2.3-py3-none-any.whl)
+DEBUG Searching for a compatible version of debugpy (>=1.6.5)
+DEBUG Selecting: debugpy==1.8.22 [compatible] (debugpy-1.8.22-cp314-cp314-macosx_15_0_universal2.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/ea/95/d97240bb68b86db8d0a07602be068aae9e50f17063d696a4c6f619975311/debugpy-1.8.22-cp314-cp314-macosx_15_0_universal2.whl.metadata
+DEBUG Searching for a compatible version of ipython (>=7.23.1)
+DEBUG Selecting: ipython==9.19.1 [compatible] (ipython-9.19.1-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/06/1f/e56e6060d8607af0ef806d026914dd8e9ba77c8abd633eef94ce6d9eb529/ipython-9.19.1-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/0f/88/7c548de1f6c2ade7c931a3282da73f9274fa6a1531091be682f89c85efb9/jupyter_client-8.10.0-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for ipython==9.19.1: ipython-pygments-lexers>=1.0.0
+DEBUG Adding transitive dependency for ipython==9.19.1: jedi>=0.18.2
+DEBUG Adding transitive dependency for ipython==9.19.1: matplotlib-inline>=0.1.6
+DEBUG Adding transitive dependency for ipython==9.19.1: pexpect{sys_platform != 'emscripten' and sys_platform != 'win32'}>4.6
+DEBUG Adding transitive dependency for ipython==9.19.1: prompt-toolkit>=3.0.41, <3.1.0
+DEBUG Adding transitive dependency for ipython==9.19.1: psutil{sys_platform != 'android' and sys_platform != 'cygwin' and sys_platform != 'emscripten'}>=7
+DEBUG Adding transitive dependency for ipython==9.19.1: pygments>=2.14.0
+DEBUG Adding transitive dependency for ipython==9.19.1: stack-data>=0.6.0
+DEBUG Adding transitive dependency for ipython==9.19.1: traitlets>=5.13.0
+DEBUG Searching for a compatible version of jupyter-client (>=8.9.0)
+DEBUG Selecting: jupyter-client==8.10.0 [compatible] (jupyter_client-8.10.0-py3-none-any.whl)
+DEBUG Adding transitive dependency for jupyter-client==8.10.0: jupyter-core>=5.1
+DEBUG Adding transitive dependency for jupyter-client==8.10.0: python-dateutil>=2.8.2
+DEBUG Adding transitive dependency for jupyter-client==8.10.0: pyzmq>=25.0
+DEBUG Adding transitive dependency for jupyter-client==8.10.0: tornado>=6.4.1
+DEBUG Adding transitive dependency for jupyter-client==8.10.0: traitlets>=5.3
+DEBUG Adding transitive dependency for jupyter-client==8.10.0: typing-extensions>=4.13.0
+DEBUG Searching for a compatible version of matplotlib-inline (>=0.1.6)
+DEBUG Selecting: matplotlib-inline==0.2.2 [compatible] (matplotlib_inline-0.2.2-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/41/09/5b161152e2d90f7b87f781c2e1267494aef9c32498df793f73ad0a0a494a/matplotlib_inline-0.2.2-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for matplotlib-inline==0.2.2: traitlets*
+DEBUG Searching for a compatible version of nest-asyncio2 (>=1.7.0)
+DEBUG Selecting: nest-asyncio2==1.7.4 [compatible] (nest_asyncio2-1.7.4-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/b5/9e/6663ccc8c1af4e7db85de65921560a8058ad4ad4c40ebc49af4b1164f01a/pyzmq-27.3.0-cp312-abi3-macosx_10_15_universal2.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/09/ed/559d2915dce85794bc0c36064043da170da50cd98746dcbddd85d5932017/nest_asyncio2-1.7.4-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of pyzmq (>=25)
+DEBUG Selecting: pyzmq==27.3.0 [compatible] (pyzmq-27.3.0-cp312-abi3-macosx_10_15_universal2.whl)
+DEBUG Found stale response for: https://pypi.org/simple/cycler/
+DEBUG Sending revalidation request for: https://pypi.org/simple/cycler/
+DEBUG Found stale response for: https://pypi.org/simple/contourpy/
+DEBUG Sending revalidation request for: https://pypi.org/simple/contourpy/
+DEBUG Found not-modified response for: https://pypi.org/simple/python-dateutil/
+DEBUG Found not-modified response for: https://pypi.org/simple/numpy/
+DEBUG Searching for a compatible version of numpy{python_full_version >= '3.14'} (>=2.3.3)
+DEBUG Selecting: numpy==2.5.5 [compatible] (numpy-2.5.5-cp314-cp314-macosx_14_0_arm64.whl)
+DEBUG Adding transitive dependency for numpy==2.5.5: numpy==2.5.5
+DEBUG Adding transitive dependency for numpy==2.5.5: numpy{python_full_version >= '3.14'}==2.5.5
+DEBUG Searching for a compatible version of numpy (==2.5.5)
+DEBUG Selecting: numpy==2.5.5 [compatible] (numpy-2.5.5-cp314-cp314-macosx_14_0_arm64.whl)
+DEBUG Found stale response for: https://pypi.org/simple/fonttools/
+DEBUG Sending revalidation request for: https://pypi.org/simple/fonttools/
+DEBUG Found stale response for: https://pypi.org/simple/kiwisolver/
+DEBUG Sending revalidation request for: https://pypi.org/simple/kiwisolver/
+DEBUG Found not-modified response for: https://pypi.org/simple/cycler/
+DEBUG Found not-modified response for: https://pypi.org/simple/contourpy/
+DEBUG Found stale response for: https://pypi.org/simple/pyparsing/
+DEBUG Sending revalidation request for: https://pypi.org/simple/pyparsing/
+DEBUG Found stale response for: https://pypi.org/simple/pillow/
+DEBUG Sending revalidation request for: https://pypi.org/simple/pillow/
+DEBUG Found not-modified response for: https://pypi.org/simple/fonttools/
+DEBUG Found not-modified response for: https://pypi.org/simple/kiwisolver/
+DEBUG Found stale response for: https://pypi.org/simple/click/
+DEBUG Sending revalidation request for: https://pypi.org/simple/click/
+DEBUG Found stale response for: https://pypi.org/simple/entrypoints/
+DEBUG Sending revalidation request for: https://pypi.org/simple/entrypoints/
+DEBUG Found not-modified response for: https://pypi.org/simple/pyparsing/
+DEBUG Found stale response for: https://pypi.org/simple/pyyaml/
+DEBUG Sending revalidation request for: https://pypi.org/simple/pyyaml/
+DEBUG Found not-modified response for: https://pypi.org/simple/pillow/
+DEBUG Found stale response for: https://pypi.org/simple/requests/
+DEBUG Sending revalidation request for: https://pypi.org/simple/requests/
+DEBUG Found not-modified response for: https://pypi.org/simple/click/
+DEBUG Found stale response for: https://pypi.org/simple/tenacity/
+DEBUG Sending revalidation request for: https://pypi.org/simple/tenacity/
+DEBUG Found not-modified response for: https://pypi.org/simple/entrypoints/
+DEBUG Found stale response for: https://pypi.org/simple/tqdm/
+DEBUG Sending revalidation request for: https://pypi.org/simple/tqdm/
+DEBUG Found not-modified response for: https://pypi.org/simple/pyyaml/
+DEBUG Found not-modified response for: https://pypi.org/simple/requests/
+DEBUG Found stale response for: https://pypi.org/simple/anyio/
+DEBUG Sending revalidation request for: https://pypi.org/simple/anyio/
+DEBUG Found stale response for: https://pypi.org/simple/certifi/
+DEBUG Sending revalidation request for: https://pypi.org/simple/certifi/
+DEBUG Found not-modified response for: https://pypi.org/simple/tenacity/
+DEBUG Found stale response for: https://pypi.org/simple/httpcore/
+DEBUG Sending revalidation request for: https://pypi.org/simple/httpcore/
+DEBUG Found not-modified response for: https://pypi.org/simple/tqdm/
+DEBUG Found stale response for: https://pypi.org/simple/idna/
+DEBUG Sending revalidation request for: https://pypi.org/simple/idna/
+DEBUG Found not-modified response for: https://pypi.org/simple/anyio/
+DEBUG Found stale response for: https://pypi.org/simple/platformdirs/
+DEBUG Sending revalidation request for: https://pypi.org/simple/platformdirs/
+DEBUG Found not-modified response for: https://pypi.org/simple/certifi/
+DEBUG Found stale response for: https://pypi.org/simple/argon2-cffi/
+DEBUG Sending revalidation request for: https://pypi.org/simple/argon2-cffi/
+DEBUG Found not-modified response for: https://pypi.org/simple/httpcore/
+DEBUG Found stale response for: https://pypi.org/simple/jupyter-events/
+DEBUG Sending revalidation request for: https://pypi.org/simple/jupyter-events/
+DEBUG Found not-modified response for: https://pypi.org/simple/idna/
+DEBUG Found stale response for: https://pypi.org/simple/jupyter-server-terminals/
+DEBUG Sending revalidation request for: https://pypi.org/simple/jupyter-server-terminals/
+DEBUG Found not-modified response for: https://pypi.org/simple/platformdirs/
+DEBUG Found stale response for: https://pypi.org/simple/prometheus-client/
+DEBUG Sending revalidation request for: https://pypi.org/simple/prometheus-client/
+DEBUG Found not-modified response for: https://pypi.org/simple/argon2-cffi/
+DEBUG Found stale response for: https://pypi.org/simple/send2trash/
+DEBUG Sending revalidation request for: https://pypi.org/simple/send2trash/
+DEBUG Found not-modified response for: https://pypi.org/simple/jupyter-events/
+DEBUG Found stale response for: https://pypi.org/simple/terminado/
+DEBUG Sending revalidation request for: https://pypi.org/simple/terminado/
+DEBUG Found not-modified response for: https://pypi.org/simple/jupyter-server-terminals/
+DEBUG Found stale response for: https://pypi.org/simple/websocket-client/
+DEBUG Sending revalidation request for: https://pypi.org/simple/websocket-client/
+DEBUG Found not-modified response for: https://pypi.org/simple/prometheus-client/
+DEBUG Found stale response for: https://pypi.org/simple/babel/
+DEBUG Sending revalidation request for: https://pypi.org/simple/babel/
+DEBUG Found not-modified response for: https://pypi.org/simple/send2trash/
+DEBUG Found stale response for: https://pypi.org/simple/json5/
+DEBUG Sending revalidation request for: https://pypi.org/simple/json5/
+DEBUG Found not-modified response for: https://pypi.org/simple/terminado/
+DEBUG Found stale response for: https://pypi.org/simple/jsonschema/
+DEBUG Sending revalidation request for: https://pypi.org/simple/jsonschema/
+DEBUG Found not-modified response for: https://pypi.org/simple/websocket-client/
+DEBUG Found stale response for: https://pypi.org/simple/soupsieve/
+DEBUG Sending revalidation request for: https://pypi.org/simple/soupsieve/
+DEBUG Found not-modified response for: https://pypi.org/simple/json5/
+DEBUG Found not-modified response for: https://pypi.org/simple/babel/
+DEBUG Found stale response for: https://pypi.org/simple/typing-extensions/
+DEBUG Sending revalidation request for: https://pypi.org/simple/typing-extensions/
+DEBUG Found stale response for: https://pypi.org/simple/webencodings/
+DEBUG Sending revalidation request for: https://pypi.org/simple/webencodings/
+DEBUG Found not-modified response for: https://pypi.org/simple/jsonschema/
+DEBUG Found stale response for: https://pypi.org/simple/tinycss2/
+DEBUG Sending revalidation request for: https://pypi.org/simple/tinycss2/
+DEBUG Found not-modified response for: https://pypi.org/simple/soupsieve/
+DEBUG Found stale response for: https://pypi.org/simple/fastjsonschema/
+DEBUG Sending revalidation request for: https://pypi.org/simple/fastjsonschema/
+DEBUG Found not-modified response for: https://pypi.org/simple/typing-extensions/
+DEBUG Found not-modified response for: https://pypi.org/simple/webencodings/
+DEBUG Found stale response for: https://pypi.org/simple/jedi/
+DEBUG Sending revalidation request for: https://pypi.org/simple/jedi/
+DEBUG Found stale response for: https://pypi.org/simple/ipython-pygments-lexers/
+DEBUG Sending revalidation request for: https://pypi.org/simple/ipython-pygments-lexers/
+DEBUG Found not-modified response for: https://pypi.org/simple/tinycss2/
+DEBUG Found not-modified response for: https://pypi.org/simple/fastjsonschema/
+DEBUG Found stale response for: https://pypi.org/simple/pexpect/
+DEBUG Sending revalidation request for: https://pypi.org/simple/pexpect/
+DEBUG Found stale response for: https://pypi.org/simple/prompt-toolkit/
+DEBUG Sending revalidation request for: https://pypi.org/simple/prompt-toolkit/
+DEBUG Found not-modified response for: https://pypi.org/simple/ipython-pygments-lexers/
+DEBUG Found not-modified response for: https://pypi.org/simple/jedi/
+DEBUG Found stale response for: https://pypi.org/simple/psutil/
+DEBUG Sending revalidation request for: https://pypi.org/simple/psutil/
+DEBUG Found stale response for: https://pypi.org/simple/stack-data/
+DEBUG Sending revalidation request for: https://pypi.org/simple/stack-data/
+DEBUG Found not-modified response for: https://pypi.org/simple/pexpect/
+DEBUG Found not-modified response for: https://pypi.org/simple/prompt-toolkit/
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/4c/e1/016c3d9c9c6e5a457d615cfbcf6bcd01a4cabde82c639776be23365186c1/numpy-2.5.5-cp314-cp314-macosx_14_0_arm64.whl.metadata
+DEBUG Searching for a compatible version of numpy{python_full_version >= '3.14'} (==2.5.5)
+DEBUG Selecting: numpy==2.5.5 [compatible] (numpy-2.5.5-cp314-cp314-macosx_14_0_arm64.whl)
+DEBUG Searching for a compatible version of python-dateutil (>=2.9.0)
+DEBUG Selecting: python-dateutil==4.0.0 [compatible] (python_dateutil-4.0.0-py3-none-any.whl)
+DEBUG Adding transitive dependency for python-dateutil==4.0.0: tzdata*
+DEBUG Searching for a compatible version of contourpy (>=1.0.1)
+DEBUG Selecting: contourpy==1.4.0 [compatible] (contourpy-1.4.0-cp314-cp314-macosx_11_0_arm64.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/e7/05/c19819d5e3d95294a6f5947fb9b9629efb316b96de511b418c53d245aae6/cycler-0.12.1-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/04/5a/513484208742f65af2648c519f0b7ab034616e183c4403538024c136a1ab/contourpy-1.4.0-cp314-cp314-macosx_11_0_arm64.whl.metadata
+DEBUG Adding transitive dependency for contourpy==1.4.0: numpy>=2.0
+DEBUG Searching for a compatible version of cycler (>=0.10)
+DEBUG Selecting: cycler==0.12.1 [compatible] (cycler-0.12.1-py3-none-any.whl)
+DEBUG Searching for a compatible version of fonttools (>=4.28.2)
+DEBUG Selecting: fonttools==4.69.1 [compatible] (fonttools-4.69.1-cp314-cp314-macosx_10_15_universal2.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/6f/dd/b08f1c88bd171d113220502036ed36c0ecdbc4a137aa15893fe2d5363403/fonttools-4.69.1-cp314-cp314-macosx_10_15_universal2.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/e1/f4/b3007a3ed5c9be73f81161140684cf7d9bdb9c4b632f5f484d2a1c713fb9/kiwisolver-1.5.1-cp314-cp314-macosx_11_0_arm64.whl.metadata
+DEBUG Searching for a compatible version of kiwisolver (>=1.3.1)
+DEBUG Selecting: kiwisolver==1.5.1 [compatible] (kiwisolver-1.5.1-cp314-cp314-macosx_11_0_arm64.whl)
+DEBUG Searching for a compatible version of pillow (>=9)
+DEBUG Selecting: pillow==13.0.0 [compatible] (pillow-13.0.0-cp314-cp314-macosx_11_0_arm64.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/38/bb/d215ee7c73b61497b28a5503f9f53523f294fcc936762b7caf90e0c1c2b5/pyparsing-3.3.3-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/b5/f4/0bf6f1ac9ba7ee2ffe9914aeb410a1035a0c1a3c42f122388d7fc950bc4b/pillow-13.0.0-cp314-cp314-macosx_11_0_arm64.whl.metadata
+DEBUG Searching for a compatible version of pyparsing (>=3)
+DEBUG Selecting: pyparsing==3.3.3 [compatible] (pyparsing-3.3.3-py3-none-any.whl)
+DEBUG Searching for a compatible version of click (*)
+DEBUG Selecting: click==8.5.1 [compatible] (click-8.5.1-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of entrypoints (*)
+DEBUG Selecting: entrypoints==0.4.2 [compatible] (entrypoints-0.4.2-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/be/83/c4d9988b61f52c813452a4596fcfab6b30fa507d6ed96348651dd10a9716/entrypoints-0.4.2-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of pyyaml (*)
+DEBUG Selecting: pyyaml==6.0.4 [compatible] (pyyaml-6.0.4-cp314-cp314-macosx_11_0_arm64.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/71/40/de4380acb2bcc733f502a7c8562b08f741890741dcaa8a7f018c87acc060/pyyaml-6.0.4-cp314-cp314-macosx_11_0_arm64.whl.metadata
+DEBUG Searching for a compatible version of requests (>=2.31)
+DEBUG Selecting: requests==2.34.2 [compatible] (requests-2.34.2-py3-none-any.whl)
+DEBUG Adding transitive dependency for requests==2.34.2: charset-normalizer>=2, <4
+DEBUG Adding transitive dependency for requests==2.34.2: idna>=2.5, <4
+DEBUG Adding transitive dependency for requests==2.34.2: urllib3>=1.26, <3
+DEBUG Adding transitive dependency for requests==2.34.2: certifi>=2023.5.7
+DEBUG Searching for a compatible version of tenacity (>=5.0.2)
+DEBUG Selecting: tenacity==9.2.1 [compatible] (tenacity-9.2.1-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/d6/26/1ff2b0721ac66a3ec5b1402b333110b352ab0a8724052ac279a7b82d40c4/tenacity-9.2.1-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/a7/03/921a3d3c75785aca9ebfbfcabfbc3a1be12e2ab5265deb026d55a5a3f83e/tqdm-4.70.1-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of tqdm (>=4.32.2)
+DEBUG Selecting: tqdm==4.70.1 [compatible] (tqdm-4.70.1-py3-none-any.whl)
+DEBUG Searching for a compatible version of anyio (>=3.1.0)
+DEBUG Selecting: anyio==4.16.0 [compatible] (anyio-4.16.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for anyio==4.16.0: idna>=2.8
+DEBUG Adding transitive dependency for anyio==4.16.0: typing-extensions{python_full_version < '3.15'}>=4.16.0
+DEBUG Searching for a compatible version of certifi (>=2023.5.7)
+DEBUG Selecting: certifi==2026.11.20 [compatible] (certifi-2026.11.20-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of httpcore (>=1.dev0, <2.dev0)
+DEBUG Selecting: httpcore==1.0.9 [compatible] (httpcore-1.0.9-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for httpcore==1.0.9: certifi*
+DEBUG Adding transitive dependency for httpcore==1.0.9: h11>=0.16
+DEBUG Searching for a compatible version of idna (>=2.8, <4)
+DEBUG Selecting: idna==3.20 [compatible] (idna-3.20-py3-none-any.whl)
+DEBUG Searching for a compatible version of platformdirs (>=2.5)
+DEBUG Selecting: platformdirs==4.14.9 [compatible] (platformdirs-4.14.9-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/3b/e7/fc53dfd2f9469cce9be9c58385bdcdb5087e790c135c9dadd4cc8401bb3d/platformdirs-4.14.9-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of argon2-cffi (>=21.1)
+DEBUG Selecting: argon2-cffi==25.1.0 [compatible] (argon2_cffi-25.1.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/4f/d3/a8b22fa575b297cd6e3e3b0155c7e25db170edf1c74783d6a31a2490b8d9/argon2_cffi-25.1.0-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for argon2-cffi==25.1.0: argon2-cffi-bindings*
+DEBUG Searching for a compatible version of jupyter-events (>=0.11.0)
+DEBUG Selecting: jupyter-events==0.12.1 [compatible] (jupyter_events-0.12.1-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/eb/6c/6fcde0c8f616ed360ffd3587f7db9e225a7e62b583a04494d2f069cf64ea/jupyter_events-0.12.1-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for jupyter-events==0.12.1: jsonschema[format-nongpl]>=4.18.0
+DEBUG Adding transitive dependency for jupyter-events==0.12.1: packaging*
+DEBUG Adding transitive dependency for jupyter-events==0.12.1: python-json-logger>=2.0.4
+DEBUG Adding transitive dependency for jupyter-events==0.12.1: pyyaml>=5.3
+DEBUG Adding transitive dependency for jupyter-events==0.12.1: referencing*
+DEBUG Adding transitive dependency for jupyter-events==0.12.1: rfc3339-validator*
+DEBUG Adding transitive dependency for jupyter-events==0.12.1: rfc3986-validator>=0.1.1
+DEBUG Adding transitive dependency for jupyter-events==0.12.1: traitlets>=5.3
+DEBUG Searching for a compatible version of jupyter-server-terminals (>=0.4.4)
+DEBUG Selecting: jupyter-server-terminals==0.5.4 [compatible] (jupyter_server_terminals-0.5.4-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/d1/2d/6674563f71c6320841fc300911a55143925112a72a883e2ca71fba4c618d/jupyter_server_terminals-0.5.4-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/eb/a3/b69efbf4143b5b9859b977770bbbabcc2796b702fa69dc40271e45cd5a56/prometheus_client-0.26.0-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for jupyter-server-terminals==0.5.4: terminado>=0.8.3
+DEBUG Searching for a compatible version of prometheus-client (>=0.9)
+DEBUG Selecting: prometheus-client==0.26.0 [compatible] (prometheus_client-0.26.0-py3-none-any.whl)
+DEBUG Searching for a compatible version of send2trash (>=1.8.2)
+DEBUG Selecting: send2trash==2.2.0 [compatible] (send2trash-2.2.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/b2/de/7a9e77bd4c5f6eb11d90eb75807c1e1f0ea54997b05ae86d6fc5fa080c04/send2trash-2.2.0-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of terminado (>=0.8.3)
+DEBUG Selecting: terminado==0.18.1 [compatible] (terminado-0.18.1-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/6a/9e/2064975477fdc887e47ad42157e214526dcad8f317a948dee17e1659a62f/terminado-0.18.1-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for terminado==0.18.1: ptyprocess{os_name != 'nt'}*
+DEBUG Adding transitive dependency for terminado==0.18.1: tornado>=6.1.0
+DEBUG Searching for a compatible version of websocket-client (>=1.7)
+DEBUG Selecting: websocket-client==1.9.2 [compatible] (websocket_client-1.9.2-py3-none-any.whl)
+DEBUG Found not-modified response for: https://pypi.org/simple/psutil/
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/d5/d2/cc4dc1271e464942db7ee278baae2daa99ee77cb2af744025c04da585a3e/websocket_client-1.9.2-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of babel (>=2.10)
+DEBUG Selecting: babel==2.19.0 [compatible] (babel-2.19.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/ae/39/e689b616c4279a821d5842a8a85c1874540f8d58e35028df93f2182120c2/json5-0.17.3-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/71/3b/ddf4b07be846bfa361683729b5948c9c61a87fbdf09e69540d8e586bb7c5/babel-2.19.0-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of json5 (>=0.9.0)
+DEBUG Selecting: json5==0.17.3 [compatible] (json5-0.17.3-py3-none-any.whl)
+DEBUG Searching for a compatible version of jsonschema (>=4.18.0)
+DEBUG Selecting: jsonschema==4.26.0 [compatible] (jsonschema-4.26.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/69/90/f63fb5873511e014207a475e2bb4e8b2e570d655b00ac19a9a0ca0a385ee/jsonschema-4.26.0-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/e6/50/3ff53ec2d16bac3a7b21def7c2773a32a5aebe45d01c6adf96b685cb6504/soupsieve-4.1.4-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for jsonschema==4.26.0: attrs>=22.2.0
+DEBUG Adding transitive dependency for jsonschema==4.26.0: jsonschema-specifications>=2023.3.6
+DEBUG Adding transitive dependency for jsonschema==4.26.0: referencing>=0.28.4
+DEBUG Adding transitive dependency for jsonschema==4.26.0: rpds-py>=0.25.0
+DEBUG Searching for a compatible version of jsonschema[format-nongpl] (>=4.18.0)
+DEBUG Selecting: jsonschema==4.26.0 [compatible] (jsonschema-4.26.0-py3-none-any.whl)
+DEBUG Adding transitive dependency for jsonschema==4.26.0: jsonschema==4.26.0
+DEBUG Adding transitive dependency for jsonschema==4.26.0: jsonschema[format-nongpl]==4.26.0
+DEBUG Searching for a compatible version of jsonschema[format-nongpl] (==4.26.0)
+DEBUG Selecting: jsonschema==4.26.0 [compatible] (jsonschema-4.26.0-py3-none-any.whl)
+DEBUG Adding transitive dependency for jsonschema==4.26.0: fqdn*
+DEBUG Adding transitive dependency for jsonschema==4.26.0: idna*
+DEBUG Adding transitive dependency for jsonschema==4.26.0: isoduration*
+DEBUG Adding transitive dependency for jsonschema==4.26.0: jsonpointer>1.13
+DEBUG Adding transitive dependency for jsonschema==4.26.0: rfc3339-validator*
+DEBUG Adding transitive dependency for jsonschema==4.26.0: rfc3986-validator>0.1.0
+DEBUG Adding transitive dependency for jsonschema==4.26.0: rfc3987-syntax>=1.1.0
+DEBUG Adding transitive dependency for jsonschema==4.26.0: uri-template*
+DEBUG Adding transitive dependency for jsonschema==4.26.0: webcolors>=24.6.0
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/60/45/c7b5c3168458db837e8ceab06dc77824e18202679d0463f0e8f002143a97/tinycss2-1.5.1-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/d7/0d/6caab33488dc9d26440c24221fa610c7c8b83c30715ab45d31f0e004308e/fastjsonschema-2.22.3-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of soupsieve (>=1.6.1)
+DEBUG Selecting: soupsieve==4.1.4 [compatible] (soupsieve-4.1.4-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/77/c6/040cbc72480d789a5f40d63fb484d3106554c4dfa2d2b70ad5022057750f/webencodings-0.6.1-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of typing-extensions (>=4.16.0)
+DEBUG Selecting: typing-extensions==4.16.0 [compatible] (typing_extensions-4.16.0-py3-none-any.whl)
+DEBUG Searching for a compatible version of typing-extensions{python_full_version < '3.15'} (>=4.16.0)
+DEBUG Selecting: typing-extensions==4.16.0 [compatible] (typing_extensions-4.16.0-py3-none-any.whl)
+DEBUG Adding transitive dependency for typing-extensions==4.16.0: typing-extensions==4.16.0
+DEBUG Adding transitive dependency for typing-extensions==4.16.0: typing-extensions{python_full_version < '3.15'}==4.16.0
+DEBUG Searching for a compatible version of typing-extensions{python_full_version < '3.15'} (==4.16.0)
+DEBUG Selecting: typing-extensions==4.16.0 [compatible] (typing_extensions-4.16.0-py3-none-any.whl)
+DEBUG Searching for a compatible version of webencodings (*)
+DEBUG Selecting: webencodings==0.6.1 [compatible] (webencodings-0.6.1-py3-none-any.whl)
+DEBUG Searching for a compatible version of tinycss2 (>=1.1.0)
+DEBUG Selecting: tinycss2==1.5.1 [compatible] (tinycss2-1.5.1-py3-none-any.whl)
+DEBUG Adding transitive dependency for tinycss2==1.5.1: webencodings>=0.4
+DEBUG Searching for a compatible version of fastjsonschema (>=2.15)
+DEBUG Selecting: fastjsonschema==2.22.3 [compatible] (fastjsonschema-2.22.3-py3-none-any.whl)
+DEBUG Searching for a compatible version of ipython-pygments-lexers (>=1.0.0)
+DEBUG Found not-modified response for: https://pypi.org/simple/stack-data/
+DEBUG Selecting: ipython-pygments-lexers==1.2.0 [compatible] (ipython_pygments_lexers-1.2.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/af/01/dcd28874ec2754588980cba7d957322b08e1ce916373353fa9a41433a979/ipython_pygments_lexers-1.2.0-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for ipython-pygments-lexers==1.2.0: pygments>=2.14
+DEBUG Searching for a compatible version of jedi (>=0.18.2)
+DEBUG Selecting: jedi==0.20.1 [compatible] (jedi-0.20.1-py2.py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/9e/c3/059298687310d527a58bb01f3b1965787ee3b40dce76752eda8b44e9a2c5/pexpect-4.9.0-py2.py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/be/c7/71eb0d51cdcbb63b857c931aa4e9218b078b5d9f8ecd383b234f28fe7b0f/jedi-0.20.1-py2.py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for jedi==0.20.1: parso>=0.8.7, <0.9.0
+DEBUG Searching for a compatible version of pexpect{sys_platform != 'emscripten' and sys_platform != 'win32'} (>4.6)
+DEBUG Selecting: pexpect==4.9.0 [compatible] (pexpect-4.9.0-py2.py3-none-any.whl)
+DEBUG Adding transitive dependency for pexpect==4.9.0: pexpect==4.9.0
+DEBUG Adding transitive dependency for pexpect==4.9.0: pexpect{sys_platform != 'emscripten' and sys_platform != 'win32'}==4.9.0
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/54/6f/84908cad2d6aa5144abcf7b42709fe4fdb459bc640ec7ac5786e7693dabc/prompt_toolkit-3.0.53-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of pexpect (==4.9.0)
+DEBUG Selecting: pexpect==4.9.0 [compatible] (pexpect-4.9.0-py2.py3-none-any.whl)
+DEBUG Adding transitive dependency for pexpect==4.9.0: ptyprocess>=0.5
+DEBUG Searching for a compatible version of pexpect{sys_platform != 'emscripten' and sys_platform != 'win32'} (==4.9.0)
+DEBUG Selecting: pexpect==4.9.0 [compatible] (pexpect-4.9.0-py2.py3-none-any.whl)
+DEBUG Adding transitive dependency for pexpect==4.9.0: ptyprocess>=0.5
+DEBUG Searching for a compatible version of prompt-toolkit (>=3.0.41, <3.1.0)
+DEBUG Selecting: prompt-toolkit==3.0.53 [compatible] (prompt_toolkit-3.0.53-py3-none-any.whl)
+DEBUG Found stale response for: https://pypi.org/simple/tzdata/
+DEBUG Sending revalidation request for: https://pypi.org/simple/tzdata/
+DEBUG Adding transitive dependency for prompt-toolkit==3.0.53: wcwidth>=0.1.4
+DEBUG Searching for a compatible version of psutil{sys_platform != 'android' and sys_platform != 'cygwin' and sys_platform != 'emscripten'} (>=7)
+DEBUG Selecting: psutil==7.2.2 [compatible] (psutil-7.2.2-cp36-abi3-macosx_11_0_arm64.whl)
+DEBUG Found stale response for: https://pypi.org/simple/charset-normalizer/
+DEBUG Sending revalidation request for: https://pypi.org/simple/charset-normalizer/
+DEBUG Adding transitive dependency for psutil==7.2.2: psutil==7.2.2
+DEBUG Adding transitive dependency for psutil==7.2.2: psutil{sys_platform != 'android' and sys_platform != 'cygwin' and sys_platform != 'emscripten'}==7.2.2
+DEBUG Searching for a compatible version of psutil (==7.2.2)
+DEBUG Selecting: psutil==7.2.2 [compatible] (psutil-7.2.2-cp36-abi3-macosx_11_0_arm64.whl)
+DEBUG Found stale response for: https://pypi.org/simple/urllib3/
+DEBUG Sending revalidation request for: https://pypi.org/simple/urllib3/
+DEBUG Found stale response for: https://pypi.org/simple/h11/
+DEBUG Sending revalidation request for: https://pypi.org/simple/h11/
+DEBUG Found not-modified response for: https://pypi.org/simple/charset-normalizer/
+DEBUG Found not-modified response for: https://pypi.org/simple/tzdata/
+DEBUG Found stale response for: https://pypi.org/simple/argon2-cffi-bindings/
+DEBUG Sending revalidation request for: https://pypi.org/simple/argon2-cffi-bindings/
+DEBUG Found not-modified response for: https://pypi.org/simple/urllib3/
+DEBUG Found stale response for: https://pypi.org/simple/python-json-logger/
+DEBUG Sending revalidation request for: https://pypi.org/simple/python-json-logger/
+DEBUG Found stale response for: https://pypi.org/simple/referencing/
+DEBUG Sending revalidation request for: https://pypi.org/simple/referencing/
+DEBUG Found not-modified response for: https://pypi.org/simple/h11/
+DEBUG Found stale response for: https://pypi.org/simple/rfc3339-validator/
+DEBUG Sending revalidation request for: https://pypi.org/simple/rfc3339-validator/
+DEBUG Found not-modified response for: https://pypi.org/simple/argon2-cffi-bindings/
+DEBUG Found not-modified response for: https://pypi.org/simple/python-json-logger/
+DEBUG Found not-modified response for: https://pypi.org/simple/referencing/
+DEBUG Found stale response for: https://pypi.org/simple/rfc3986-validator/
+DEBUG Sending revalidation request for: https://pypi.org/simple/rfc3986-validator/
+DEBUG Found stale response for: https://pypi.org/simple/ptyprocess/
+DEBUG Sending revalidation request for: https://pypi.org/simple/ptyprocess/
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/80/c4/f5af4c1ca8c1eeb2e92ccca14ce8effdeec651d5ab6053c589b074eda6e1/psutil-7.2.2-cp36-abi3-macosx_11_0_arm64.whl.metadata
+DEBUG Searching for a compatible version of psutil{sys_platform != 'android' and sys_platform != 'cygwin' and sys_platform != 'emscripten'} (==7.2.2)
+DEBUG Selecting: psutil==7.2.2 [compatible] (psutil-7.2.2-cp36-abi3-macosx_11_0_arm64.whl)
+DEBUG Searching for a compatible version of stack-data (>=0.6.0)
+DEBUG Selecting: stack-data==0.6.3 [compatible] (stack_data-0.6.3-py3-none-any.whl)
+DEBUG Found stale response for: https://pypi.org/simple/attrs/
+DEBUG Sending revalidation request for: https://pypi.org/simple/attrs/
+DEBUG Found not-modified response for: https://pypi.org/simple/rfc3339-validator/
+DEBUG Found stale response for: https://pypi.org/simple/jsonschema-specifications/
+DEBUG Sending revalidation request for: https://pypi.org/simple/jsonschema-specifications/
+DEBUG Found not-modified response for: https://pypi.org/simple/rfc3986-validator/
+DEBUG Found not-modified response for: https://pypi.org/simple/ptyprocess/
+DEBUG Found not-modified response for: https://pypi.org/simple/attrs/
+DEBUG Found not-modified response for: https://pypi.org/simple/jsonschema-specifications/
+DEBUG Found stale response for: https://pypi.org/simple/rpds-py/
+DEBUG Sending revalidation request for: https://pypi.org/simple/rpds-py/
+DEBUG Found stale response for: https://pypi.org/simple/isoduration/
+DEBUG Sending revalidation request for: https://pypi.org/simple/isoduration/
+DEBUG Found stale response for: https://pypi.org/simple/jsonpointer/
+DEBUG Sending revalidation request for: https://pypi.org/simple/jsonpointer/
+DEBUG Found stale response for: https://pypi.org/simple/fqdn/
+DEBUG Sending revalidation request for: https://pypi.org/simple/fqdn/
+DEBUG Found not-modified response for: https://pypi.org/simple/rpds-py/
+DEBUG Found not-modified response for: https://pypi.org/simple/isoduration/
+DEBUG Found not-modified response for: https://pypi.org/simple/jsonpointer/
+DEBUG Found stale response for: https://pypi.org/simple/rfc3987-syntax/
+DEBUG Sending revalidation request for: https://pypi.org/simple/rfc3987-syntax/
+DEBUG Found stale response for: https://pypi.org/simple/uri-template/
+DEBUG Sending revalidation request for: https://pypi.org/simple/uri-template/
+DEBUG Found stale response for: https://pypi.org/simple/webcolors/
+DEBUG Sending revalidation request for: https://pypi.org/simple/webcolors/
+DEBUG Found not-modified response for: https://pypi.org/simple/fqdn/
+DEBUG Found not-modified response for: https://pypi.org/simple/webcolors/
+DEBUG Found not-modified response for: https://pypi.org/simple/uri-template/
+DEBUG Found not-modified response for: https://pypi.org/simple/rfc3987-syntax/
+DEBUG Found stale response for: https://pypi.org/simple/parso/
+DEBUG Sending revalidation request for: https://pypi.org/simple/parso/
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/f1/7b/ce1eafaf1a76852e2ec9b22edecf1daa58175c090266e9f6c64afcd81d91/stack_data-0.6.3-py3-none-any.whl.metadata
+DEBUG Found stale response for: https://pypi.org/simple/wcwidth/
+DEBUG Sending revalidation request for: https://pypi.org/simple/wcwidth/
+DEBUG Adding transitive dependency for stack-data==0.6.3: executing>=1.2.0
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/de/f4/8a4dd59b77e505ce3fbfd27bf3cafedf27ef946bfd6b4c074f0d4a705fc9/charset_normalizer-3.5.3-cp314-cp314-macosx_10_15_universal2.whl.metadata
+DEBUG Adding transitive dependency for stack-data==0.6.3: asttokens>=2.1.0
+DEBUG Adding transitive dependency for stack-data==0.6.3: pure-eval*
+DEBUG Searching for a compatible version of tzdata (*)
+DEBUG Selecting: tzdata==2026.6 [compatible] (tzdata-2026.6-py2.py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of charset-normalizer (>=2, <4)
+DEBUG Selecting: charset-normalizer==3.5.3 [compatible] (charset_normalizer-3.5.3-cp314-cp314-macosx_10_15_universal2.whl)
+DEBUG Searching for a compatible version of urllib3 (>=1.26, <3)
+DEBUG Selecting: urllib3==2.8.0 [compatible] (urllib3-2.8.0-py3-none-any.whl)
+DEBUG Searching for a compatible version of h11 (>=0.16)
+DEBUG Selecting: h11==0.16.0 [compatible] (h11-0.16.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of argon2-cffi-bindings (*)
+DEBUG Selecting: argon2-cffi-bindings==26.2.0 [compatible] (argon2_cffi_bindings-26.2.0-cp310-abi3-macosx_11_0_arm64.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/b4/21/d0e756a1b47b2674aec2919aa81096bb4143c9e3b912b9fe9e11d66bebc5/argon2_cffi_bindings-26.2.0-cp310-abi3-macosx_11_0_arm64.whl.metadata
+DEBUG Adding transitive dependency for argon2-cffi-bindings==26.2.0: cffi{python_full_version == '3.14.*'}>=2
+DEBUG Searching for a compatible version of python-json-logger (>=2.0.4)
+DEBUG Selecting: python-json-logger==4.2.0 [compatible] (python_json_logger-4.2.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/2c/58/ca301544e1fa93ed4f80d724bf5b194f6e4b945841c5bfd555878eea9fcb/referencing-0.37.0-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/dc/55/6467fde553886cb293e41538f3a8b4e4fd4688c6df242cf982162d8367fb/python_json_logger-4.2.0-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of referencing (>=0.28.4)
+DEBUG Selecting: referencing==0.37.0 [compatible] (referencing-0.37.0-py3-none-any.whl)
+DEBUG Adding transitive dependency for referencing==0.37.0: attrs>=22.2.0
+DEBUG Adding transitive dependency for referencing==0.37.0: rpds-py>=0.7.0
+DEBUG Searching for a compatible version of rfc3339-validator (*)
+DEBUG Selecting: rfc3339-validator==0.1.4 [compatible] (rfc3339_validator-0.1.4-py2.py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/7b/44/4e421b96b67b2daff264473f7465db72fbdf36a07e05494f50300cc7b0c6/rfc3339_validator-0.1.4-py2.py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/9e/51/17023c0f8f1869d8806b979a2bffa3f861f26a3f1a66b094288323fba52f/rfc3986_validator-0.1.1-py2.py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for rfc3339-validator==0.1.4: six*
+DEBUG Searching for a compatible version of rfc3986-validator (>=0.1.1)
+DEBUG Selecting: rfc3986-validator==0.1.1 [compatible] (rfc3986_validator-0.1.1-py2.py3-none-any.whl)
+DEBUG Searching for a compatible version of ptyprocess{os_name != 'nt'} (*)
+DEBUG Selecting: ptyprocess==0.7.0 [compatible] (ptyprocess-0.7.0-py2.py3-none-any.whl)
+DEBUG Adding transitive dependency for ptyprocess==0.7.0: ptyprocess==0.7.0
+DEBUG Adding transitive dependency for ptyprocess==0.7.0: ptyprocess{os_name != 'nt'}==0.7.0
+DEBUG Searching for a compatible version of ptyprocess (==0.7.0)
+DEBUG Selecting: ptyprocess==0.7.0 [compatible] (ptyprocess-0.7.0-py2.py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/22/a6/858897256d0deac81a172289110f31629fc4cee19b6f01283303e18c8db3/ptyprocess-0.7.0-py2.py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/64/b4/17d4b0b2a2dc85a6df63d1157e028ed19f90d4cd97c36717afef2bc2f395/attrs-26.1.0-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of ptyprocess{os_name != 'nt'} (==0.7.0)
+DEBUG Selecting: ptyprocess==0.7.0 [compatible] (ptyprocess-0.7.0-py2.py3-none-any.whl)
+DEBUG Searching for a compatible version of attrs (>=22.2.0)
+DEBUG Selecting: attrs==26.1.0 [compatible] (attrs-26.1.0-py3-none-any.whl)
+DEBUG Searching for a compatible version of jsonschema-specifications (>=2023.3.6)
+DEBUG Selecting: jsonschema-specifications==2025.9.1 [compatible] (jsonschema_specifications-2025.9.1-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/7b/55/e5326141505c5d5e34c5e0935d2908a74e4561eca44108fbfb9c13d2911a/isoduration-20.11.0-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/41/45/1a4ed80516f02155c51f51e8cedb3c1902296743db0bbc66608a0db2814f/jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for jsonschema-specifications==2025.9.1: referencing>=0.31.0
+DEBUG Searching for a compatible version of rpds-py (>=0.25.0)
+DEBUG Selecting: rpds-py==2026.9.1 [compatible] (rpds_py-2026.9.1-cp314-cp314-macosx_11_0_arm64.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/72/07/3c953fceee478798f6bdf7b39e0da0793f437e8b5f9e9e1360fba32fb25c/jsonpointer-3.12-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/15/d5/a8f9149b97cced9e1f4bff92ff0b6206120e2c853ae774d7020d6ecd8fa8/fqdn-1.6.0-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/04/37/b751de2b59b0197a1d92a5dd491de88e8a5e928c2e6562581974f1e85263/rpds_py-2026.9.1-cp314-cp314-macosx_11_0_arm64.whl.metadata
+DEBUG Searching for a compatible version of fqdn (*)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/e2/cc/e097523dd85c9cf5d354f78310927f1656c422bd7b2613b2db3e3f9a0f2c/webcolors-25.10.0-py3-none-any.whl.metadata
+DEBUG Selecting: fqdn==1.6.0 [compatible] (fqdn-1.6.0-py3-none-any.whl)
+DEBUG Searching for a compatible version of isoduration (*)
+DEBUG Selecting: isoduration==20.11.0 [compatible] (isoduration-20.11.0-py3-none-any.whl)
+DEBUG Adding transitive dependency for isoduration==20.11.0: arrow>=0.15.0
+DEBUG Searching for a compatible version of jsonpointer (>1.13)
+DEBUG Selecting: jsonpointer==3.12 [compatible] (jsonpointer-3.12-py3-none-any.whl)
+DEBUG Searching for a compatible version of rfc3987-syntax (>=1.1.0)
+DEBUG Selecting: rfc3987-syntax==1.1.0 [compatible] (rfc3987_syntax-1.1.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/e7/00/3fca040d7cf8a32776d3d81a00c8ee7457e00f80c649f1e4a863c8321ae9/uri_template-1.3.0-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/7e/71/44ce230e1b7fadd372515a97e32a83011f906ddded8d03e3c6aafbdedbb7/rfc3987_syntax-1.1.0-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for rfc3987-syntax==1.1.0: lark>=1.2.2
+DEBUG Searching for a compatible version of uri-template (*)
+DEBUG Selecting: uri-template==1.3.0 [compatible] (uri_template-1.3.0-py3-none-any.whl)
+DEBUG Searching for a compatible version of webcolors (>=24.6.0)
+DEBUG Selecting: webcolors==25.10.0 [compatible] (webcolors-25.10.0-py3-none-any.whl)
+DEBUG Found stale response for: https://pypi.org/simple/asttokens/
+DEBUG Sending revalidation request for: https://pypi.org/simple/asttokens/
+DEBUG Found stale response for: https://pypi.org/simple/executing/
+DEBUG Sending revalidation request for: https://pypi.org/simple/executing/
+DEBUG Found not-modified response for: https://pypi.org/simple/parso/
+DEBUG Searching for a compatible version of parso (>=0.8.7, <0.9.0)
+DEBUG Found not-modified response for: https://pypi.org/simple/wcwidth/
+DEBUG Selecting: parso==0.8.7 [compatible] (parso-0.8.7-py2.py3-none-any.whl)
+DEBUG Found stale response for: https://pypi.org/simple/pure-eval/
+DEBUG Sending revalidation request for: https://pypi.org/simple/pure-eval/
+DEBUG Found stale response for: https://pypi.org/simple/cffi/
+DEBUG Sending revalidation request for: https://pypi.org/simple/cffi/
+DEBUG Found not-modified response for: https://pypi.org/simple/asttokens/
+DEBUG Found stale response for: https://pypi.org/simple/six/
+DEBUG Sending revalidation request for: https://pypi.org/simple/six/
+DEBUG Found not-modified response for: https://pypi.org/simple/executing/
+DEBUG Found stale response for: https://pypi.org/simple/arrow/
+DEBUG Sending revalidation request for: https://pypi.org/simple/arrow/
+DEBUG Found not-modified response for: https://pypi.org/simple/pure-eval/
+DEBUG Found not-modified response for: https://pypi.org/simple/cffi/
+DEBUG Found stale response for: https://pypi.org/simple/lark/
+DEBUG Sending revalidation request for: https://pypi.org/simple/lark/
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/99/5d/8268b644392ee874ee82a635cd0df1773de230bde356c38de28e298392cc/parso-0.8.7-py2.py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of wcwidth (>=0.1.4)
+DEBUG Selecting: wcwidth==0.9.5 [compatible] (wcwidth-0.9.5-cp310-abi3-macosx_11_0_arm64.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/34/65/12f5f1afd3bb6a2ac4b56ee71b43ac18d384f348daf2e20ede7b335a5a19/wcwidth-0.9.5-cp310-abi3-macosx_11_0_arm64.whl.metadata
+DEBUG Searching for a compatible version of executing (>=1.2.0)
+DEBUG Selecting: executing==2.3.0 [compatible] (executing-2.3.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/d4/2b/04b8a15f3a1c77bc79ddf5c73875327f34b4fa75982df2b76e45e402d364/asttokens-3.0.2-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/4d/dd/8bc67e7d5ffc1d88aa5af511189dfb76dc4e1e5b808fab186146ef2663e5/executing-2.3.0-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of asttokens (>=2.1.0)
+DEBUG Selecting: asttokens==3.0.2 [compatible] (asttokens-3.0.2-py3-none-any.whl)
+DEBUG Searching for a compatible version of pure-eval (*)
+DEBUG Selecting: pure-eval==0.2.4 [compatible] (pure_eval-0.2.4-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/6d/18/83376915176eb058cb86470eb7396388a13350b09a8f233a79303bbcbc5b/pure_eval-0.2.4-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of cffi{python_full_version == '3.14.*'} (>=2)
+DEBUG Selecting: cffi==2.1.1 [compatible] (cffi-2.1.1-cp314-cp314-macosx_11_0_arm64.whl)
+DEBUG Adding transitive dependency for cffi==2.1.1: cffi==2.1.1
+DEBUG Adding transitive dependency for cffi==2.1.1: cffi{python_full_version == '3.14.*'}==2.1.1
+DEBUG Searching for a compatible version of cffi (==2.1.1)
+DEBUG Selecting: cffi==2.1.1 [compatible] (cffi-2.1.1-cp314-cp314-macosx_11_0_arm64.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/b3/a9/9db617d05d7367c1ad0ab00b3aa6e6f9281edd689b4ee9ea0e5a84e89c97/cffi-2.1.1-cp314-cp314-macosx_11_0_arm64.whl.metadata
+DEBUG Adding transitive dependency for cffi==2.1.1: pycparser{implementation_name != 'PyPy'}*
+DEBUG Searching for a compatible version of cffi{python_full_version == '3.14.*'} (==2.1.1)
+DEBUG Selecting: cffi==2.1.1 [compatible] (cffi-2.1.1-cp314-cp314-macosx_11_0_arm64.whl)
+DEBUG Adding transitive dependency for cffi==2.1.1: pycparser{implementation_name != 'PyPy'}*
+DEBUG Found stale response for: https://pypi.org/simple/pycparser/
+DEBUG Sending revalidation request for: https://pypi.org/simple/pycparser/
+DEBUG Found not-modified response for: https://pypi.org/simple/six/
+DEBUG Searching for a compatible version of six (*)
+DEBUG Selecting: six==1.17.0 [compatible] (six-1.17.0-py2.py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl.metadata
+DEBUG Found not-modified response for: https://pypi.org/simple/arrow/
+DEBUG Searching for a compatible version of arrow (>=0.15.0)
+DEBUG Selecting: arrow==1.4.0 [compatible] (arrow-1.4.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/ed/c9/d7977eaacb9df673210491da99e6a247e93df98c715fc43fd136ce1d3d33/arrow-1.4.0-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for arrow==1.4.0: python-dateutil>=2.7.0
+DEBUG Adding transitive dependency for arrow==1.4.0: tzdata{python_full_version >= '3.9'}*
+DEBUG Searching for a compatible version of tzdata{python_full_version >= '3.9'} (*)
+DEBUG Selecting: tzdata==2026.6 [compatible] (tzdata-2026.6-py2.py3-none-any.whl)
+DEBUG Adding transitive dependency for tzdata==2026.6: tzdata==2026.6
+DEBUG Adding transitive dependency for tzdata==2026.6: tzdata{python_full_version >= '3.9'}==2026.6
+DEBUG Searching for a compatible version of tzdata{python_full_version >= '3.9'} (==2026.6)
+DEBUG Selecting: tzdata==2026.6 [compatible] (tzdata-2026.6-py2.py3-none-any.whl)
+DEBUG Found not-modified response for: https://pypi.org/simple/lark/
+DEBUG Searching for a compatible version of lark (>=1.2.2)
+DEBUG Selecting: lark==1.3.1 [compatible] (lark-1.3.1-py3-none-any.whl)
+DEBUG Found not-modified response for: https://pypi.org/simple/pycparser/
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/82/3d/14ce75ef66813643812f3093ab17e46d3a206942ce7376d31ec2d36229e7/lark-1.3.1-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of pycparser{implementation_name != 'PyPy'} (*)
+DEBUG Selecting: pycparser==3.12 [compatible] (pycparser-3.12-py3-none-any.whl)
+DEBUG Adding transitive dependency for pycparser==3.12: pycparser==3.12
+DEBUG Adding transitive dependency for pycparser==3.12: pycparser{implementation_name != 'PyPy'}==3.12
+DEBUG Searching for a compatible version of pycparser (==3.12)
+DEBUG Selecting: pycparser==3.12 [compatible] (pycparser-3.12-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/b6/ae/315bbeee126a769cbde43cf4908acb4b40408d8bf8bbf334dd7368d8dadf/pycparser-3.12-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of pycparser{implementation_name != 'PyPy'} (==3.12)
+DEBUG Selecting: pycparser==3.12 [compatible] (pycparser-3.12-py3-none-any.whl)
+DEBUG Tried 105 versions: anyio 1, appnope 1, argon2-cffi 1, argon2-cffi-bindings 1, arrow 1, asttokens 1, async-lru 1, attrs 1, babel 1, beautifulsoup4 1, bleach 1, certifi 1, cffi 1, charset-normalizer 1, click 1, comm 1, contourpy 1, cycler 1, debugpy 1, defusedxml 1, entrypoints 1, executing 1, fastjsonschema 1, fonttools 1, fqdn 1, h11 1, httpcore 1, httpx 1, idna 1, ipykernel 1, ipython 1, ipython-pygments-lexers 1, isoduration 1, jedi 1, jinja2 1, json5 1, jsonpointer 1, jsonschema 1, jsonschema-specifications 1, jupyter-builder 1, jupyter-client 1, jupyter-core 1, jupyter-events 1, jupyter-lsp 1, jupyter-server 1, jupyter-server-terminals 1, jupyterlab 1, jupyterlab-pygments 1, jupyterlab-server 1, kiwisolver 1, lark 1, markupsafe 1, matplotlib 1, matplotlib-inline 1, mistune 1, nbclient 1, nbconvert 1, nbformat 1, nest-asyncio2 1, notebook-shim 1, numpy 1, packaging 1, pandas 1, pandocfilters 1, papermill 1, parso 1, pexpect 1, pillow 1, platformdirs 1, prometheus-client 1, prompt-toolkit 1, psutil 1, ptyprocess 1, pure-eval 1, pycparser 1, pygments 1, pyparsing 1, python-dateutil 1, python-json-logger 1, pyyaml 1, pyzmq 1, referencing 1, requests 1, rfc3339-validator 1, rfc3986-validator 1, rfc3987-syntax 1, rpds-py 1, send2trash 1, six 1, soupsieve 1, stack-data 1, tenacity 1, terminado 1, tinycss2 1, tornado 1, tqdm 1, traitlets 1, typing-extensions 1, tzdata 1, uri-template 1, urllib3 1, wcwidth 1, webcolors 1, webencodings 1, websocket-client 1
+DEBUG marker environment resolution took 5.925s
+Resolved 105 packages in 5.92s
+DEBUG Registry requirement already cached: websocket-client==1.9.2
+DEBUG Registry requirement already cached: jupyter-events==0.12.1
+DEBUG Registry requirement already cached: rfc3339-validator==0.1.4
+DEBUG Identified uncached distribution: jupyterlab==4.6.6
+DEBUG Registry requirement already cached: nbclient==0.11.0
+DEBUG Registry requirement already cached: parso==0.8.7
+DEBUG Registry requirement already cached: tzdata==2026.6
+DEBUG Registry requirement already cached: pycparser==3.12
+DEBUG Registry requirement already cached: python-json-logger==4.2.0
+DEBUG Registry requirement already cached: jsonpointer==3.12
+DEBUG Registry requirement already cached: rfc3986-validator==0.1.1
+DEBUG Registry requirement already cached: webencodings==0.6.1
+DEBUG Registry requirement already cached: pyzmq==27.3.0
+DEBUG Registry requirement already cached: rfc3987-syntax==1.1.0
+DEBUG Registry requirement already cached: nest-asyncio2==1.7.4
+DEBUG Registry requirement already cached: httpx==0.29.0
+DEBUG Registry requirement already cached: nbconvert==7.17.2
+DEBUG Registry requirement already cached: nbformat==5.11.1
+DEBUG Registry requirement already cached: kiwisolver==1.5.1
+DEBUG Registry requirement already cached: arrow==1.4.0
+DEBUG Registry requirement already cached: jupyter-server==2.21.1
+DEBUG Registry requirement already cached: cycler==0.12.1
+DEBUG Registry requirement already cached: webcolors==25.10.0
+DEBUG Registry requirement already cached: uri-template==1.3.0
+DEBUG Registry requirement already cached: cffi==2.1.1
+DEBUG Registry requirement already cached: pure-eval==0.2.4
+DEBUG Identified uncached distribution: matplotlib==3.11.2
+DEBUG Registry requirement already cached: jinja2==3.1.6
+DEBUG Registry requirement already cached: httpcore==1.0.9
+DEBUG Registry requirement already cached: wcwidth==0.9.5
+DEBUG Identified uncached distribution: pillow==13.0.0
+DEBUG Registry requirement already cached: comm==0.2.3
+DEBUG Registry requirement already cached: jupyter-lsp==2.3.1
+DEBUG Registry requirement already cached: psutil==7.2.2
+DEBUG Registry requirement already cached: notebook-shim==0.2.4
+DEBUG Registry requirement already cached: tenacity==9.2.1
+DEBUG Registry requirement already cached: isoduration==20.11.0
+DEBUG Registry requirement already cached: ipython==9.19.1
+DEBUG Registry requirement already cached: debugpy==1.8.22
+DEBUG Registry requirement already cached: charset-normalizer==3.5.3
+DEBUG Registry requirement already cached: jedi==0.20.1
+DEBUG Registry requirement already cached: referencing==0.37.0
+DEBUG Registry requirement already cached: typing-extensions==4.16.0
+DEBUG Registry requirement already cached: papermill==2.7.0
+DEBUG Identified uncached distribution: pandas==3.1.2
+DEBUG Registry requirement already cached: argon2-cffi==25.1.0
+DEBUG Registry requirement already cached: jupyter-client==8.10.0
+DEBUG Registry requirement already cached: jsonschema-specifications==2025.9.1
+DEBUG Registry requirement already cached: click==8.5.1
+DEBUG Registry requirement already cached: entrypoints==0.4.2
+DEBUG Registry requirement already cached: idna==3.20
+DEBUG Registry requirement already cached: prompt-toolkit==3.0.53
+DEBUG Registry requirement already cached: json5==0.17.3
+DEBUG Registry requirement already cached: pandocfilters==1.5.1
+DEBUG Registry requirement already cached: defusedxml==0.7.1
+DEBUG Registry requirement already cached: matplotlib-inline==0.2.2
+DEBUG Registry requirement already cached: terminado==0.18.1
+DEBUG Registry requirement already cached: packaging==26.4
+DEBUG Registry requirement already cached: certifi==2026.11.20
+DEBUG Registry requirement already cached: asttokens==3.0.2
+DEBUG Registry requirement already cached: mistune==3.4.0
+DEBUG Registry requirement already cached: requests==2.34.2
+DEBUG Registry requirement already cached: urllib3==2.8.0
+DEBUG Registry requirement already cached: jupyter-server-terminals==0.5.4
+DEBUG Identified uncached distribution: fonttools==4.69.1
+DEBUG Registry requirement already cached: tqdm==4.70.1
+DEBUG Registry requirement already cached: traitlets==5.16.1
+DEBUG Registry requirement already cached: jsonschema==4.26.0
+DEBUG Registry requirement already cached: h11==0.16.0
+DEBUG Registry requirement already cached: ipython-pygments-lexers==1.2.0
+DEBUG Registry requirement already cached: jupyter-core==5.9.1
+DEBUG Registry requirement already cached: beautifulsoup4==4.15.0
+DEBUG Registry requirement already cached: numpy==2.5.5
+DEBUG Registry requirement already cached: pyparsing==3.3.3
+DEBUG Registry requirement already cached: pexpect==4.9.0
+DEBUG Registry requirement already cached: argon2-cffi-bindings==26.2.0
+DEBUG Registry requirement already cached: jupyterlab-server==2.28.1
+DEBUG Registry requirement already cached: fqdn==1.6.0
+DEBUG Registry requirement already cached: send2trash==2.2.0
+DEBUG Registry requirement already cached: pygments==2.21.0
+DEBUG Registry requirement already cached: attrs==26.1.0
+DEBUG Registry requirement already cached: tornado==6.6.2
+DEBUG Registry requirement already cached: six==1.17.0
+DEBUG Registry requirement already cached: executing==2.3.0
+DEBUG Registry requirement already cached: bleach==6.4.0
+DEBUG Registry requirement already cached: tinycss2==1.5.1
+DEBUG Registry requirement already cached: jupyterlab-pygments==0.3.0
+DEBUG Registry requirement already cached: jupyter-builder==1.3.1
+DEBUG Registry requirement already cached: anyio==4.16.0
+DEBUG Registry requirement already cached: markupsafe==3.0.4
+DEBUG Registry requirement already cached: python-dateutil==4.0.0
+DEBUG Registry requirement already cached: pyyaml==6.0.4
+DEBUG Registry requirement already cached: soupsieve==4.1.4
+DEBUG Registry requirement already cached: appnope==1.0.0
+DEBUG Identified uncached distribution: babel==2.19.0
+DEBUG Registry requirement already cached: fastjsonschema==2.22.3
+DEBUG Registry requirement already cached: rpds-py==2026.9.1
+DEBUG Registry requirement already cached: stack-data==0.6.3
+DEBUG Registry requirement already cached: contourpy==1.4.0
+DEBUG Registry requirement already cached: ipykernel==7.4.0
+DEBUG Registry requirement already cached: lark==1.3.1
+DEBUG Registry requirement already cached: ptyprocess==0.7.0
+DEBUG Registry requirement already cached: platformdirs==4.14.9
+DEBUG Registry requirement already cached: async-lru==2.4.0
+DEBUG Registry requirement already cached: prometheus-client==0.26.0
+DEBUG No cache entry for: https://files.pythonhosted.org/packages/69/f0/842ff0c6ed2e9a4d027d32576813ef92c014f72743a3e745e0a9ce9df24b/jupyterlab-4.6.6-py3-none-any.whl
+DEBUG Sending fresh GET request for: https://files.pythonhosted.org/packages/69/f0/842ff0c6ed2e9a4d027d32576813ef92c014f72743a3e745e0a9ce9df24b/jupyterlab-4.6.6-py3-none-any.whl
+DEBUG No cache entry for: https://files.pythonhosted.org/packages/a1/9d/5da2e9fb93503f113cf9cf9bb9475144b671c1e356701d5daba1a41ed102/pandas-3.1.2-cp314-cp314-macosx_11_0_arm64.whl
+DEBUG Sending fresh GET request for: https://files.pythonhosted.org/packages/a1/9d/5da2e9fb93503f113cf9cf9bb9475144b671c1e356701d5daba1a41ed102/pandas-3.1.2-cp314-cp314-macosx_11_0_arm64.whl
+DEBUG No cache entry for: https://files.pythonhosted.org/packages/71/3b/ddf4b07be846bfa361683729b5948c9c61a87fbdf09e69540d8e586bb7c5/babel-2.19.0-py3-none-any.whl
+DEBUG Sending fresh GET request for: https://files.pythonhosted.org/packages/71/3b/ddf4b07be846bfa361683729b5948c9c61a87fbdf09e69540d8e586bb7c5/babel-2.19.0-py3-none-any.whl
+DEBUG No cache entry for: https://files.pythonhosted.org/packages/4c/a0/bba05f0a25bfeb0475c2f2a87958b31103aa6b7a5386017afb1a96212825/matplotlib-3.11.2-cp314-cp314-macosx_11_0_arm64.whl
+DEBUG Sending fresh GET request for: https://files.pythonhosted.org/packages/4c/a0/bba05f0a25bfeb0475c2f2a87958b31103aa6b7a5386017afb1a96212825/matplotlib-3.11.2-cp314-cp314-macosx_11_0_arm64.whl
+Downloading babel (10.5MiB)
+Downloading jupyterlab (16.5MiB)
+Downloading matplotlib (8.9MiB)
+Downloading pandas (10.7MiB)
+ Downloaded matplotlib
+DEBUG No cache entry for: https://files.pythonhosted.org/packages/b5/f4/0bf6f1ac9ba7ee2ffe9914aeb410a1035a0c1a3c42f122388d7fc950bc4b/pillow-13.0.0-cp314-cp314-macosx_11_0_arm64.whl
+DEBUG Sending fresh GET request for: https://files.pythonhosted.org/packages/b5/f4/0bf6f1ac9ba7ee2ffe9914aeb410a1035a0c1a3c42f122388d7fc950bc4b/pillow-13.0.0-cp314-cp314-macosx_11_0_arm64.whl
+Downloading pillow (4.6MiB)
+ Downloaded pillow
+DEBUG No cache entry for: https://files.pythonhosted.org/packages/6f/dd/b08f1c88bd171d113220502036ed36c0ecdbc4a137aa15893fe2d5363403/fonttools-4.69.1-cp314-cp314-macosx_10_15_universal2.whl
+DEBUG Sending fresh GET request for: https://files.pythonhosted.org/packages/6f/dd/b08f1c88bd171d113220502036ed36c0ecdbc4a137aa15893fe2d5363403/fonttools-4.69.1-cp314-cp314-macosx_10_15_universal2.whl
+Downloading fonttools (3.6MiB)
+ Downloaded fonttools
+ Downloaded pandas
+ Downloaded babel
+ Downloaded jupyterlab
+Prepared 6 packages in 2m 57s
+Installed 105 packages in 498ms
+ + anyio==4.16.0
+ + appnope==1.0.0
+ + argon2-cffi==25.1.0
+ + argon2-cffi-bindings==26.2.0
+ + arrow==1.4.0
+ + asttokens==3.0.2
+ + async-lru==2.4.0
+ + attrs==26.1.0
+ + babel==2.19.0
+ + beautifulsoup4==4.15.0
+ + bleach==6.4.0
+ + certifi==2026.11.20
+ + cffi==2.1.1
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + comm==0.2.3
+ + contourpy==1.4.0
+ + cycler==0.12.1
+ + debugpy==1.8.22
+ + defusedxml==0.7.1
+ + entrypoints==0.4.2
+ + executing==2.3.0
+ + fastjsonschema==2.22.3
+ + fonttools==4.69.1
+ + fqdn==1.6.0
+ + h11==0.16.0
+ + httpcore==1.0.9
+ + httpx==0.29.0
+ + idna==3.20
+ + ipykernel==7.4.0
+ + ipython==9.19.1
+ + ipython-pygments-lexers==1.2.0
+ + isoduration==20.11.0
+ + jedi==0.20.1
+ + jinja2==3.1.6
+ + json5==0.17.3
+ + jsonpointer==3.12
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + jupyter-builder==1.3.1
+ + jupyter-client==8.10.0
+ + jupyter-core==5.9.1
+ + jupyter-events==0.12.1
+ + jupyter-lsp==2.3.1
+ + jupyter-server==2.21.1
+ + jupyter-server-terminals==0.5.4
+ + jupyterlab==4.6.6
+ + jupyterlab-pygments==0.3.0
+ + jupyterlab-server==2.28.1
+ + kiwisolver==1.5.1
+ + lark==1.3.1
+ + markupsafe==3.0.4
+ + matplotlib==3.11.2
+ + matplotlib-inline==0.2.2
+ + mistune==3.4.0
+ + nbclient==0.11.0
+ + nbconvert==7.17.2
+ + nbformat==5.11.1
+ + nest-asyncio2==1.7.4
+ + notebook-shim==0.2.4
+ + numpy==2.5.5
+ + packaging==26.4
+ + pandas==3.1.2
+ + pandocfilters==1.5.1
+ + papermill==2.7.0
+ + parso==0.8.7
+ + pexpect==4.9.0
+ + pillow==13.0.0
+ + platformdirs==4.14.9
+ + prometheus-client==0.26.0
+ + prompt-toolkit==3.0.53
+ + psutil==7.2.2
+ + ptyprocess==0.7.0
+ + pure-eval==0.2.4
+ + pycparser==3.12
+ + pygments==2.21.0
+ + pyparsing==3.3.3
+ + python-dateutil==4.0.0
+ + python-json-logger==4.2.0
+ + pyyaml==6.0.4
+ + pyzmq==27.3.0
+ + referencing==0.37.0
+ + requests==2.34.2
+ + rfc3339-validator==0.1.4
+ + rfc3986-validator==0.1.1
+ + rfc3987-syntax==1.1.0
+ + rpds-py==2026.9.1
+ + send2trash==2.2.0
+ + six==1.17.0
+ + soupsieve==4.1.4
+ + stack-data==0.6.3
+ + tenacity==9.2.1
+ + terminado==0.18.1
+ + tinycss2==1.5.1
+ + tornado==6.6.2
+ + tqdm==4.70.1
+ + traitlets==5.16.1
+ + typing-extensions==4.16.0
+ + tzdata==2026.6
+ + uri-template==1.3.0
+ + urllib3==2.8.0
+ + wcwidth==0.9.5
+ + webcolors==25.10.0
+ + webencodings==0.6.1
+ + websocket-client==1.9.2
+EXIT=0
+FREEZE_DONE

@@ -1,0 +1,68 @@
+INFO:     Started server process [85910]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:59808 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59809 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59810 - "WebSocket /ws" [accepted]
+INFO:     connection open
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/starlette/websockets.py", line 92, in send
+    await self._send(message)
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 39, in sender
+    await send(message)
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/uvicorn/protocols/websockets/websockets_sansio_impl.py", line 443, in send
+    raise ClientDisconnected()
+uvicorn.protocols.utils.ClientDisconnected
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/uvicorn/protocols/websockets/websockets_sansio_impl.py", line 416, in run_asgi
+    result = await self.app(self.scope, self.receive, self.send)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/fastapi/applications.py", line 1224, in __call__
+    await super().__call__(scope, receive, send)
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/starlette/middleware/errors.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/fastapi/telemetry/_asgi.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/starlette/routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 2930, in app
+    await route.handle(scope, receive, send)
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/starlette/routing.py", line 363, in handle
+    await self.app(scope, receive, send)
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 202, in app
+    await wrap_app_handling_exceptions(app, session)(scope, receive, send)
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 199, in app
+    await func(session)
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/fastapi/routing.py", line 867, in app
+    await dependant.call(**solved_result.values)
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/app.py", line 107, in relay
+    await browser.close()
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/starlette/websockets.py", line 187, in close
+    await self.send({"type": "websocket.close", "code": code, "reason": reason or ""})
+  File "~/starfield/labs-tutorials-v2/voice-agent-gemini-live-fastapi/project/.venv/lib/python3.14/site-packages/starlette/websockets.py", line 95, in send
+    raise WebSocketDisconnect(code=1006)
+starlette.websockets.WebSocketDisconnect

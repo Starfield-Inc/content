@@ -1,0 +1,60 @@
+[I 2026-12-03 18:23:30.694 ServerApp] jupyter_lsp | extension was successfully linked.
+[I 2026-12-03 18:23:30.696 ServerApp] jupyter_server_terminals | extension was successfully linked.
+[I 2026-12-03 18:23:30.698 ServerApp] jupyterlab | extension was successfully linked.
+[I 2026-12-03 18:23:30.720 ServerApp] notebook_shim | extension was successfully linked.
+[I 2026-12-03 18:23:30.740 ServerApp] notebook_shim | extension was successfully loaded.
+[I 2026-12-03 18:23:30.741 ServerApp] jupyter_lsp | extension was successfully loaded.
+[I 2026-12-03 18:23:30.741 ServerApp] jupyter_server_terminals | extension was successfully loaded.
+[I 2026-12-03 18:23:30.743 LabApp] JupyterLab extension loaded from ~/starfield/labs-tutorials-v2/jupyter-notebook-setup/project/.venv/lib/python3.14/site-packages/jupyterlab
+[I 2026-12-03 18:23:30.743 LabApp] JupyterLab application directory is ~/starfield/labs-tutorials-v2/jupyter-notebook-setup/project/.venv/share/jupyter/lab
+[I 2026-12-03 18:23:30.743 LabApp] Extension Manager is 'pypi'.
+[I 2026-12-03 18:23:30.770 ServerApp] jupyterlab | extension was successfully loaded.
+[I 2026-12-03 18:23:30.771 ServerApp] Serving notebooks from local directory: ~/starfield/labs-tutorials-v2/jupyter-notebook-setup/evidence
+[I 2026-12-03 18:23:30.771 ServerApp] Jupyter Server 2.21.1 is running at:
+[I 2026-12-03 18:23:30.771 ServerApp] http://127.0.0.1:8889/lab?token=REDACTED
+[I 2026-12-03 18:23:30.771 ServerApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[C 2026-12-03 18:23:30.773 ServerApp] 
+    
+    To access the server, open this file in a browser:
+        file:~/Library/Jupyter/runtime/jpserver-21593-open.html
+    Or copy and paste one of these URLs:
+        http://127.0.0.1:8889/lab?token=REDACTED
+[I 2026-12-03 18:23:30.900 ServerApp] Skipped non-installed server(s): basedpyright, bash-language-server, dockerfile-language-server-nodejs, javascript-typescript-langserver, jedi-language-server, julia-language-server, pyrefly, pyright, python-language-server, python-lsp-server, r-languageserver, sql-language-server, texlab, typescript-language-server, unified-language-server, vscode-css-languageserver-bin, vscode-html-languageserver-bin, vscode-json-languageserver-bin, yaml-language-server
+[W 2026-12-03 18:23:41.104 ServerApp] 404 GET /api/contents/sales_chart.ipynb?content=0&hash=0&1796311421268 (35d15e529b1a43d7b1c82f1a1e9beb82@127.0.0.1) 0.79ms referer=http://127.0.0.1:8889/lab/tree/sales_chart.executed.ipynb
+[W 2026-12-03 18:23:41.104 ServerApp] 404 GET /api/contents/sales_chart.ipynb?content=0&hash=0&1796311421268 (127.0.0.1): No such file or directory: sales_chart.ipynb
+[W 2026-12-03 18:23:41.107 ServerApp] 404 GET /api/contents/sales_chart.ipynb?content=0&hash=0&1796311421268 (35d15e529b1a43d7b1c82f1a1e9beb82@127.0.0.1) 0.72ms referer=http://127.0.0.1:8889/lab/tree/sales_chart.executed.ipynb
+[W 2026-12-03 18:23:41.108 ServerApp] 404 GET /api/contents/sales_chart.ipynb?content=0&hash=0&1796311421268 (127.0.0.1): No such file or directory: sales_chart.ipynb
+[I 2026-12-03 18:23:41.248 LabApp] Build is up to date
+[W 2026-12-03 18:23:41.451 ServerApp] Notebook sales_chart.executed.ipynb is not trusted
+[I 2026-12-03 18:23:41.718 ServerApp] Kernel started: d4c2bb38-44d1-4788-acdc-65c520975c8a
+[E 2026-12-03 18:23:41.858 ServerApp] Uncaught exception GET /api/kernels/d4c2bb38-44d1-4788-acdc-65c520975c8a/channels?session_id=2c84a207-c7b6-4ba1-ab36-912c5f96dc24 (127.0.0.1)
+    HTTPServerRequest(protocol='http', host='127.0.0.1:8889', method='GET', uri='/api/kernels/d4c2bb38-44d1-4788-acdc-65c520975c8a/channels?session_id=2c84a207-c7b6-4ba1-ab36-912c5f96dc24', version='HTTP/1.1', remote_ip='127.0.0.1')
+    Traceback (most recent call last):
+      File "~/starfield/labs-tutorials-v2/jupyter-notebook-setup/project/.venv/lib/python3.14/site-packages/tornado/web.py", line 2004, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "~/starfield/labs-tutorials-v2/jupyter-notebook-setup/project/.venv/lib/python3.14/site-packages/jupyter_server/services/kernels/websocket.py", line 66, in get
+        await super().get(kernel_id=kernel_id)
+      File "~/starfield/labs-tutorials-v2/jupyter-notebook-setup/project/.venv/lib/python3.14/site-packages/tornado/websocket.py", line 281, in get
+        await self.ws_connection.accept_connection(self)
+      File "~/starfield/labs-tutorials-v2/jupyter-notebook-setup/project/.venv/lib/python3.14/site-packages/tornado/websocket.py", line 917, in accept_connection
+        await self._accept_connection(handler)
+      File "~/starfield/labs-tutorials-v2/jupyter-notebook-setup/project/.venv/lib/python3.14/site-packages/tornado/websocket.py", line 957, in _accept_connection
+        self.selected_subprotocol = handler.select_subprotocol(subprotocols)
+                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+      File "~/starfield/labs-tutorials-v2/jupyter-notebook-setup/project/.venv/lib/python3.14/site-packages/jupyter_server/services/kernels/websocket.py", line 88, in select_subprotocol
+        preferred_protocol = self.connection.kernel_ws_protocol
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    AttributeError: 'NoneType' object has no attribute 'kernel_ws_protocol'
+[E 2026-12-03 18:23:41.870 ServerApp] {
+      "Host": "127.0.0.1:8889",
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+    }
+[E 2026-12-03 18:23:41.870 ServerApp] 500 GET /api/kernels/d4c2bb38-44d1-4788-acdc-65c520975c8a/channels?session_id=2c84a207-c7b6-4ba1-ab36-912c5f96dc24 (35d15e529b1a43d7b1c82f1a1e9beb82@127.0.0.1) 145.26ms referer=None
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[W 2026-12-03 18:23:48.137 ServerApp] Notebook sales_chart.executed.ipynb is not trusted
+[I 2026-12-03 18:23:48.248 LabApp] Build is up to date
+[I 2026-12-03 18:23:48.543 ServerApp] Adapting from protocol version 5.3 (kernel d4c2bb38-44d1-4788-acdc-65c520975c8a) to 5.4 (client).
+[I 2026-12-03 18:23:48.544 ServerApp] Connecting to kernel d4c2bb38-44d1-4788-acdc-65c520975c8a.
+[W 2026-12-03 18:23:48.545 ServerApp] The websocket_ping_timeout (90000) cannot be longer than the websocket_ping_interval (30000).
+    Setting websocket_ping_timeout=30000

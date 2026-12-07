@@ -1,0 +1,87 @@
+Search for Drive files using a structured query (syntax: `query_term operator values`). Only terms in this list are supported.
+Combine clauses with `and`, `or`, `not`, and parentheses. String values must be single-quoted; escape embedded quotes as `\'`.
+Context window token management can be tuned via `snippetVerbosity` (default is `SnippetVerbosity.DETAILED`) or if only metadata is needed, use `excludeContentSnippets`.
+To display a folder hierarchy, directory tree structure, or recursive directory and file counts, prefer `get_folder_tree` (when available) over emulating tree traversal with `search_files`; use `search_files` first only if you need to look up a named folder's ID.
+
+Use `title contains` instead of `title =` when searching by file or folder name, unless the user explicitly asks for an exact full-title match. Do NOT include document type terms (e.g., 'presentation', 'slides', 'deck', 'document', 'doc', 'spreadsheet', 'sheet', 'pdf', 'folder', 'project') inside `title` or `fullText` clauses. Separate title keywords from file type terms and map them to `mimeType` clauses in the query.
+
+Where a folder ID is expected (`parentId`, `ancestors`), `'root'` means the user's "My Drive".
+
+Query terms & operators:
+
+ - `title` (ops: contains, =, !=) — file title
+ - `fullText` (ops: contains) — title or body text
+ - `mimeType` (ops: contains, =, !=) — MIME type
+ - `modifiedTime`, `viewedByMeTime`, `createdTime` (ops: `<=`, `<`, `=`, `!=`, `>`, `>=`). Use RFC 3339 UTC, e.g., `2012-06-04T12:00:00-08:00`. Date types not comparable.
+ - `parentId` (ops: `=`, `!=`). Direct children only.
+ - `ancestors` (use `'<folderId>' in ancestors`). Files anywhere under the folder, including nested subfolders. Recently moved files may take a short time to appear.
+ - `owner` (ops: `=`, `!=`). Use `'me'` for the requesting user.
+ - `readers`, `writers` (use `'me' in readers` or `'user@example.com' in writers`). 
+ - `creator` (ops: `=`, `!=`). `'me'` or an email — who created the file.
+ - `sharedFrom` (ops: `=`, `!=`). An email — who shared the file with the user.
+ - `sharedTo` (ops: `=`, `!=`). An email — who the user shared the file with.
+ - `visibility` (ops: `=`, `!=`): `'anyoneWithLink'`, `'anyoneCanFind'`, `'anyone'`, `'domainWithLink'`, `'domainCanFind'`, `'domain'`, `'limited'` (not shared via link, domain or publicly), `'external'` (shared with people outside the user's organization).
+ - `sharedWithMe`, `starred` (ops: `=`, `!=`). `true` or `false`.
+ - `folderProperties` (use `'value' in folderProperties`): `'syncedComputer'` (synced computer), `'syncFolder'` (synced folder).
+ - `followUp` (ops: `=`, `!=`): `'assignedcomments'` (aliases `'todos'`, `'actionitems'`), `'suggestions'`, `'any'` — files with open follow-ups for the user.
+ - `trashed` (ops: `=`, `!=`). `true` or `false` (default `false`).
+
+Other operators: `and`, `or`, `not`, `in`.
+
+Examples:
+
+ - `title contains 'hello' and title contains 'goodbye'`
+ - `modifiedTime > '2024-01-01T00:00:00Z' and (mimeType contains 'image/' or mimeType contains 'video/')`
+ - `mimeType = 'application/vnd.google-apps.project'` (for Drive projects)
+ - `parentId = '1234567'` (direct children of a folder)
+ - `'1234567' in ancestors and mimeType = 'application/pdf'` (PDFs anywhere under a folder)
+ - `fullText contains 'hello'`
+ - `owner = 'test@example.org'`
+ - `sharedWithMe = true`
+ - `starred = true`
+ - `owner = 'me'` (for files owned by the user)
+ - `'colleague@example.org' in writers and sharedFrom = 'colleague@example.org'`
+ - `owner = 'me' and visibility = 'anyone'` (user's files shared publicly or by link)
+ - `'syncedComputer' in folderProperties`
+
+Use `nextPageToken` to paginate. Duplicate results can occur across page boundaries. An empty response means no more results.
+
+Usage:
+  gwscli drive search_files [flags]
+
+Flags:
+      --includeExternalityState   Optional. When true, also returns 'externality_state' for each file. Defaults to 'false'.
+      --includeRichMetadata       Optional. When true, also returns 'owner_name', 'last_modifying_user_name', 'last_modifying_user_email', 'visibility', and 'last_commented_time'. Defaults to 'false'.
+      --orderBy string            Optional. The sort order for the search results. Specifies a single sort clause with syntax '<field> [asc|desc]'. Supported fields: - 'modifiedTime' (defaults to 'desc') - 'viewedByMeTime' (defaults to 'desc') Examples: 'modifiedTime desc', 'viewedByMeTime'. If omitted or empty, results are ordered by relevance descending. Unsupported fields or invalid directions return an error.
+      --pageSize int              The maximum number of files to return in each page.
+      --pageToken string          The page token to use for pagination.
+      --query string              The search query.
+      --snippetVerbosity string   Optional. Set to specify how verbose the snippets should be. Defaults to 'DETAILED' if not set. Must not be set if 'excludeContentSnippets' is 'true'.
+      --excludeContentSnippets    If 'true', the content snippet will be excluded from the response. Must not be set to 'true' if 'snippetVerbosity' is specified.
+      --schema                    Print the output schema and structure, then exit.
+      --show-scopes               Show the OAuth scopes required for this command in the help output.
+
+Global Flags:
+  -h, --help                 Print help message
+      --oauth_token string   OAuth token to authenticate requests directly
+
+Output Format:
+  Format: JSON
+  Run with --schema to view full response structure and field definitions.
+
+OAuth Scopes:
+  All Supported Scopes:
+    - https://www.googleapis.com/auth/drive
+    - https://www.googleapis.com/auth/drive.appdata
+    - https://www.googleapis.com/auth/drive.file
+    - https://www.googleapis.com/auth/drive.meet.readonly
+    - https://www.googleapis.com/auth/drive.metadata
+    - https://www.googleapis.com/auth/drive.metadata.readonly
+    - https://www.googleapis.com/auth/drive.photos.readonly
+    - https://www.googleapis.com/auth/drive.readonly
+
+  Recommended Minimal Scopes:
+    - https://www.googleapis.com/auth/drive.file
+    - https://www.googleapis.com/auth/drive.metadata.readonly
+    - https://www.googleapis.com/auth/drive.readonly
+exit=0

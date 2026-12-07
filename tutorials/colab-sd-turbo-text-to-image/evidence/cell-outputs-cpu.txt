@@ -1,0 +1,9 @@
+--- code cell 1, execution_count=1
+Note: you may need to restart the kernel to use updated packages.
+--- code cell 2, execution_count=2
+device=cpu dtype=torch.float32
+model loaded in 3.4 s
+--- code cell 3, execution_count=3
+--- code cell 4, execution_count=4
+saved outputs/lighthouse.png in 8.1 s on cpu
+[rich output: image/jpeg,image/png,text/plain]

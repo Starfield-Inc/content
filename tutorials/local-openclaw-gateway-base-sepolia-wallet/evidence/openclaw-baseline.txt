@@ -1,0 +1,52 @@
+## openclaw setup --baseline
+[state/agent-db] agent database clean-close receipt: written; agent=main
+Wrote ~/.openclaw/openclaw.json
+Workspace OK: ~/.openclaw/workspace (starter files are created by the first conversation)
+Sessions OK: ~/.openclaw/agents/main/sessions
+
+Setup complete: config, workspace, and session directories are ready.
+Next guided path: openclaw onboard.
+Next targeted changes: openclaw configure for models, channels, Gateway, plugins, skills, and health checks.
+Add a chat channel later: openclaw channels add.
+exit=0
+## openclaw gateway --help
+
+OpenClaw 2026.12.1 (6a27c35) — All your chats, one OpenClaw.
+
+Usage: openclaw gateway [options] [command]
+
+Run, inspect, and query the WebSocket Gateway
+
+Options:
+  --allow-unconfigured      Allow gateway start without enforcing
+                            gateway.mode=local in config (does not repair
+                            config) (default: false)
+  --ambient-channels        Allow the gateway to auto-configure channels from
+                            ambient environment variables (default: false)
+  --auth <mode>             Gateway auth mode
+                            ("none"|"token"|"password"|"trusted-proxy")
+  --bind <mode>             Bind mode
+                            ("loopback"|"lan"|"tailnet"|"auto"|"custom").
+                            Defaults to config gateway.bind (or loopback).
+  --claude-cli-logs         Deprecated alias for --cli-backend-logs (default:
+                            false)
+  --cli-backend-logs        Only show CLI backend logs in the console (includes
+                            stdout/stderr) (default: false)
+  --compact                 Alias for "--ws-log compact" (default: false)
+  --dev                     Create a dev config + workspace if missing (no
+                            BOOTSTRAP.md) (default: false)
+  --dev-ambient-channels    Deprecated alias for --ambient-channels (default:
+                            false)
+  --force                   Kill any existing listener on the target port before
+                            starting (default: false)
+  -h, --help                Display help for command
+  --password <password>     Password for auth mode=password
+  --password-file <path>    Read gateway password from file
+  --port <port>             Port for the gateway WebSocket
+  --raw-stream              Log raw model stream events to jsonl (default:
+                            false)
+  --raw-stream-path <path>  Raw stream jsonl path
+  --reset                   Reset dev config + credentials + sessions +
+                            workspace (requires --dev) (default: false)
+  --tailscale <mode>        Tailscale exposure mode ("off"|"serve"|"funnel")
+  --token <token>           Shared token required in connect.params.auth.token

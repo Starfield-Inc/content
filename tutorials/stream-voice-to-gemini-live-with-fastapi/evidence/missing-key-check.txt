@@ -1,0 +1,2 @@
+    raise RuntimeError("GEMINI_API_KEY is not set. Put it in .env and start with --env-file.")
+RuntimeError: GEMINI_API_KEY is not set. Put it in .env and start with --env-file.

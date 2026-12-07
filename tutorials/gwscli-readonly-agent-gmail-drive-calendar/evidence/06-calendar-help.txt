@@ -1,0 +1,22 @@
+Schedule meetings, check availability, and manage events
+
+Usage:
+  gwscli calendar [command]
+
+Available Commands:
+  create_event     Creates an event on the given calendar.
+  delete_event     Deletes an event on the given calendar.
+  get_event        Returns a single event on the given calendar.
+  list_calendars   Returns the calendars this user owns or has subscribed to. These are the calendars that show up in the calendar list if the user opens Google Calendar. This tool returns a subset of all accessible calendars; other calendars shared with the user can be accessed directly by their `calendarId` (email identifier) without subscribing to them first. Use this tool to resolve calendar identifying data (for example, 'my family calendar') into its corresponding `calendarId` (email identifier).
+  list_events      Returns events on the given calendar matching all specified constraints. Time constraints should not be specified unless requested by the user. For open-ended keyword or topic-based searches on the primary calendar, the search_events tool must be used instead.
+  respond_to_event Responds to an event on a calendar.
+  search_events    Searches events on the user's primary calendar using semantic search. Requires a non-empty `query` string (max 10240 UTF-8 bytes). To list or filter events by time range without a search query, use `list_events` instead.
+  suggest_time     Suggests time periods across one or more calendars.
+  update_event     Updates an event on the given calendar.
+
+Global Flags:
+  -h, --help                 Print help message
+      --oauth_token string   OAuth token to authenticate requests directly
+
+Use "gwscli calendar [command] --help" for more information about a command.
+exit=0

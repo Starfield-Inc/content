@@ -1,0 +1,315 @@
+## which openclaw
+/opt/homebrew/bin/openclaw
+## node
+v24.23.0
+## npm global root
+/opt/homebrew/lib/node_modules
+## openclaw --version
+OpenClaw 2026.12.1 (6a27c35)
+## openclaw --help
+
+OpenClaw 2026.12.1 (6a27c35) — All your chats, one OpenClaw.
+
+Usage: openclaw [options] [command]
+
+Options:
+  --container <name>   Run the CLI inside a running Podman/Docker container
+                       named <name> (default: env OPENCLAW_CONTAINER)
+  --dev                Dev profile: isolate state under ~/.openclaw-dev, default
+                       gateway port 19001, and shift derived ports
+                       (browser/canvas)
+  -h, --help           Display help for command
+  --log-level <level>  Global log level override for file + console
+                       (silent|fatal|error|warn|info|debug|trace)
+  --no-color           Disable ANSI colors
+  --profile <name>     Use a named profile (isolates
+                       OPENCLAW_STATE_DIR/OPENCLAW_CONFIG_PATH under
+                       ~/.openclaw-<name>)
+  -V, --version        output the version number
+
+Commands:
+  Hint: commands suffixed with * have subcommands. Run <command> --help for details.
+  acp *                Run an ACP bridge backed by the Gateway
+  agent *              Run an agent turn via the Gateway (use --local for
+                       embedded)
+  agents *             Manage isolated agents (workspaces + auth + routing)
+  approvals *          Manage approval policy and pending requests
+  attach               Attach Claude Code to a gateway session with scoped MCP
+                       tools
+  audit                Inspect activity records and exact-run identity context
+  automations *        Manage automations (alias for cron)
+  backup *             Create, verify, and restore backup archives and SQLite
+                       snapshots
+  browser *            Manage OpenClaw's dedicated browser (Chrome/Chromium)
+  capability *         Run provider capability commands (fallback alias: infer)
+  channels *           Manage connected chat channels and accounts
+  chat                 Open a local terminal UI (alias for tui --local)
+  clawbot *            Legacy clawbot command aliases
+  completion           Generate shell completion script
+  config *             Non-interactive config helpers
+                       (get/set/patch/unset/file/schema/validate). Run without
+                       subcommand for guided setup.
+  configure            Interactive configuration for credentials, channels,
+                       gateway, and agent defaults
+  connect              Connect this machine to an OpenClaw Gateway as a node
+  cron *               Manage automations (via Gateway)
+  daemon *             Manage the Gateway service (launchd/systemd/schtasks)
+  dashboard            Open the Control UI with your current token
+  database *           Inspect database compatibility, manage ownership, and
+                       port database stores
+  devices *            Device pairing and auth tokens (for mobile app setup
+                       codes, use `openclaw qr` instead)
+  directory *          Lookup contact and group IDs (self, peers, groups) for
+                       supported chat channels
+  dns *                DNS helpers for wide-area discovery (Tailscale + CoreDNS)
+  docs                 Search the live OpenClaw docs
+  doctor               Health checks + quick fixes for the gateway and channels
+  exec-approvals *     Manage exec approvals (alias for approvals)
+  exec-policy *        Show or synchronize requested exec policy with host
+                       approvals
+  file-transfer *      Review file-transfer standing approvals
+  gateway *            Run, inspect, and query the WebSocket Gateway
+  health               Fetch health from the running gateway
+  help                 Display help for command
+  hooks *              Manage internal agent hooks
+  id *                 OpenClaw ID remote access of this machine's Gateway
+  infer *              Run provider-backed inference commands through a stable
+                       CLI surface
+  logs                 Tail gateway file logs via RPC
+  mcp *                Manage OpenClaw mcp.servers config and channel bridge
+  memory *             Search, inspect, and reindex memory files
+  message *            Send, read, and manage messages and channel actions
+  migrate *            Import state from another agent system
+  models *             Model discovery, scanning, and configuration
+  node *               Run and manage the headless node host service
+  nodes *              Manage gateway-owned nodes (pairing, status, invoke, and
+                       media)
+  onboard *            Guided setup for auth, models, Gateway, workspace,
+                       channels, and skills
+  pair                 Approve a browser showing a pairing code
+  pairing *            Secure DM pairing (approve inbound requests)
+  plugins *            Manage OpenClaw plugins and extensions
+  promos *             Discover and claim promotional model offers from ClawHub
+  proxy *              Run the OpenClaw debug proxy and inspect captured traffic
+  qr                   Generate a mobile pairing QR code and setup code
+  reset                Reset local config/state (keeps the CLI installed)
+  resume               Resume a recent Gateway session in the TUI
+  sandbox *            Manage sandbox containers (Docker-based agent isolation)
+  secrets *            Secrets runtime controls
+  security *           Audit local config and state for common security
+                       foot-guns
+  sessions *           List stored conversation sessions
+  setup                Chat with OpenClaw; onboard when setup is incomplete
+  skills *             List and inspect available skills
+  status               Show channel health and recent session recipients
+  storage *            List, initialize, and test configured storage locations
+  system *             System tools (events, heartbeat, presence)
+  telemetry *          Inspect and manage anonymous usage telemetry
+  templates *          Author and add OpenClaw Templates
+  terminal             Open a local terminal UI (alias for tui --local)
+  tools *              Inspect and manage learned tool usage
+  transcripts *        Inspect stored transcripts
+  triage               Collect sanitized diagnostics and open a local coding
+                       agent for repair
+  tui                  Open a terminal UI connected to the Gateway
+  uninstall            Uninstall the gateway service + local data
+  update *             Update OpenClaw and inspect update channel status
+  users *              Manage durable user profiles and email aliases
+  webhooks *           Webhook helpers and integrations
+  worker               Run the restricted cloud worker runtime
+  worktrees *          Create, inspect, restore, and clean up managed worktrees
+
+Examples:
+  openclaw onboard
+    Run guided setup for a local Gateway, workspace, auth, and channels.
+  openclaw setup --baseline
+    Create the baseline config, workspace, and session folders.
+  openclaw configure
+    Change models, Gateway, channels, plugins, skills, and health checks.
+  openclaw status
+    Check Gateway, channel, model, and recent-session status.
+  openclaw doctor --fix
+    Repair common config, service, plugin, and channel problems.
+  openclaw channels add
+    Add or update a chat channel account with guided prompts.
+  openclaw channels status
+    See connected messaging accounts and login state.
+  openclaw --dev gateway
+    Run a dev Gateway (isolated state/config) on ws://127.0.0.1:19001.
+  openclaw gateway run --force
+    Start the Gateway and replace anything bound to its port.
+  openclaw models status
+    Show model/provider auth health before running agents.
+  openclaw plugins list
+    Inspect enabled, disabled, and installed plugins.
+  openclaw agent --to +15555550123 --message "Run summary" --deliver
+    Run one agent turn through the Gateway and optionally deliver the reply.
+  openclaw message send --channel telegram --target @mychat --message "Hi"
+    Send via your Telegram bot.
+
+Docs: https://docs.openclaw.ai/cli
+Support: https://community.openclaw.ai/
+
+## openclaw onboard --help
+
+OpenClaw 2026.12.1 (6a27c35) — All your chats, one OpenClaw.
+
+Usage: openclaw onboard [options] [command]
+
+Guided setup for auth, models, Gateway, workspace, channels, and skills
+
+Options:
+  --abliteration-api-key <key>             Abliteration API key
+  --accept-risk                            Acknowledge that agents are powerful and full system access is risky (required for --non-interactive) (default: false)
+  --agent-name <name>                      Name for the first agent (or team coordinator)
+  --ai-gateway-api-key <key>               Vercel AI Gateway API key
+  --alibaba-model-studio-api-key <key>     Alibaba Model Studio API key
+  --anthropic-api-key <key>                Anthropic API key
+  --arceeai-api-key <key>                  Arcee AI API key
+  --auth-choice <choice>                   Auth: custom-api-key|setup-token|token|apiKey|skip|abliteration-api-key|alibaba-model-studio-api-key|anthropic-cli|apple-fm|arceeai-api-key|baseten-api-key|bifrost-api-key|byteplus-api-key|cerebras-api-key|chutes|chutes-api-key|clawrouter-api-key|cloudflare-ai-gateway-api-key|zai-cn|openai|qwen-api-key-cn|qwen-api-key|zai-coding-cn|zai-coding-global|cohere-api-key|comfy-cloud-api-key|copilot-proxy|deepinfra-api-key|deepseek-api-key|fal-api-key|featherless-api-key|fireworks-api-key|gemini-api-key|github-copilot|github-copilot-enterprise|zai-global|gmi-api-key|google-vertex-api-key|groq-api-key|huggingface-api-key|kie-api-key|kilocode-api-key|kimi-code-api-key|liquid-ai-api-key|litellm-api-key|lmstudio|longcat-api-key|meta-api-key|microsoft-foundry-apikey|microsoft-foundry-entra|minimax-cn-api|minimax-global-api|minimax-cn-oauth|minimax-global-oauth|mistral-api-key|moonshot-api-key|moonshot-api-key-cn|novita-api-key|nvidia-api-key|ollama|ollama-cloud|omlx|openai-api-key|opencode-go-console|opencode-go|opencode-zen|arceeai-openrouter|openrouter-api-key|openrouter-oauth|particle-api-key|pixverse-api-key|qianfan-api-key|qwen-token-plan-cn|qwen-token-plan|radius|radius-api-key|requesty-api-key|runway-api-key|sglang|openai-token-sharing|google-ai-ultra|qwen-standard-api-key-cn|qwen-standard-api-key|stepfun-standard-api-key-cn|stepfun-standard-api-key-intl|stepfun-plan-api-key-cn|stepfun-plan-api-key-intl|synthetic-api-key|telnyx-api-key|tokenhub-api-key|tokenplan-api-key|together-api-key|venice-api-key|ai-gateway-api-key|vllm|volcengine-api-key|vydra-api-key|xai-api-key|xai-oauth|xiaomi-api-key|xiaomi-token-plan-cn|xiaomi-token-plan-ams|xiaomi-token-plan-sgp|zai-api-key
+  --baseten-api-key <key>                  Baseten API key
+  --bifrost-api-key <key>                  Bifrost virtual key
+  --byteplus-api-key <key>                 BytePlus API key
+  --cerebras-api-key <key>                 Cerebras API key
+  --chutes-api-key <key>                   Chutes API key
+  --classic                                Use the classic multi-step setup wizard (default: false)
+  --clawrouter-api-key <key>               ClawRouter proxy key
+  --cloudflare-ai-gateway-account-id <id>  Cloudflare Account ID
+  --cloudflare-ai-gateway-api-key <key>    Cloudflare AI Gateway API key
+  --cloudflare-ai-gateway-gateway-id <id>  Cloudflare AI Gateway ID
+  --cohere-api-key <key>                   Cohere API key
+  --comfy-api-key <key>                    Comfy Cloud API key
+  --custom-api-key <key>                   Custom provider API key (optional)
+  --custom-base-url <url>                  Custom provider base URL
+  --custom-compatibility <mode>            Custom provider API compatibility: openai|openai-responses|anthropic (default: openai)
+  --custom-image-input                     Mark the custom provider model as image-capable
+  --custom-model-id <id>                   Custom provider model ID (omit to discover OpenAI-compatible endpoint models)
+  --custom-no-auth                         Use no auth for a custom OpenAI Chat Completions endpoint (sends no Authorization header)
+  --custom-provider-id <id>                Custom provider ID (optional; auto-derived by default)
+  --custom-text-input                      Mark the custom provider model as text-only
+  --daemon-runtime <runtime>               Daemon runtime: node|bun|standalone (default: node)
+  --deepinfra-api-key <key>                DeepInfra API key
+  --deepseek-api-key <key>                 DeepSeek API key
+  --fal-api-key <key>                      fal API key
+  --featherless-api-key <key>              Featherless AI API key
+  --fireworks-api-key <key>                Fireworks API key
+  --flow <flow>                            Onboard flow: quickstart|advanced|manual|import
+  --gateway-auth <mode>                    Gateway auth: token|password
+  --gateway-bind <mode>                    Gateway bind: loopback|tailnet|lan|auto|custom
+  --gateway-password <password>            Gateway password (password auth)
+  --gateway-port <port>                    Gateway port
+  --gateway-token <token>                  Gateway token (token auth)
+  --gateway-token-ref-env <name>           Gateway token SecretRef env var name (token auth; e.g. OPENCLAW_GATEWAY_TOKEN)
+  --gemini-api-key <key>                   Gemini API key
+  --github-copilot-token <token>           GitHub Copilot OAuth token
+  --gmi-api-key <key>                      GMI Cloud API key
+  --groq-api-key <key>                     Groq API key
+  -h, --help                               Display help for command
+  --huggingface-api-key <key>              Hugging Face API key (HF token)
+  --import-from <provider>                 Migration provider to run during onboarding
+  --import-secrets                         Import supported secrets during onboarding migration (default: false)
+  --import-source <path>                   Source agent home for --import-from
+  --install-daemon                         Install gateway service
+  --json                                   Output JSON summary (default: false)
+  --kie-api-key <key>                      Kie AI API key
+  --kilocode-api-key <key>                 Kilo Gateway API key
+  --kimi-code-api-key <key>                Kimi Code API key (subscription)
+  --liquid-ai-api-key <key>                Liquid AI API key
+  --litellm-api-key <key>                  LiteLLM API key
+  --lmstudio-api-key <key>                 LM Studio API key
+  --longcat-api-key <key>                  LongCat API key
+  --meta-api-key <key>                     Meta API key
+  --minimax-api-key <key>                  MiniMax API key
+  --mistral-api-key <key>                  Mistral API key
+  --mode <mode>                            Onboard mode: local|remote
+  --modelstudio-api-key <key>              Qwen Cloud Coding Plan API key (Global/Intl)
+  --modelstudio-api-key-cn <key>           Qwen Cloud Coding Plan API key (China)
+  --modelstudio-standard-api-key <key>     Qwen Cloud standard API key (Global/Intl)
+  --modelstudio-standard-api-key-cn <key>  Qwen Cloud standard API key (China)
+  --modern                                 Open inference-gated OpenClaw (kept for compatibility) (default: false)
+  --moonshot-api-key <key>                 Moonshot API key
+  --no-install-daemon                      Skip gateway service install
+  --node-manager <name>                    Node manager for skills: npm|pnpm|bun
+  --non-interactive                        Run without prompts (default: false)
+  --novita-api-key <key>                   NovitaAI API key
+  --nvidia-api-key <key>                   NVIDIA API key
+  --ollama-cloud-api-key <key>             Ollama Cloud API key
+  --openai-api-key <key>                   OpenAI API Key
+  --opencode-go-api-key <key>              OpenCode API key (Go catalog)
+  --opencode-zen-api-key <key>             OpenCode API key (Zen catalog)
+  --openrouter-api-key <key>               OpenRouter API key
+  --particle-api-key <key>                 Particle API key
+  --pixverse-api-key <key>                 PixVerse API key
+  --qianfan-api-key <key>                  QIANFAN API key
+  --qwen-token-plan-api-key <key>          Qwen Token Plan API key (Global/Intl)
+  --qwen-token-plan-api-key-cn <key>       Qwen Token Plan API key (China)
+  --radius-api-key <key>                   Radius organization API key
+  --remote-password <password>             Remote Gateway password (optional)
+  --remote-token <token>                   Remote Gateway token (optional)
+  --remote-url <url>                       Remote Gateway WebSocket URL
+  --requesty-api-key <key>                 Requesty API key
+  --reset                                  Reset config + credentials + sessions before running onboard (workspace only with --reset-scope full)
+  --reset-scope <scope>                    Reset scope: config|config+creds+sessions|full
+  --runway-api-key <key>                   Runway API key
+  --secret-input-mode <mode>               Credential input mode: plaintext (direct entry) or ref (external reference); supported channel credentials entered directly are saved in the secret store (default: plaintext)
+  --skip-bootstrap                         Skip creating default agent workspace files
+  --skip-channels                          Skip channel setup
+  --skip-daemon                            Skip gateway service install
+  --skip-health                            Skip health check
+  --skip-hooks                             Skip hook setup
+  --skip-search                            Skip search provider setup
+  --skip-skills                            Skip skills setup
+  --skip-ui                                Skip Control UI/TUI prompts
+  --stepfun-api-key <key>                  StepFun API key
+  --suppress-gateway-token-output          Disable the guided Control UI handoff
+  --synthetic-api-key <key>                Synthetic API key
+  --tailscale <mode>                       Tailscale: off|serve|funnel
+  --team                                   Create a coordinator with researcher, writer, and reviewer specialists
+  --telnyx-api-key <key>                   Telnyx API key
+  --together-api-key <key>                 Together AI API key
+  --token <token>                          Token value (non-interactive; used with --auth-choice token)
+  --token-expires-in <duration>            Optional token expiry duration (e.g. 365d, 12h)
+  --token-profile-id <id>                  Auth profile id (non-interactive; default: <provider>:manual)
+  --token-provider <id>                    Token provider id (non-interactive; used with --auth-choice token)
+  --tokenhub-api-key <key>                 Tencent TokenHub API key
+  --tokenplan-api-key <key>                Tencent TokenPlan API key
+  --tui                                    Use the terminal hatch instead of the browser handoff (default: false)
+  --venice-api-key <key>                   Venice API key
+  --volcengine-api-key <key>               Volcano Engine API key
+  --vydra-api-key <key>                    Vydra API key
+  --workspace <dir>                        Workspace proposal for guided setup; persisted by classic/non-interactive setup
+  --xai-api-key <key>                      xAI API key
+  --xiaomi-api-key <key>                   Xiaomi MiMo pay-as-you-go API key
+  --xiaomi-token-plan-api-key <key>        Xiaomi MiMo Token Plan API key
+  --zai-api-key <key>                      Z.AI API key
+
+Commands:
+  recommendations                          Read the app recommendations stored during onboarding
+
+Docs: https://docs.openclaw.ai/cli/onboard
+
+## openclaw gateway status
+Service: LaunchAgent (not loaded)
+File logs: ~/.openclaw/logs/openclaw-2026-12-03.log
+Host desktop: disabled
+
+Config (cli): ~/.openclaw/openclaw.json (missing)
+Config (service): ~/.openclaw/openclaw.json (missing)
+
+Gateway: bind=loopback (127.0.0.1), port=18789 (env/config)
+Check target: ws://127.0.0.1:18789
+Dashboard: http://127.0.0.1:18789/
+Check note: Loopback-only gateway; only local clients can connect.
+
+Runtime: unknown
+Connectivity check: failed
+Check target: ws://127.0.0.1:18789
+  connect ECONNREFUSED 127.0.0.1:18789
+Capability: unknown
+
+Service unit not found.
+Run: openclaw gateway install
+Troubles: run openclaw status
+Troubleshooting: https://docs.openclaw.ai/troubleshooting
+Support: https://community.openclaw.ai/
+exit=0

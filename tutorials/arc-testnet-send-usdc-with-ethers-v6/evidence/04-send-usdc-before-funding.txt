@@ -1,0 +1,10 @@
+$ npm run send-usdc -- 0x6A62Be8e9b75430050CF02E62940AF956c547546 0.5   (before funding, expected to fail)
+
+> arc-testnet-usdc-ethers@1.0.0 send-usdc
+> node send-usdc.js 0x6A62Be8e9b75430050CF02E62940AF956c547546 0.5
+
+From: 0x23b19d64aD57F63451A3476579E73B6AC80885F3
+To: 0x6A62Be8e9b75430050CF02E62940AF956c547546
+Amount: 0.5 USDC (500000 base units, 6 decimals)
+Send failed: execution reverted: "ERC20: transfer amount exceeds balance"
+exit=1

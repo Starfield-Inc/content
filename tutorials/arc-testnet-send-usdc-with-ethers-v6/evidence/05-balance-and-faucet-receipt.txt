@@ -1,0 +1,12 @@
+# Faucet sent 20 USDC to the wallet. Transaction hash shown on the faucet page: 0xdddcbe400b2a9efda7b85fece7208545c2c6be803fa772685d760a63c84736f9
+--- check-balance attempt 1 (14:00:01Z)
+Address: 0x23b19d64aD57F63451A3476579E73B6AC80885F3
+Native balance (18 decimals): 20.0 USDC
+ERC-20 decimals(): 6
+ERC-20 balance: 20.0 USDC
+--- read-receipt of faucet transaction
+Status: success
+Block: 75407345
+Gas used: 73950
+Transfer: 0xD844ba11F64d23a7481E24474D2f184e350B9B3d -> 0x23b19d64aD57F63451A3476579E73B6AC80885F3: 20.0 USDC
+exit=0

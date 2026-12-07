@@ -1,0 +1,15 @@
+== LostRuins/koboldcpp
+tag: v1.125.1 published: 2026-11-22T07:54:20Z
+assets:
+  koboldcpp-linux-x64 666620328
+  koboldcpp-linux-x64-nocuda 110715296
+  koboldcpp-linux-x64-oldpc 500373784
+  koboldcpp-mac-arm64 71239136
+  koboldcpp-nocuda.exe 93204495
+  koboldcpp-oldpc.exe 503702821
+  koboldcpp.exe 659164749
+license: AGPL-3.0 pushed: 2026-12-02T13:12:25Z
+== KoboldAI/KoboldAI-Client
+tag: dummy published: 2024-08-21T20:59:42Z
+assets:
+license: AGPL-3.0 pushed: 2026-10-14T12:49:48Z

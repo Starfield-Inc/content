@@ -1,0 +1,8 @@
+$ npm run make-wallet
+
+> arc-testnet-usdc-ethers@1.0.0 make-wallet
+> node make-wallet.js
+
+Created .env with a new throwaway testnet wallet.
+Address: 0x23b19d64aD57F63451A3476579E73B6AC80885F3
+exit=0

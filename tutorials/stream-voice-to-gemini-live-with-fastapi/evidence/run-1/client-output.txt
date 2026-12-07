@@ -1,0 +1,6 @@
+{"type": "transcript", "role": "user", "text": "What is the capital of France? Please answer in one sentence."}
+{"type": "transcript", "role": "model", "text": "The capital of "}
+{"type": "transcript", "role": "model", "text": "France is"}
+{"type": "transcript", "role": "model", "text": " Paris."}
+{"type": "turn_complete"}
+reply audio bytes: 119042 (2.48 s at 24 kHz)

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voice chat with Gemini Live</title>
+  <style>
+    :root {
+      --bg: #f7f7f5;
+      --card: #ffffff;
+      --text: #1d1d1b;
+      --muted: #6b6b66;
+      --line: #dcdcd6;
+      --accent: #1f5fbf;
+      --user: #eef3fb;
+      --model: #f0f7ee;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #161614;
+        --card: #21211e;
+        --text: #ececE6;
+        --muted: #a2a29b;
+        --line: #3a3a35;
+        --accent: #7aa7f0;
+        --user: #1f2a3c;
+        --model: #1f2c20;
+      }
+    }
+    :root[data-theme="dark"] {
+      --bg: #161614;
+      --card: #21211e;
+      --text: #ececE6;
+      --muted: #a2a29b;
+      --line: #3a3a35;
+      --accent: #7aa7f0;
+      --user: #1f2a3c;
+      --model: #1f2c20;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.5 system-ui, sans-serif;
+    }
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 24px 16px;
+    }
+    h1 { font-size: 22px; margin: 0 0 8px; }
+    #status { color: var(--muted); margin: 0 0 16px; }
+    button {
+      font: inherit;
+      padding: 10px 18px;
+      border-radius: 8px;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #fff;
+      cursor: pointer;
+    }
+    button:disabled { opacity: 0.5; cursor: default; }
+    #transcript {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .line {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 10px 12px;
+      overflow-wrap: anywhere;
+    }
+    .line.user { background: var(--user); }
+    .line.model { background: var(--model); }
+    .who { font-size: 13px; color: var(--muted); display: block; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Voice chat with Gemini Live</h1>
+    <p id="status">Idle. Press Start and allow the microphone.</p>
+    <button id="toggle">Start</button>
+    <div id="transcript" aria-live="polite"></div>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

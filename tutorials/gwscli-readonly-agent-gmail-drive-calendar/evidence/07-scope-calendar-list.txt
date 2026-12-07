@@ -1,0 +1,2 @@
+https://www.googleapis.com/auth/calendar.events.readonly
+exit=0

@@ -1,0 +1,12 @@
+Error: failed to configure OAuth client credentials: failed to read OAuth client file: open /nonexistent/client_secret.json: no such file or directory
+Usage:
+  gwscli auth setup [flags]
+
+Flags:
+      --oauth_client_file string   Path to downloaded OAuth 2.0 client JSON file
+
+Global Flags:
+  -h, --help                 Print help message
+      --oauth_token string   OAuth token to authenticate requests directly
+
+exit=1

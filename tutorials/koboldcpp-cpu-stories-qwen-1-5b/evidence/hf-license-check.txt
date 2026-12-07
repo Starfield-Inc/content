@@ -1,0 +1,4 @@
+Qwen/Qwen2.5-1.5B-Instruct-GGUF | license: apache-2.0 | tags: ['license:apache-2.0'] | gated: False | lastModified: 2024-09-20T06:31:38.000Z
+Qwen/Qwen3-1.7B-GGUF | license: apache-2.0 | tags: ['license:apache-2.0'] | gated: False | lastModified: 2025-05-09T07:16:01.000Z
+Qwen/Qwen2.5-0.5B-Instruct-GGUF | license: apache-2.0 | tags: ['license:apache-2.0'] | gated: False | lastModified: 2024-09-20T06:20:24.000Z
+HuggingFaceTB/SmolLM2-1.7B-Instruct-GGUF | license: apache-2.0 | tags: ['license:apache-2.0'] | gated: False | lastModified: 2024-11-05T14:19:42.000Z

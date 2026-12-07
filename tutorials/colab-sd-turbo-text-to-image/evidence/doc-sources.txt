@@ -1,0 +1,18 @@
+Sources read on 2026-12-03 (UTC). Fetched with curl; raw GitHub copies of the official docs source.
+
+Diffusers docs (official, Hugging Face):
+- https://huggingface.co/docs/diffusers/installation  (source read: https://raw.githubusercontent.com/huggingface/diffusers/main/docs/source/en/installation.md)
+- https://huggingface.co/docs/diffusers/quicktour  (source read: https://raw.githubusercontent.com/huggingface/diffusers/main/docs/source/en/quicktour.md)
+- https://huggingface.co/docs/diffusers/api/pipelines/stable_diffusion/sdxl_turbo  (source read: https://raw.githubusercontent.com/huggingface/diffusers/main/docs/source/en/api/pipelines/stable_diffusion/sdxl_turbo.md)
+- Table of contents checked at https://raw.githubusercontent.com/huggingface/diffusers/main/docs/source/en/_toctree.yml (lists SDXL Turbo; no separate SD-Turbo page)
+
+Model card and licence (model's own pages):
+- https://huggingface.co/stabilityai/sd-turbo  (README read from https://huggingface.co/stabilityai/sd-turbo/raw/main/README.md)
+- https://huggingface.co/stabilityai/sd-turbo/resolve/main/LICENSE.md  (Stability AI Community License, last updated July 5, 2024)
+- https://huggingface.co/api/models/stabilityai/sd-turbo  (metadata: gated=False, private=False)
+
+Package versions (PyPI JSON, read 2026-12-03):
+- https://pypi.org/pypi/diffusers/json (latest 0.43.0, uploaded 2026-11-12)
+- https://pypi.org/pypi/torch/json (latest 2.15.0)
+- https://pypi.org/pypi/transformers/json (latest 5.25.1)
+- https://pypi.org/pypi/accelerate/json (latest 1.16.0)

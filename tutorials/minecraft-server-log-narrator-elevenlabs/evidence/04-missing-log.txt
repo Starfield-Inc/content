@@ -1,0 +1,2 @@
+log file not found: /nope.log
+exit 2

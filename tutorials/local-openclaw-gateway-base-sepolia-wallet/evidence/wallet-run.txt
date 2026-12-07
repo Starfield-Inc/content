@@ -1,0 +1,13 @@
+## npm run wallet:create
+.env not found. Continuing without it.
+Created a throwaway Base Sepolia wallet.
+Address: 0xb0416489925D670EE7d492ae1c6129944B4F783f
+Private key saved to .env (mode 600). Not printed.
+exit=0
+## npm run wallet:check
+Network: Base Sepolia (chain 84532)
+RPC: https://sepolia.base.org
+Latest block: 66944825
+Address: 0xb0416489925D670EE7d492ae1c6129944B4F783f
+Balance: 0 ETH
+exit=0

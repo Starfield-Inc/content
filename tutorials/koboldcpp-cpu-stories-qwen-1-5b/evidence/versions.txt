@@ -1,0 +1,10 @@
+date_utc: 2026-12-03T15:15Z
+macos: 26.6.2 build 25G83
+chip: Apple M5, cores: 10, ram_bytes: 17179869184
+python: Python 3.14.6
+koboldcpp: 1.125.1
+koboldcpp binary sha256: e9599602eb79d57e80c374b4e60130581b118dfd23e88fbbefb45f8014cb18a8
+model: Qwen/Qwen2.5-1.5B-Instruct-GGUF file qwen2.5-1.5b-instruct-q4_k_m.gguf (Apache-2.0)
+gpu used: none (--usecpu --gpulayers 0; log shows offloaded 0/29 layers to GPU)
+threads: 8
+context: 4096

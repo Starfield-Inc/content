@@ -1,0 +1,43 @@
+[38;2;136;146;176mPreparing installer interface...[0m
+[38;2;255;77;77m[1m
+  🦞 OpenClaw Installer
+[0m[38;2;136;146;176m  I'll do the boring stuff while you dramatically stare at the logs like it's cinema.[0m
+
+[38;2;0;229;204m✓[0m Detected: macos
+
+[38;2;255;77;77m[1mInstall plan[0m
+[38;2;90;100;128mOS:[0m macos
+[38;2;90;100;128mInstall method:[0m npm
+[38;2;90;100;128mRequested version:[0m latest
+[38;2;90;100;128mOnboarding:[0m skipped
+
+[38;2;255;77;77m[1m[1/4] Preparing environment[0m
+Warning: timed out during installer finalization check: package Node requirement
+[38;2;255;176;32m![0m Could not resolve target Node requirement; using >=24.16.0 <25 || >=26.1.0
+[38;2;90;100;128m·[0m Using Node.js runtime at /opt/homebrew/opt/node@24/bin/node
+[38;2;0;229;204m✓[0m Node.js v24.23.0 found
+[38;2;90;100;128m·[0m Active Node.js: v24.23.0 (/opt/homebrew/opt/node@24/bin/node)
+[38;2;90;100;128m·[0m Active npm: 11.21.3 (/opt/homebrew/opt/node@24/bin/npm)
+
+[38;2;255;77;77m[1m[2/4] Installing OpenClaw[0m
+[38;2;0;229;204m✓[0m Git already installed
+[38;2;90;100;128m·[0m Installing OpenClaw v2026.12.1
+[38;2;90;100;128m·[0m Installing OpenClaw package
+[38;2;0;229;204m✓[0m OpenClaw npm package installed
+[38;2;90;100;128m·[0m Published openclaw bin link at /opt/homebrew/bin/openclaw
+[38;2;0;229;204m✓[0m OpenClaw installed
+
+[38;2;255;77;77m[1m[3/4] Finalizing setup[0m
+
+[38;2;255;77;77m[1m[4/4] Verifying installation[0m
+[38;2;90;100;128m·[0m Checking OpenClaw version
+[38;2;90;100;128m·[0m Setup not complete; skipping gateway service check
+[38;2;0;229;204m✓[0m Install verify complete
+
+[38;2;0;229;204m[1m🦞 OpenClaw installed successfully (2026.12.1)![0m
+[38;2;90;100;128mInstallation complete. Your productivity is about to get weird.[0m
+
+[38;2;90;100;128m·[0m Skipping onboard (requested); run openclaw onboard later
+
+FAQ: [38;2;136;146;176mhttps://docs.openclaw.ai/start/faq[0m
+Support: https://community.openclaw.ai/

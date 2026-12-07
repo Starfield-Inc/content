@@ -1,0 +1,8 @@
+$ node -v; npm -v; npm ls ethers ws; npm audit
+v20.20.2
+10.8.2
+arc-testnet-usdc-ethers@1.0.0 ~/starfield/labs-tutorials-v2/arc-testnet-usdc-ethers/project
+└─┬ ethers@6.17.0
+  └── ws@8.23.0 overridden
+
+found 0 vulnerabilities

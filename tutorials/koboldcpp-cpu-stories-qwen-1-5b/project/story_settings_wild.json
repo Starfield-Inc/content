@@ -1,0 +1,11 @@
+{
+  "max_context_length": 4096,
+  "max_length": 400,
+  "temperature": 1.25,
+  "top_p": 0.95,
+  "top_k": 0,
+  "rep_pen": 1.1,
+  "rep_pen_range": 256,
+  "sampler_seed": 42,
+  "stop_sequence": ["<|im_end|>"]
+}

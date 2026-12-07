@@ -1,0 +1,21 @@
+In the coastal town of Whirlpool, there lived a man named Edward. He was the lighthouse keeper on a tiny island where the sea could be treacherous at any time. Edward's job was to keep the lighthouse bright and safe, day or night.
+
+Edward loved his work. The only sound he heard was the sound of the ocean, and the only light he saw was the glow from the lantern. But nothing could prepare him for the day when he received a letter in a bottle from a stranger from far away.
+
+The letter came with a note that said it had been found by someone on the beach, and to deliver it to Edward. Edward didn't know who he was talking to, but he knew this was something out of the ordinary.
+
+He carefully opened the envelope, surprised at what lay inside. It was a piece of paper, with the date next year written on it clearly. This year would be different. Edward knew it was true, because the letter was dated next year.
+
+Edward was thrilled! The contents of the letter were mysterious, but they told him to meet at the beach after the sun set. Edward rushed to get ready, and once again, he saw the darkening sky fill with stars.
+
+As he walked along the shoreline, he felt an unusual chill. He realized that the letter was sending him on a journey through time. Edward was fascinated, feeling like he was a character in a story. He knew that while the letter was dated next year, he was going back in time to face his own destiny.
+
+Edward was amazed as he made his way down the deserted beach. He could hear distant screams, and the sound of waves crashed against the shore. Edward stopped to take a deep breath, feeling that the wind was carrying some important message from the future.
+
+Finally, Edward arrived at the spot where the bottle's sender had left him. Suddenly, it seemed as though Edward had been transported to a world entirely new to him, a world full
+
+settings file:     story_settings.json
+prompt tokens:     66
+new tokens:        400
+wall time (s):     25.89
+tokens per second: 15.45

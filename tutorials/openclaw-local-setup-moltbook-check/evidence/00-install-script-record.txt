@@ -1,0 +1,6 @@
+# Install script record (downloaded and read, NOT run)
+URL: https://openclaw.ai/install.sh
+Read on: 2026-12-03 (UTC 15:12:56)
+Lines:     4736
+d5a4c12dc7adb58347b47bbf67ed31b424679693a758a722a614ac6b4a312873  /private/tmp/claude-501/-Users-steve-starfield-starfield-labs/5e24df3e-cb5a-4123-9a82-c66f4ec3e23b/scratchpad/openclaw-install/install.sh
+Why not run: it uses sudo, can install Homebrew and Node, edits shell profiles and the npm prefix, and can start a daemon. The package was installed with npm instead (see 01c).

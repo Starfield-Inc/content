@@ -42,7 +42,7 @@ try {
       background:repeating-conic-gradient(#bbb 0 25%,#eee 0 50%) 0 0/20px 20px}
       figure{margin:0;text-align:center} img{height:200px;image-rendering:pixelated}
       figcaption{background:#fff;padding:2px 6px;margin-top:6px}</style>${cells.join('')}`);
-    for (const [f, label] of files) console.log(`${existsSync(f) ? 'shown' : 'missing'}  ${f.replace('../', '')}  (${label})`);
+    for (const [f, label] of files) console.log(`${existsSync(f) ? 'shown' : 'missing'}  ${f.replaceAll('../', '')}  (${label})`);
     await page.screenshot({ path: 'shots/sprites.png' });
     console.log('saved shots/sprites.png');
   } else if (mode === 'sfx') {

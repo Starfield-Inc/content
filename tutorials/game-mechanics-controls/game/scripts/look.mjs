@@ -12,7 +12,7 @@ try {
   const s = await page.evaluate(() => window.lantern.state());
   const banner = await page.evaluate(() => window.lantern.scene().banner.text);
   console.log(`Level ${seed} loaded. After 2 s: frame ${s.frame}, courier at x ${Math.round(s.x)}, y ${Math.round(s.y)}, on a roof: ${s.onGround}`);
-  console.log(`Message on screen: ${banner ? banner.replace('\n', ' / ') : '(none)'}`);
+  console.log(`Message on screen: ${banner ? banner.replaceAll('\n', ' / ') : '(none)'}`);
   await page.screenshot({ path: 'shots/look.png' });
   console.log('Saved shots/look.png');
 } finally {

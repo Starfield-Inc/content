@@ -81,7 +81,7 @@
     "id": "07-sprite-view",
     "title": "Look at the sprites on a checkerboard",
     "kind": "run",
-    "at": "2026-12-03T19:42:18+00:00",
+    "at": "2026-12-07T09:53:06+00:00",
     "cmd": "node scripts/play.mjs sprites",
     "show": "node scripts/play.mjs sprites",
     "exit": 0,
